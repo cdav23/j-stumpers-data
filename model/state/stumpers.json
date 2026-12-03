@@ -1712,5 +1712,95 @@
 "comment": "(Ken: [To Erik] No, this is where Pope Leo went to school; the other Augustinian university--[*] in Pennsylvania.)",
 "note": "2025-2026 Second Chance competition week 1, semifinal game 1.",
 "game_id": 9334
+},
+"9327": {
+"show": 9449,
+"aired": "2025-12-04",
+"category": "THE SUPREME COURT IN THE 19th CENTURY",
+"clue": "Citing the \"language of the people whether sellers or consumers\", in 1893 the S.C. ruled on the botanical designation of this",
+"answer": "tomato",
+"players": [
+{
+"name": "Marie",
+"response": "What is tobacco",
+"wager": "$4,999",
+"right": false
+},
+{
+"name": "Andy",
+"response": "What is tobacco",
+"wager": "$5,001",
+"right": false
+},
+{
+"name": "Ron",
+"response": "What is tobacco",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Ron] This is a landmark case where an importer of [*]es wanted to know if they were gonna be taxed as fruits or vegetables; the Supreme Court actually ruled on whether the [*] was a fruit or a vegetable--I think they said it's a vegetable.)",
+"note": "",
+"game_id": 9327
+},
+"9317": {
+"show": 9439,
+"aired": "2025-11-20",
+"category": "WOMEN AUTHORS",
+"clue": "In her 2016 New York Times obituary, this author was said to have \"gained a reputation as a literary Garbo\"",
+"answer": "Harper Lee",
+"players": [
+{
+"name": "Blythe",
+"response": "Who is Alice Monroe",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Kara",
+"response": "Who is Wolfe",
+"wager": "$5,201",
+"right": false
+},
+{
+"name": "Harrison",
+"response": "Who is Well, it's been fun",
+"wager": "$6,001",
+"right": false
+}
+],
+"comment": "(Ken: [To Harrison] The reclusive novelist here--[*] of To Kill a Mockingbird fame.)",
+"note": "Harrison Whitaker game 8.",
+"game_id": 9317
+},
+"9316": {
+"show": 9438,
+"aired": "2025-11-19",
+"category": "MOVIE CHARACTERS",
+"clue": "The novelization of a 1977 movie awarded this character a medal at the end, righting a perceived wrong",
+"answer": "Chewbacca",
+"players": [
+{
+"name": "Matylda",
+"response": "Who is Skywalker Kocham Was ABJTL",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Josh",
+"response": "Who is , dad, + jem",
+"wager": "$5",
+"right": false
+},
+{
+"name": "Harrison",
+"response": "Who is Chewb Princess Leia",
+"wager": "$999",
+"right": false
+}
+],
+"comment": "(Ken: [To Matylda] Who is Skywalker? That's the right movie but not the right character, I'm afraid, Matylda.) ... (Ken: Harrison Whitaker, with $26,600 in front of him, has not been wrong in Final Jeopardy! yet. ... It is Princess Leia putting the medals on, but it's [*] who doesn't get one in the movie when Luke and Han do--but he does in the novel; we were going for [*].)",
+"note": "Harrison Whitaker game 7.",
+"game_id": 9316
 }
 }
