@@ -752,5 +752,155 @@
 "comment": "(Jessica: I got it right at the end.) (Ken: Oh, you thought of it? Who do you think it is? It's okay.) (Jessica: I don't even remember who I was gonna put.) ... (Ken: [To Tristan] No, this was [*], the future pope admiring the elegant work of the printing press.)",
 "note": "Tristan Williams game 4.",
 "game_id": 9446
+},
+"9437": {
+"show": 9554,
+"aired": "2026-04-30",
+"category": "SPORTS & THE MOVIES",
+"clue": "In 2026 a New Year's Day college football game featured these 2 team names that are both Gene Hackman movie titles",
+"answer": "Crimson Tide & Hoosiers",
+"players": [
+{
+"name": "Derek",
+"response": "What are Hoosiers and Rams",
+"wager": "$1,300",
+"right": false
+},
+{
+"name": "Greg",
+"response": "What is Crimson Tide + Fighting Irish",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Kate",
+"response": "What is Patriots + Jets ()",
+"wager": "$4,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Derek] You're half right, Indiana in the Rose Bowl.) ... (Ken: [To Greg] His response is also half correct; [*] is right--Indiana played Alabama. Fighting Irish, I'm afraid, is not right.)",
+"note": "",
+"game_id": 9437
+},
+"9431": {
+"show": 9548,
+"aired": "2026-04-22",
+"category": "20th CENTURY PHRASES",
+"clue": "Before this 2-word term came to mean a type of mysterious object, trapshooters used it to refer to their targets",
+"answer": "flying saucer",
+"players": [
+{
+"name": "Suzanne",
+"response": "What is a Black Hole",
+"wager": "$100",
+"right": false
+},
+{
+"name": "Ruey",
+"response": "(blank)",
+"wager": "$2,400",
+"right": false
+},
+{
+"name": "Jamie",
+"response": "What is... Clay Pigeon",
+"wager": "$1,199",
+"right": false
+}
+],
+"comment": "(Ken: [To Jamie] Before it was a spaceship, a [*] was a clay disc used by trap shooters.)",
+"note": "Jamie Ding game 29.",
+"game_id": 9431
+},
+"9429": {
+"show": 9546,
+"aired": "2026-04-20",
+"category": "MOUNTAINS",
+"clue": "\"Heidi\" was set in Maienfeld, which is northeast from this 13,642-foot peak with a name that describes what Heidi is",
+"answer": "Jungfrau",
+"players": [
+{
+"name": "Caroline",
+"response": "What is Swiss",
+"wager": "$1,800",
+"right": false
+},
+{
+"name": "Caleb",
+"response": "What is Mont Blanc",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Jamie",
+"response": "What is... the Eiger",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Jamie] Heidi lived near the [*]; that's the famous Alpine peak whose name means \"maiden\" or \"young woman\".)",
+"note": "Jamie Ding game 27.",
+"game_id": 9429
+},
+"9420": {
+"show": 9538,
+"aired": "2026-04-08",
+"category": "POP CULTURE PEOPLE",
+"clue": "Adopted in 1979, this name reflected size & strength as well as a promoter's wish to appeal to Irish-American fans",
+"answer": "Hulk Hogan",
+"players": [
+{
+"name": "Erica",
+"response": "(blank)",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Jamie",
+"response": "Who was Rowdy Roddy Piper",
+"wager": "$5,199",
+"right": false
+},
+{
+"name": "Dominex",
+"response": "Who is \\|,,|",
+"wager": "$11,201",
+"right": false
+}
+],
+"comment": "(Ken: [To Jamie] I'm afraid that's not the right wrestler, Jamie.) ... (Ken: [To Dominex] It was [*]; \"Hulk\" for the size--\"Hogan\" for the Irish fans.)",
+"note": "Jamie Ding game 19.",
+"game_id": 9420
+},
+"9418": {
+"show": 9536,
+"aired": "2026-04-06",
+"category": "GEOGRAPHIC MISSING LINKS",
+"clue": "At least since 1890 plans have existed to link these 2 islands across the North Channel; a 2021 estimate ranged around $450 billion",
+"answer": "Britain & Ireland",
+"players": [
+{
+"name": "Mikey",
+"response": "What are Iceland & Greenland",
+"wager": "$2,316",
+"right": false
+},
+{
+"name": "Maggie",
+"response": "What are Australia and Tasmania",
+"wager": "$1,400",
+"right": false
+},
+{
+"name": "Jamie",
+"response": "What are... Big and Little Diomede",
+"wager": "$12,589",
+"right": false
+}
+],
+"comment": "(Ken: [To Maggie] Like your dad in the '90s, you may finish in second place today because Jamie Ding had $44,200 heading into Final.) ... (Ken: [To Jamie] In the Aleutians, right? I have heard about plans of putting a bridge across the Bering Strait, but this is a different one; this is a long-mooted idea to put a bridge between [*] which would cost £335 billion. Probably one reason it hasn't happened.)",
+"note": "Jamie Ding game 17.",
+"game_id": 9418
 }
 }
