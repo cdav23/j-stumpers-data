@@ -722,5 +722,35 @@
 "comment": "(Ken: [To Peter] No, when cities instituted gambling bans, it created more [*].)",
 "note": "Chris D'Angelo game 9. Peter McFerrin game 1.",
 "game_id": 9465
+},
+"9446": {
+"show": 9561,
+"aired": "2026-05-11",
+"category": "WORLD HISTORY",
+"clue": "In 1454 the future Pope Pius II saw the work of this man at the Frankfurt Fair & marveled at the \"extreme elegance & accuracy\"",
+"answer": "(Johannes) Gutenberg",
+"players": [
+{
+"name": "Jessica",
+"response": "(blank)",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Steve",
+"response": "Who is Holbein",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Tristan",
+"response": "Who is Raphael",
+"wager": "$4,100",
+"right": false
+}
+],
+"comment": "(Jessica: I got it right at the end.) (Ken: Oh, you thought of it? Who do you think it is? It's okay.) (Jessica: I don't even remember who I was gonna put.) ... (Ken: [To Tristan] No, this was [*], the future pope admiring the elegant work of the printing press.)",
+"note": "Tristan Williams game 4.",
+"game_id": 9446
 }
 }
