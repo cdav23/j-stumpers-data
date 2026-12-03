@@ -1502,5 +1502,215 @@
 "comment": "[Ken reads \"POVs\" as \"points of view\".] ... (Ken: [To Stella] Who is Walker? As in Alice, I assume?) [Stella nods.] ... (Ken: [To Cameron] Stein, as in Gertrude?) ... (Ken: [*]'s The Sound and the Fury has many narrators, and it finally got published as he wished in colored ink--who is [*]?)",
 "note": "2026 Champions Wildcard final game 2.",
 "game_id": 9359
+},
+"9352": {
+"show": 9473,
+"aired": "2026-01-07",
+"category": "LITERATURE",
+"clue": "In a 21st century Pulitzer Prize winner, this character introduced in an 1876 work is biracial",
+"answer": "Huck(leberry) Finn",
+"players": [
+{
+"name": "Jason",
+"response": "Who is Jim James [a lot of letters crossed out] #BringBackSusan",
+"wager": "$3,900",
+"right": false
+},
+{
+"name": "Cameron",
+"response": "Who is Jim",
+"wager": "$201",
+"right": false
+},
+{
+"name": "Harvey",
+"response": "Who is Jim",
+"wager": "$2",
+"right": false
+}
+],
+"comment": "(Ken: You were all thinking, I assume, of Percival Everett's book, James, but in that book it is [*] who is biracial--who is [*]?)",
+"note": "2026 Champions Wildcard quarterfinal game 3.",
+"game_id": 9352
+},
+"9351": {
+"show": 9472,
+"aired": "2026-01-06",
+"category": "TYPOGRAPHY",
+"clue": "Inspired by Port Authority bus terminal signage, it was adopted as a font by NYU & the Tribeca Film Festival",
+"answer": "Gotham",
+"players": [
+{
+"name": "Geoff",
+"response": "What is Helvetica",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Dave",
+"response": "What is Arial",
+"wager": "$1,800",
+"right": false
+},
+{
+"name": "Michelle",
+"response": "(blank)",
+"wager": "$1,602",
+"right": false
+}
+],
+"comment": "(Ken: [To Dave] Kind of an off-brand Helvetica.) ... (Ken: [To Michelle] The typeface with the New York-coded name--[*], a nickname for New York City.)",
+"note": "2026 Champions Wildcard quarterfinal game 2.",
+"game_id": 9351
+},
+"9344": {
+"show": 9466,
+"aired": "2025-12-29",
+"category": "EUROPEAN HISTORY",
+"clue": "On January 20, 1649 he asked, \"By what power I am called hither? It is not long since that I was in the Isle of Wight\"",
+"answer": "Charles I",
+"players": [
+{
+"name": "Keegan",
+"response": "Who is... William of Orange",
+"wager": "$5,800",
+"right": false
+},
+{
+"name": "Mustafa",
+"response": "Who is Cromwell",
+"wager": "$300",
+"right": false
+},
+{
+"name": "Abigail",
+"response": "Who is [a letter or two crossed out] James I",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Mustafa] Roughly the right time period, but it's not Cromwell either.) ... (Ken: It is a king but you're one off; it's [*] being summoned for his trial. “Why am I--why you calling me here? I should be imprisoned in the Isle of Wight.”)",
+"note": "2025-2026 Second Chance competition week 3, semifinal game 1.",
+"game_id": 9344
+},
+"9337": {
+"show": 9459,
+"aired": "2025-12-18",
+"category": "U.S. PRESIDENTS",
+"clue": "His mom Eliza, the first mother to attend her son's inauguration, survived him by about 6 years; his wife, by 36",
+"answer": "James Garfield",
+"players": [
+{
+"name": "Dave",
+"response": "Who is William Henry Harrison",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Pete",
+"response": "Who William Henry Harrison",
+"wager": "$7,400",
+"right": false
+},
+{
+"name": "Eugene",
+"response": "Who is Franklin D. Roosevelt",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Dave] Short presidential term but actually a fairly old guy.) ... (Ken: No, the shortest-lived president apart from John F. Kennedy was another assassination victim--[*], not an old man in 1881 when he was shot.)",
+"note": "2025-2026 Second Chance competition week 1, final game 1.",
+"game_id": 9337
+},
+"9336": {
+"show": 9458,
+"aired": "2025-12-17",
+"category": "ART & ARTISTS",
+"clue": "He once said, \"A hole can have as much meaning as a solid mass\"",
+"answer": "Henry Moore",
+"players": [
+{
+"name": "Allison",
+"response": "Who is Jackson Pollack",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Pete",
+"response": "Who is Rothko",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Chris",
+"response": "Who was Duchamp",
+"wager": "$6,500",
+"right": false
+}
+],
+"comment": "(Ken: [To Chris] British sculptor [*], famous for his sculptures with holes.)",
+"note": "2025-2026 Second Chance competition week 1, semifinal game 3.",
+"game_id": 9336
+},
+"9335": {
+"show": 9457,
+"aired": "2025-12-16",
+"category": "INTERNATIONAL GEOGRAPHY",
+"clue": "Today a state 309,000 square miles in area, on its founding it occupied half a continent",
+"answer": "New South Wales",
+"players": [
+{
+"name": "Evan",
+"response": "What is Mongolia",
+"wager": "$5,001",
+"right": false
+},
+{
+"name": "Dave",
+"response": "What is California",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "Ivanna",
+"response": "What is Vatic",
+"wager": "$14,600",
+"right": false
+}
+],
+"comment": "(Ken: [To Ivanna] Oh, it was gonna be the Vatican, it looks like?) [Ivanna nods.] (Ken: No, this state was actually one of the states of Australia; [*] was originally the whole eastern part of the continent.)",
+"note": "2025-2026 Second Chance competition week 1, semifinal game 2.",
+"game_id": 9335
+},
+"9334": {
+"show": 9456,
+"aired": "2025-12-15",
+"category": "HIGHER EDUCATION",
+"clue": "Merrimack College is one of 2 Augustinian institutions of higher learning in the U.S.; in the news in 2025, this is the other",
+"answer": "Villanova",
+"players": [
+{
+"name": "Erin",
+"response": "(blank)",
+"wager": "$4,201",
+"right": false
+},
+{
+"name": "Eugene",
+"response": "What is St. Thomas O Aquinas",
+"wager": "$7,999",
+"right": false
+},
+{
+"name": "Erik?",
+"response": "What is ____",
+"wager": "$13,201",
+"right": false
+}
+],
+"comment": "(Ken: [To Erik] No, this is where Pope Leo went to school; the other Augustinian university--[*] in Pennsylvania.)",
+"note": "2025-2026 Second Chance competition week 1, semifinal game 1.",
+"game_id": 9334
 }
 }
