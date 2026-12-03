@@ -1802,5 +1802,129 @@
 "comment": "(Ken: [To Matylda] Who is Skywalker? That's the right movie but not the right character, I'm afraid, Matylda.) ... (Ken: Harrison Whitaker, with $26,600 in front of him, has not been wrong in Final Jeopardy! yet. ... It is Princess Leia putting the medals on, but it's [*] who doesn't get one in the movie when Luke and Han do--but he does in the novel; we were going for [*].)",
 "note": "Harrison Whitaker game 7.",
 "game_id": 9316
+},
+"9308": {
+"show": 9431,
+"aired": "2025-11-10",
+"category": "GEOGRAPHIC NAMING",
+"clue": "In 1859 the name of this political unit was chosen by Victoria, who liked herself better than James Cook, another possible honoree",
+"answer": "Queensland",
+"players": [
+{
+"name": "Morgan",
+"response": "What is the Virgin Islands",
+"wager": "$8,500",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is An honor to p",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Allegra",
+"response": "What are province",
+"wager": "$11,601",
+"right": false,
+"fixed": [
+"provinces",
+"province"
+]
+}
+],
+"comment": "(Ken: [To Matt] \"What is an honor to play\", I assume.) ... (Ken: [To Allegra] No, not a province, but a state in this case--[*], Australia could've been Cooksland, but was named [*] for Queen Victoria.)",
+"note": "Allegra Kuney game 4.",
+"game_id": 9308
+},
+"9302": {
+"show": 9425,
+"aired": "2025-10-31",
+"category": "FAMOUS TRIALS",
+"clue": "A lawyer in a 1933 trial called this novel \"tedious and labyrinthine and bewildering\"--& he was arguing on its behalf",
+"answer": "Ulysses",
+"players": [
+{
+"name": "Siobhan",
+"response": "What is Lolita",
+"wager": "$3,298",
+"right": false
+},
+{
+"name": "Robbie",
+"response": "What is the Wizard of Oz",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Christopher",
+"response": "What is Catch 22",
+"wager": "$1,200",
+"right": false
+}
+],
+"comment": "(Ken: [To Christopher] No, this was the landmark obscenity trial of James Joyce's [*]--the famously confusing [*].)",
+"note": "",
+"game_id": 9302
+},
+"9299": {
+"show": 9422,
+"aired": "2025-10-28",
+"category": "BRAND NAMES",
+"clue": "This brand got its name in 1940 after a distillery executive took friends on a hunting trip",
+"answer": "Wild Turkey",
+"players": [
+{
+"name": "Cynthia",
+"response": "What is Johnnie Walker",
+"wager": "$2,300",
+"right": false
+},
+{
+"name": "Alan",
+"response": "What is Jaegermeister",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Aaron",
+"response": "What",
+"wager": "$6,801",
+"right": false
+}
+],
+"comment": "(Ken: [To Alan] I like that guess; \"Jaeger\" means \"hunter\", I believe--is that right?) (Alan: That's what I thought.) (Ken: I'm afraid that's not correct, but good guess.) ... (Ken: [To Aaron] It's a brand of bourbon, you were thinking along the right lines, but they were hunting for [*]s. What is [*]?)",
+"note": "Aaron Levine game 2.",
+"game_id": 9299
+},
+"9294": {
+"show": 9417,
+"aired": "2025-10-21",
+"category": "U.S.A.",
+"clue": "When area codes were introduced, 3 very populous areas got the ones quickest to dial: these 3 codes",
+"answer": "212, 213, 312",
+"players": [
+{
+"name": "Elyse",
+"response": "What is thanks for having me :)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Tom",
+"response": "What is 202, 212, 222",
+"wager": "$4,601",
+"right": false
+},
+{
+"name": "Dargan",
+"response": "What are 312, 212, 202",
+"wager": "$23,200",
+"right": false
+}
+],
+"comment": "(Ken: [To Tom] No, I'm afraid one of those is correct; the zero in particular took longer to dial back in those days.) (Tom: Yep. Yep.) (Ken: So it was not 202, for one thing.) ... (Ken: [To Dargan] [***]--that's correct, Chicago. [*]--that's correct, New York. But he also put 202. In fact, [**] for Los Angeles was the third one.)",
+"note": "Tom Devlin game 1.",
+"game_id": 9294
 }
 }
