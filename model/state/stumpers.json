@@ -542,5 +542,185 @@
 "comment": "(Ken: [To Richard] His response was a country, which is correct. We needed the country, but he put Norway, and I'm afraid it is not Norway.) ... (Ken: [To Caleb] We're talking about the famous Stockholm archipelago. Beautiful part of the country. What is [*]?)",
 "note": "Caleb Groen game 1.",
 "game_id": 9488
+},
+"9474": {
+"show": 9585,
+"aired": "2026-06-12",
+"category": "TRIBUTES",
+"clue": "Big Ben has been purposely silenced in honor of a person on only 2 occasions: the funerals of these 2 non-royals, 48 years apart",
+"answer": "Winston Churchill & Margaret Thatcher",
+"players": [
+{
+"name": "Erin",
+"response": "Who are Churchill & &",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who Queen Elizabeth I & Queen Elizabeth II",
+"wager": "$4,599",
+"right": false
+},
+{
+"name": "Adam",
+"response": "(blank)",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Erin] [*] and... You're halfway there, [*] is correct in 1965. But who is the 2013 funeral?) ... (Ken: [To Adam] [*] is the early one, [**]'s funeral they also silenced the bells.)",
+"note": "Adam Remsen game 1.",
+"game_id": 9474
+},
+"9472": {
+"show": 9583,
+"aired": "2026-06-10",
+"category": "HEADING NORTH",
+"clue": "If you want to visit the world's northernmost town, know that most flights are 3 hours to or from this national capital",
+"answer": "Oslo",
+"players": [
+{
+"name": "Katelyn",
+"response": "What is Reykjavik",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Dan",
+"response": "What is... Helsinki",
+"wager": "$807",
+"right": false
+},
+{
+"name": "AJ",
+"response": "What is Moscow",
+"wager": "$2,801",
+"right": false
+}
+],
+"comment": "(Ken: [To AJ] The world's northernmost town is on Svalbard, Longyearbyen, in Norway--“What is [*]?” was the correct response.)",
+"note": "",
+"game_id": 9472
+},
+"9471": {
+"show": 9582,
+"aired": "2026-06-09",
+"category": "ALTERNATIVE MEDICINE",
+"clue": "Honoring the brother of the Greek god Thanatos, this alternative medical practice got its name in the 19th century",
+"answer": "hypnotism, hypnosis, hypnotherapy",
+"players": [
+{
+"name": "Dan",
+"response": "What is homeopathy",
+"wager": "$7",
+"right": false
+},
+{
+"name": "Wilson",
+"response": "What is euthanasia",
+"wager": "$8,599",
+"right": false
+},
+{
+"name": "Peter",
+"response": "(blank)",
+"wager": "$9,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Wilson] That is a very alternative treatment, I guess.) ... (Ken: [To Peter] Thanatos was the god of death; his brother, the god of sleep, was Hypnos--what is [*] or [**], [***]?)",
+"note": "Peter McFerrin game 7.",
+"game_id": 9471
+},
+"9469": {
+"show": 9580,
+"aired": "2026-06-05",
+"category": "MILITARY HISTORY",
+"clue": "At the U.S. Naval Academy, a 19th c. memorial inscribed \"Commerce laments their fall\" honors heroes of this conflict",
+"answer": "the Barbary Wars",
+"players": [
+{
+"name": "Seth",
+"response": "What are the",
+"wager": "$47",
+"right": false
+},
+{
+"name": "Jackie",
+"response": "What is literally IDK Ken",
+"wager": "$600",
+"right": false
+},
+{
+"name": "Peter",
+"response": "What...is the War of 1812",
+"wager": "$3,799",
+"right": false
+}
+],
+"comment": "(Ken: [To Peter] No, the 19th century war in which sailors sacrificed for commerce, shipping lanes, [*]--North Africa.)",
+"note": "Peter McFerrin game 5.",
+"game_id": 9469
+},
+"9467": {
+"show": 9578,
+"aired": "2026-06-03",
+"category": "LESSER-KNOWN AMERICANS",
+"clue": "By his actions after his wife died in 1898 after bearing him 6 children, William Jackson Smart inspired this annual event",
+"answer": "Father's Day",
+"players": [
+{
+"name": "Gabriel",
+"response": "What is March of Dimes",
+"wager": "$7,201",
+"right": false
+},
+{
+"name": "Gil!",
+"response": "What is Mother's Day (Love U Mom!)",
+"wager": "$13,000",
+"right": false
+},
+{
+"name": "Peter",
+"response": "What...is the March of Dimes",
+"wager": "$10,001",
+"right": false
+}
+],
+"comment": "(Ken: Gil, you were the closest; as a single dad of six, he was the inspiration for [*], proposed by his daughter, Sonora, the answer to Mother's Day.)",
+"note": "Peter McFerrin game 3.",
+"game_id": 9467
+},
+"9465": {
+"show": 9576,
+"aired": "2026-06-01",
+"category": "IDIOMS & EXPRESSIONS",
+"clue": "In the 1830s cities on the Mississippi banned cardsharps, creating more of these, now meaning one who takes big risks",
+"answer": "riverboat gamblers",
+"players": [
+{
+"name": "Camryn",
+"response": "What are big spenders",
+"wager": "$10,200",
+"right": false
+},
+{
+"name": "Chris",
+"response": "What are high rollers",
+"wager": "$11,200",
+"right": false
+},
+{
+"name": "Peter",
+"response": "What...are mavericks",
+"wager": "$1,701",
+"right": false
+}
+],
+"comment": "(Ken: [To Peter] No, when cities instituted gambling bans, it created more [*].)",
+"note": "Chris D'Angelo game 9. Peter McFerrin game 1.",
+"game_id": 9465
 }
 }
