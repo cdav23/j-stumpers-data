@@ -392,5 +392,155 @@
 "comment": "(Ken: No, you are all in Germany. The Italian vehicle is [*], Italian for wasp and a genus of hornet.)",
 "note": "Matthew Riggle game 3. First game of Season 43.",
 "game_id": 9533
+},
+"9504": {
+"show": 9615,
+"aired": "2026-07-24",
+"category": "POP CULTURE NICKNAMES",
+"clue": "This star, director & writer who won an Oscar for his 1996 film was called \"the hillbilly Orson Welles\" by Robert Duvall",
+"answer": "Billy Bob Thornton",
+"players": [
+{
+"name": "Sophia",
+"response": "Who is Clint Eastwood",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Devin",
+"response": "Who is Pacino",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "Who is I love you Angela",
+"wager": "$5,201",
+"right": false
+}
+],
+"comment": "(Ken: [To Devin] Pacino's not the most hillbilly actor I can think of.) ... (Ken: [To Matthew] Robert Duvall appeared in Sling Blade in 1996, and he was talking about [*].)",
+"note": "Matthew Riggle game 2. Last game of Season 42.",
+"game_id": 9504
+},
+"9502": {
+"show": 9613,
+"aired": "2026-07-22",
+"category": "MUSICAL PIECES",
+"clue": "Words later applied to this 1867 piece include \"Far from the Black Forest you hurry to the sea\"",
+"answer": "\"The Blue Danube\"",
+"players": [
+{
+"name": "Jennifer",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Grace",
+"response": "What is La Marseillaise",
+"wager": "$14,399",
+"right": false
+},
+{
+"name": "Dean",
+"response": "What is Erlkonig",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Jennifer: My--Tom and my wedding anniversary coming up.) (Ken: That's nice; you didn't lose a penny.) ... Ken: [To Dean] No, this is [*] of Strauss hurrying to the sea.)",
+"note": "",
+"game_id": 9502
+},
+"9500": {
+"show": 9611,
+"aired": "2026-07-20",
+"category": "ANNUAL EVENTS",
+"clue": "It celebrated its 40th edition in 2026; the first one featured Jimmie Dale Gilmore & Jimmy Carl Black",
+"answer": "South by Southwest",
+"players": [
+{
+"name": "Tatiana",
+"response": "What I",
+"wager": "$6,900",
+"right": false
+},
+{
+"name": "Caleb",
+"response": "What is... congrats Sam!! HBD",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Sam",
+"response": "What is Wrestlemania",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Sam] Jimmie Dale Gilmore and Jimmy Carl Black are both Texas musicians; this was the 40th [*], the Austin music festival.)",
+"note": "Caleb Groen game 13.",
+"game_id": 9500
+},
+"9489": {
+"show": 9600,
+"aired": "2026-07-03",
+"category": "19th CENTURY LITERATURE",
+"clue": "In this novel a murderer tells the title character a story that he in turn tells a ship captain in the Arctic",
+"answer": "Frankenstein",
+"players": [
+{
+"name": "Derek",
+"response": "What Billy Budd",
+"wager": "$6,201",
+"right": false
+},
+{
+"name": "Amber",
+"response": "What is 20000 Leagues unde",
+"wager": "$13,799",
+"right": false
+},
+{
+"name": "Caleb",
+"response": "What is... Rime of the Ancient Mariner",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Caleb] This is a novel with a complicated structure; the murderer is the monster, talking to Victor [*], talking to the ship captain in the Arctic--what is [*]?)",
+"note": "Caleb Groen game 2.",
+"game_id": 9489
+},
+"9488": {
+"show": 9599,
+"aired": "2026-07-02",
+"category": "NORTHERN EUROPE",
+"clue": "This country is said to have more islands than any other in the world; there are 30,000 just in the archipelago named for its capital",
+"answer": "Sweden",
+"players": [
+{
+"name": "Andy",
+"response": "What is Copenhagen",
+"wager": "$5,001",
+"right": false
+},
+{
+"name": "Richard",
+"response": "What is Norway",
+"wager": "$7,201",
+"right": false
+},
+{
+"name": "Caleb",
+"response": "What is... Denmark",
+"wager": "$10,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Richard] His response was a country, which is correct. We needed the country, but he put Norway, and I'm afraid it is not Norway.) ... (Ken: [To Caleb] We're talking about the famous Stockholm archipelago. Beautiful part of the country. What is [*]?)",
+"note": "Caleb Groen game 1.",
+"game_id": 9488
 }
 }
