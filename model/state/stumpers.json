@@ -1262,5 +1262,245 @@
 "comment": "(Ken: [To Drew] No, it is not Arthur Miller, I'm afraid.) ... (Ken: [To Liz] No, the musical to think of here was Cats; [*] won the posthumous Tonys.)",
 "note": "2026 Jeopardy! Invitational Tournament quarterfinal game 3.",
 "game_id": 9375
+},
+"9374": {
+"show": 9495,
+"aired": "2026-02-06",
+"category": "ART & ARTISTS",
+"clue": "He entered the priory of San Marco in Florence in the 1430s & was commissioned to paint its altarpiece by the Medicis",
+"answer": "Fra Angelico",
+"players": [
+{
+"name": "Eric",
+"response": "Who is Botticelli",
+"wager": "$5,600",
+"right": false
+},
+{
+"name": "Veronica",
+"response": "Who is Raphael",
+"wager": "$7,200",
+"right": false
+},
+{
+"name": "Roger",
+"response": "Who Michelangelo",
+"wager": "$9,000",
+"right": false
+}
+],
+"comment": "(Ken: No, you had to think of a Renaissance painter who was also a cleric; Dominican friar--[*].)",
+"note": "2026 Jeopardy! Invitational Tournament quarterfinal game 2.",
+"game_id": 9374
+},
+"9372": {
+"show": 9493,
+"aired": "2026-02-04",
+"category": "ISLAND NAMES",
+"clue": "This archipelago got its name in 1493 in honor of St. Ursula & her followers",
+"answer": "the Virgin Islands",
+"players": [
+{
+"name": "TJ",
+"response": "What am I going to do with my time now that's studying's done",
+"wager": "$1,601",
+"right": false
+},
+{
+"name": "Scott",
+"response": "What is Congrats Paolo",
+"wager": "$4,600",
+"right": false
+},
+{
+"name": "Paolo",
+"response": "What an incredible ride with the best TOC group I could ask for",
+"wager": "$143",
+"right": false
+}
+],
+"comment": "(TJ: What am I going to do with my time now that's studying's done?) (Ken: This is the kind of existential question that we rarely consider on Jeopardy! Well, you ponder that, TJ, while we look at your wager.) ... (Ken: The correct response, by the way--[*]; Saint Ursula famously led a group of virgins.) ... (Ken: But the winner of the Tournament of Champions receives $250,000. Congratulations, Paolo Pasco!) [Pasco shakes hands and hugs Scott, then hugs TJ.] (Ken: He won in the clean sweep, he's undefeated in this tournament, and we will see him next in Jeopardy! Masters.)",
+"note": "2026 Tournament of Champions final game 3.",
+"game_id": 9372
+},
+"9368": {
+"show": 9489,
+"aired": "2026-01-29",
+"category": "BODIES OF WATER",
+"clue": "This body of water with over 1/3 of the world's marine mammals, like the vaquita, has been called \"the Aquarium of the World\"",
+"answer": "the Sea of Cortez (Gulf of California)",
+"players": [
+{
+"name": "Ashley",
+"response": "What is Lake Baikal",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Cameron",
+"response": "What is the Mariana trench",
+"wager": "$21,199",
+"right": false
+},
+{
+"name": "Paolo",
+"response": "What a fun time! I dunno though sorry",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: Maybe the name \"vaquita\" would've clued you in that it's something Latin American; it is, in fact, [*], or [**].)",
+"note": "2026 Tournament of Champions semifinal game 3.",
+"game_id": 9368
+},
+"9367": {
+"show": 9488,
+"aired": "2026-01-28",
+"category": "20th CENTURY BIGWIGS",
+"clue": "The subtitle of a 2022 bio of this magnate who died in 1976 is \"The Meek Shall Inherit the Earth--But Not Its Mineral Rights\"",
+"answer": "J. Paul Getty",
+"players": [
+{
+"name": "Laura",
+"response": "Who is DeBeers",
+"wager": "$1,599",
+"right": false
+},
+{
+"name": "Steven",
+"response": "Who is De Beers",
+"wager": "$5,404",
+"right": false
+},
+{
+"name": "TJ",
+"response": "Who is Nestle",
+"wager": "$3,001",
+"right": false
+}
+],
+"comment": "(Ken: [To Laura] At the very last minute wrote down... De Beers, thinking of diamonds; good guess, not De Beers, though, I'm afraid, Laura.) ... (Ken: [To TJ] No, a different kind of mineral rights here; this was an oil billionaire--[*], the alleged source of that quote.)",
+"note": "2026 Tournament of Champions semifinal game 2.",
+"game_id": 9367
+},
+"9366": {
+"show": 9487,
+"aired": "2026-01-27",
+"category": "EUROPEAN HISTORY",
+"clue": "Writing from prison to her père in 1793, she quoted the dramatist Corneille, \"Crime makes the shame, and not the scaffold\"",
+"answer": "Charlotte Corday",
+"players": [
+{
+"name": "Allegra",
+"response": "Who is Marie Antoinette",
+"wager": "$6,700",
+"right": false
+},
+{
+"name": "Tom",
+"response": "Who is Marie Antoinette",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Scott",
+"response": "Who is Marie Antoinette",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Allegra] Who is Marie Antoinette? I see why you would say that, but it's actually not correct.) ... (Ken: Tom Devlin had $19,000 coming into Final Jeopardy!; remarkably did it without a Daily Double.) ... (Ken: Scott Riccardi had $41,200; that is a record this season for a score at this point in the game--very impressive.) ... (Ken: No, another high profile woman. Anybody have it now? [*].) ([Players in unison] Oh!) (Ken: ...who assassinated Dr. Marat.)",
+"note": "2026 Tournament of Champions semifinal game 1.",
+"game_id": 9366
+},
+"9363": {
+"show": 9484,
+"aired": "2026-01-22",
+"category": "18th CENTURY ARTS",
+"clue": "A \"word book\" for the London premiere of this work began with the quote Majora canamus, \"Let us sing of greater things\"",
+"answer": "Messiah",
+"players": [
+{
+"name": "Kamau",
+"response": "What is 3 people who have neve",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Ashley",
+"response": "What I was glad",
+"wager": "$1,002",
+"right": false
+},
+{
+"name": "Alex",
+"response": "What is water music",
+"wager": "$4,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Kamau] Three people who have never--been in my kitchen?) (Kamau: Yes, yes, yes.) (Ken: I assume? There we go.) [Laughter] (Ken: The Cliff Clavin shout out, we love it.) ... (Ken: [To Ashley] I was glad... to be back.) (Ashley: I'm just glad.) (Ken: You were just glad in general.) (Ashley: Yeah.) (Ken: I love it. Not correct, unfortunately.) ... (Ken: [To Alex] You have the right composer; it is Handel. But in fact, this is from the premiere of his [*]. The word book with the words to the [*].)",
+"note": "2026 Tournament of Champions quarterfinal game 4.",
+"game_id": 9363
+},
+"9362": {
+"show": 9483,
+"aired": "2026-01-21",
+"category": "OLD BOOKS",
+"clue": "This 1653 work includes information on the care & use of proper equipment including lines, floats & rods",
+"answer": "The Compleat Angler",
+"players": [
+{
+"name": "Ben",
+"response": "What is The Art of Fishing",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Bryce",
+"response": "What is On Fishing",
+"wager": "$4,999",
+"right": false
+},
+{
+"name": "Cameron",
+"response": "What is The ideal fisherman",
+"wager": "$1,601",
+"right": false
+}
+],
+"comment": "(Ken: The name of this classic about the joys of fishing--[*] by Izaak Walton.)",
+"note": "2026 Tournament of Champions quarterfinal game 3.",
+"game_id": 9362
+},
+"9359": {
+"show": 9480,
+"aired": "2026-01-16",
+"category": "AMERICAN NOVELISTS",
+"clue": "This author's wish to use different ink colors to represent multiple POVs was granted in 2012, 83 years after the novel's publication",
+"answer": "William Faulkner",
+"players": [
+{
+"name": "Stella",
+"response": "Who is Walker",
+"wager": "$6,300",
+"right": false
+},
+{
+"name": "Cameron",
+"response": "Who is [letter crossed out] Stein",
+"wager": "$5,601",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "Who is Fitzgerald",
+"wager": "$12,000",
+"right": false
+}
+],
+"comment": "[Ken reads \"POVs\" as \"points of view\".] ... (Ken: [To Stella] Who is Walker? As in Alice, I assume?) [Stella nods.] ... (Ken: [To Cameron] Stein, as in Gertrude?) ... (Ken: [*]'s The Sound and the Fury has many narrators, and it finally got published as he wished in colored ink--who is [*]?)",
+"note": "2026 Champions Wildcard final game 2.",
+"game_id": 9359
 }
 }
