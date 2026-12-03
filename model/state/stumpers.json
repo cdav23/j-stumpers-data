@@ -1,0 +1,396 @@
+{
+"9591": {
+"show": 9674,
+"aired": "2026-12-03",
+"category": "HISTORIC NAMES",
+"clue": "6 times he failed in scaling what's called in his own language the \"goddess mother of the world\" before he finally succeeded",
+"answer": "Tenzing Norgay",
+"players": [
+{
+"name": "Sophie",
+"response": "Who is Tenzig Norgay",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Nick",
+"response": "Who is Temzin",
+"wager": "$12,600",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who is Nguyen Tenguy",
+"wager": "$7,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Mike] You're all thinking of [*] who accompanied Edmund Hillary up Everest; unfortunately, it's Tenzing with an \"NG\". Sophie, you were the closest.)",
+"note": "",
+"game_id": 9591
+},
+"9590": {
+"show": 9673,
+"aired": "2026-12-02",
+"category": "OSCAR-WINNING ACTORS",
+"clue": "With only 2 words, he's the Best Actor Oscar winner with the fewest spoken lines in the 21st century",
+"answer": "Jean Dujardin",
+"players": [
+{
+"name": "Varun",
+"response": "Who is.. Chaplin",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who is Serkis",
+"wager": "$2,601",
+"right": false,
+"fixed": [
+"Serkin",
+"Serkis"
+]
+},
+{
+"name": "Miriam",
+"response": "Who is Johnson",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Ken: [To Mike] It is not Andy Serkis either, Mike.) ... (Ken: [To Miriam] The reason why there's so little dialogue is because it's a nearly silent movie about silent movies; it was The Artist and the Best Actor winner [*].)",
+"note": "",
+"game_id": 9590
+},
+"9584": {
+"show": 9667,
+"aired": "2026-11-24",
+"category": "NAMES IN THE HEAVENS",
+"clue": "A crater from 108 million years ago in the moon's southern highlands bears the first name of this astronomer who saw a 1572 supernova",
+"answer": "Tycho Brahe",
+"players": [
+{
+"name": "Ryan",
+"response": "Who is Galileo",
+"wager": "$2,700",
+"right": false
+},
+{
+"name": "Kyndal",
+"response": "Who is Galileo",
+"wager": "$1,001",
+"right": false
+},
+{
+"name": "Vince",
+"response": "Who is Galileo",
+"wager": "$2,400",
+"right": false
+}
+],
+"comment": "(Ken: [To Vince] No, the crater here is Tycho for the Danish [*].)",
+"note": "",
+"game_id": 9584
+},
+"9582": {
+"show": 9665,
+"aired": "2026-11-20",
+"category": "PLACE NAME MEANINGS",
+"clue": "In Ukrainian, it means \"wormwood\", also the name of a star in Revelation that poisons 1/3 of the Earth's water & causes many to die",
+"answer": "Chernobyl",
+"players": [
+{
+"name": "Carey",
+"response": "What is Kyev",
+"wager": "$3,700",
+"right": false
+},
+{
+"name": "Dave",
+"response": "What is Absinthe",
+"wager": "$15,399",
+"right": false
+},
+{
+"name": "Solomon",
+"response": "What is Crimea",
+"wager": "$18,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Solomon] A Ukrainian place name you might associate with poisoning or contamination--[*]... An ominous foreshadowing there.)",
+"note": "",
+"game_id": 9582
+},
+"9578": {
+"show": 9661,
+"aired": "2026-11-16",
+"category": "WELL-KNOWN AMERICANS",
+"clue": "His Time magazine obit says, \"He grew gross & paunchy & wore a bulletproof vest... He was 48\" & \"died like a rich Neapolitan”",
+"answer": "Al Capone",
+"players": [
+{
+"name": "Will",
+"response": "Who is Marlon Brando",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Kali",
+"response": "(blank)",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Josh",
+"response": "Who is Hughes",
+"wager": "$9,200",
+"right": false
+}
+],
+"comment": "(Ken: [To Josh] Hughes. Howard Hughes. No; [gesturing to Will] you were probably the closest, thinking of Brando, but it's a real life gangster, not someone who played one in a movie. This is [*]'s obituary.)",
+"note": "Will Goree game 5.",
+"game_id": 9578
+},
+"9573": {
+"show": 9656,
+"aired": "2026-11-09",
+"category": "AREAS OF LONDON",
+"clue": "The distinctive capes worn by those at a Dominican priory gave us the name of this district",
+"answer": "Blackfriars",
+"players": [
+{
+"name": "Siobhan",
+"response": "What is Greenwich",
+"wager": "$600",
+"right": false
+},
+{
+"name": "Betty",
+"response": "What is St. James",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Curtis",
+"response": "What is Croydon",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Curtis] Croydon, beautiful Croydon, I'm afraid not. This would be [*]; the friars wore black robes.)",
+"note": "",
+"game_id": 9573
+},
+"9572": {
+"show": 9655,
+"aired": "2026-11-06",
+"category": "CAMPAIGN SLOGANS",
+"clue": "A 1905 advertisement for a clothing sale said it offered one of these, the same as a campaign slogan",
+"answer": "square deal",
+"players": [
+{
+"name": "Sam",
+"response": "(blank)",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Betty",
+"response": "What is a hat on every head",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Jeremy",
+"response": "What is a teddy",
+"wager": "$9,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Jeremy] What is a teddy? No, but you thought of the right person; Teddy Roosevelt had just run for president promising a [*].)",
+"note": "",
+"game_id": 9572
+},
+"9566": {
+"show": 9649,
+"aired": "2026-10-29",
+"category": "AUTHORS",
+"clue": "In February 1924 Punch magazine published \"Teddy Bear\", a poem by this author then known as a humorist & playwright",
+"answer": "A.A. Milne",
+"players": [
+{
+"name": "Andrew",
+"response": "Who is Ferber",
+"wager": "$1,799",
+"right": false
+},
+{
+"name": "Stefanie",
+"response": "Who is Oscar Wilde",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "🧶 Sarah",
+"response": "Who is Mencken",
+"wager": "$13,301",
+"right": false
+}
+],
+"comment": "(Ken: [To Andrew] It is not Edna Ferber, I'm afraid.) ... (Ken: [To Sarah] No, it's called \"Teddy Bear\", and he went on to be one of the most famous chroniclers of a teddy bear ever--[*] of Winnie the Pooh fame. A playwright and humorist before he became a children's author.)",
+"note": "",
+"game_id": 9566
+},
+"9559": {
+"show": 9642,
+"aired": "2026-10-20",
+"category": "NATURAL WONDERS",
+"clue": "An inscription near the site of this landmark quotes Daniel Webster: God \"has hung out a sign to show that there He makes men\"",
+"answer": "the Old Man of the Mountain",
+"players": [
+{
+"name": "Amy",
+"response": "(blank)",
+"wager": "$1,999",
+"right": false
+},
+{
+"name": "Jim",
+"response": "What is Cape Cod",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "Anthony",
+"response": "What is the Grand Canyon",
+"wager": "$5,799",
+"right": false
+}
+],
+"comment": "(Ken: [To Amy] It was well drawn, though.) ... (Ken: [To Anthony] No, Daniel Webster was from New Hampshire; this is [*], the famous granite profile there.)",
+"note": "Anthony Cantor game 2.",
+"game_id": 9559
+},
+"9556": {
+"show": 9639,
+"aired": "2026-10-15",
+"category": "WELCOME TO PHILADELPHIA",
+"clue": "Eager to get started, he was the first non-Pennsylvanian to arrive at the Constitutional Convention",
+"answer": "James Madison",
+"players": [
+{
+"name": "Kim",
+"response": "Who is Hancock",
+"wager": "$1,001",
+"right": false
+},
+{
+"name": "Richard",
+"response": "Who was Jefferson",
+"wager": "$2,300",
+"right": false
+},
+{
+"name": "Eileen",
+"response": "Who is Hancock",
+"wager": "$3,199",
+"right": false
+}
+],
+"comment": "(Ken: [To Eileen] She wrote down Hancock as well. No, [*], both the Father of the Constitution and apparently the father punctuality, got there early.)",
+"note": "",
+"game_id": 9556
+},
+"9551": {
+"show": 9634,
+"aired": "2026-10-08",
+"category": "THE 15th CENTURY",
+"clue": "\"The eye of the east & of all Christendom has been destroyed ... O lady of the 7 hills\" is from a Greek poem in the wake of this event",
+"answer": "the fall of Constantinople (sacking of Byzantium)",
+"players": [
+{
+"name": "Lou",
+"response": "What is the fall of Troy",
+"wager": "$0",
+"right": false
+},
+{
+"name": "John",
+"response": "What is the sack of Byzanti",
+"wager": "$7,401",
+"right": false
+},
+{
+"name": "Greg",
+"response": "What is the sacking of Rome",
+"wager": "$7,300",
+"right": false
+}
+],
+"comment": "(Ken: [To John] The sack of Byzanti... and did not quite finish unfortunately.) ... (Ken: [To Greg] John was on the right track. Like Rome, Constantinople was built on seven hills, so we were talking about [*] in the 15th century.)",
+"note": "",
+"game_id": 9551
+},
+"9537": {
+"show": 9620,
+"aired": "2026-09-18",
+"category": "FICTIONAL CHARACTERS",
+"clue": "An outcast, this character plagues a hall called Heorot for a dozen years",
+"answer": "Grendel",
+"players": [
+{
+"name": "Holly",
+"response": "Who is Holden Caufield",
+"wager": "$7,402",
+"right": false
+},
+{
+"name": "Michael",
+"response": "(blank)",
+"wager": "$6,401",
+"right": false
+},
+{
+"name": "Mark",
+"response": "Who is Sauron",
+"wager": "$3,900",
+"right": false
+}
+],
+"comment": "(Ken: [To Mark] No, also not Sauron, but that's a little closer; Heorot is the hall in Beowulf, and the outcast character is the descendant of Cain, [*].)",
+"note": "",
+"game_id": 9537
+},
+"9533": {
+"show": 9616,
+"aired": "2026-09-14",
+"category": "TRANSPORTATION",
+"clue": "Bearing the name of an arthropod genus, this iconic vehicle first sold after WWII was designed by Italian engineer Corradino D'Ascanio",
+"answer": "the Vespa",
+"players": [
+{
+"name": "Emily",
+"response": "What is... a beetle",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "What is the Spyder",
+"wager": "$3,999",
+"right": false
+},
+{
+"name": "Bryan",
+"response": "What is a VW bug",
+"wager": "$8,401",
+"right": false
+}
+],
+"comment": "(Ken: No, you are all in Germany. The Italian vehicle is [*], Italian for wasp and a genus of hornet.)",
+"note": "Matthew Riggle game 3. First game of Season 43.",
+"game_id": 9533
+}
+}

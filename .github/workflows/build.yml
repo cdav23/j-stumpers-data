@@ -1,0 +1,47 @@
+name: Daily stumper
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "32 8 * * *"   # backup only; the main trigger is an outside call at 3:02 AM Eastern
+permissions:
+  contents: write
+concurrency:
+  group: daily-stumper
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Check last night's game and pick today's stumper
+        working-directory: model
+        run: |
+          git fetch -q origin feed || true
+          mkdir -p ../feed
+          git show origin/feed:today.json > ../feed/today.json 2>/dev/null || rm -f ../feed/today.json
+          python build_feed.py daily
+      - name: Publish the feed (feed branch, latest only)
+        run: |
+          mkdir -p /tmp/feed && cp feed/*.json /tmp/feed/
+          cd /tmp/feed
+          git init -q -b feed
+          git config user.name "j-stumpers-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Feed $(date -u '+%Y-%m-%d %H:%MZ')"
+          for i in 1 2 3; do git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" feed && exit 0; sleep 10; done
+          exit 1
+      - name: Save progress
+        run: bash .github/save_state.sh "Daily check $(date -u '+%Y-%m-%d')"
+      - name: Backfill one older season
+        working-directory: model
+        run: python build_feed.py backfill
+      - name: Save backfill progress
+        if: always()
+        run: bash .github/save_state.sh "Backfill $(date -u '+%Y-%m-%d')"
