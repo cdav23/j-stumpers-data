@@ -2106,5 +2106,35 @@
 "comment": "(Ken: Not the right book, Hester, although I do love that book.) ... (Ken: [To Steven] No, actually no horses in the book in question, I guess because they were so hard to draw; Maurice Sendak's [*]. I guess the Wild Things would have been more horse-like...) [Hester laughs.] (Ken: ...if he could've drawn horses.)",
 "note": "Steven Olson game 3.",
 "game_id": 9274
+},
+"9269": {
+"show": 9392,
+"aired": "2025-09-16",
+"category": "HISTORIC AMERICANS",
+"clue": "Upon this man's re-election, Karl Marx called him \"the single-minded son of the working class\"",
+"answer": "Abraham Lincoln",
+"players": [
+{
+"name": "Susan",
+"response": "Who is Andrew Jackson",
+"wager": "$3,399",
+"right": false
+},
+{
+"name": "Alex",
+"response": "Who has two thumbs and is happy to come in second",
+"wager": "$1",
+"right": false
+},
+{
+"name": "Paolo",
+"response": "Who wants to recreate that OK Go music video with me",
+"wager": "$1,026",
+"right": false
+}
+],
+"comment": "(Ken: It's a good guess, but it's not Jackson, Susan.) ... [Laughter after Alex's response is read] (Ken: I'm glad you had a good time, Alex. [Alex points to himself] It's this guy. You are correct with your own question, well done.) ... [Laughter as Ken reads Paolo's response] (Ken: You're taking advantage of Final Jeopardy! to do casting. Uh, I love that; get in touch with Paolo if you want to be in his music video. No, this is [*]; can't be much more working class than born in a log cabin--very compatible with Marxism.)",
+"note": "Paolo Pasco game 5.",
+"game_id": 9269
 }
 }
