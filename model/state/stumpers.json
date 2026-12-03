@@ -1052,5 +1052,215 @@
 "comment": "(Ken: That makes sense, but I'm afraid not the right book, Tim.) ... (Ken: [To Sapana] Also makes sense, but I'm afraid not The Phantom of the Opera either, Sapana.) ... (Ken: [To James] No, like Dracula, like Phantom of the Opera, it is a book they based a Universal monster movie on, but it's [*]. He's wearing the bandages because you can't see him otherwise.)",
 "note": "James Denison game 3.",
 "game_id": 9396
+},
+"9392": {
+"show": 9513,
+"aired": "2026-03-04",
+"category": "FINAL RESTING PLACES",
+"clue": "His burial site at the London church of St. Giles' Cripplegate includes a figure of a snake holding an apple",
+"answer": "John Milton",
+"players": [
+{
+"name": "nannono!",
+"response": "Who is William the Conqueror",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Aahil",
+"response": "Who is St. Patrick",
+"wager": "$4,800",
+"right": false
+},
+{
+"name": "Quentin",
+"response": "Who is Lister",
+"wager": "$2,002",
+"right": false
+}
+],
+"comment": "(Ken: [To Aahil] St. Patrick--ah, for the snakes; good thought, but I'm afraid that's not right either.) ... (Ken: [To Quentin] No, the snake and the apple, the fall of man; that's [*]'s final resting place.)",
+"note": "",
+"game_id": 9392
+},
+"9387": {
+"show": 9508,
+"aired": "2026-02-25",
+"category": "WORLD LANDMARKS",
+"clue": "Henry James said its \"immemorial gray pillars may serve to remind you of the enormous background of time\"",
+"answer": "Stonehenge",
+"players": [
+{
+"name": "Lauren",
+"response": "What the Parthenon",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Kevin",
+"response": "What is... the Lincoln Memorial",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "James",
+"response": "What is The Parthenon",
+"wager": "$5,400",
+"right": false
+}
+],
+"comment": "(Ken: [To Kevin] No, those are both too recent, actually.) ... (Ken: [To James] No, Henry James was noticing all the tourists that had started to show up at [*] to note \"the enormous background of time\".)",
+"note": "",
+"game_id": 9387
+},
+"9385": {
+"show": 9506,
+"aired": "2026-02-23",
+"category": "18th CENTURY AMERICA",
+"clue": "South Carolina's second-biggest cash crop in the mid-to-late 1700s was this inedible one named for a land far to the east",
+"answer": "indigo",
+"players": [
+{
+"name": "Katie",
+"response": "What is tobacco in",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Trey",
+"response": "What is cotton",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Zach",
+"response": "What is Ceylon Tea",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Katie] Oh, was going to change tobacco to?) (Katie: [*].) (Ken: That would have been a promising change, Katie.) ... (Ken: Katie's second impulse was right; [*], the blue dye named for India.)",
+"note": "",
+"game_id": 9385
+},
+"9382": {
+"show": 9503,
+"aired": "2026-02-18",
+"category": "AMERICAN AUTHORS",
+"clue": "She wrote the foreword for a 1971 cookbook sponsored by the Jackson Symphony League",
+"answer": "Eudora Welty",
+"players": [
+{
+"name": "Long",
+"response": "Who is Angelou",
+"wager": "$1,933",
+"right": false
+},
+{
+"name": "Roger",
+"response": "Who O'Connor Lee",
+"wager": "$10,600",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "Who is Flagg",
+"wager": "$4,801",
+"right": false
+}
+],
+"comment": "(Ken: [To Long] Maya Angelou, and it's not Maya Angelou, I'm afraid, Long.) ... (Ken: [To Roger] Crossed out maybe Harper Lee, put O'Connor. Flannery O'Connor?) (Roger: Yeah.) (Ken: I'm afraid that's not the right Southern woman.) ... (Ken: [To Andrew] Flagg. Fannie Flagg? No, it is a Southern woman, but the author from Jackson, Mississippi here--[*].)",
+"note": "2026 Jeopardy! Invitational Tournament final game 1.",
+"game_id": 9382
+},
+"9380": {
+"show": 9501,
+"aired": "2026-02-16",
+"category": "MEN OF RELIGION",
+"clue": "A 1660 book quoted Mary, Queen of Scots as saying she feared this man's prayers more than an army of men",
+"answer": "John Knox",
+"players": [
+{
+"name": "Alison",
+"response": "Who [Letter or two scratched out] These guys definitely won’t bet it alll",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "Who else thinks the best season of Jeopardy was…",
+"wager": "$38",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who James I",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Ken: That's probably true this time, Alison.) [Laughter] ... (Ken: Was what season, Andrew?... Ah, Season 38, right? I assume that was your season, Andrew?) (Andrew: Yeah, and Matt's.) (Ken: Ah, here we go. Season 38 reunion right here. Great season of Jeopardy!) ... (Ken: [To Matt] Mary, Queen of Scots as a Catholic feared [*], leader of the Scottish Reformation.)",
+"note": "2026 Jeopardy! Invitational Tournament semifinal game 2.",
+"game_id": 9380
+},
+"9377": {
+"show": 9498,
+"aired": "2026-02-11",
+"category": "1960s NOVEL CHARACTERS",
+"clue": "An article about autism in fictional characters included him, whose \"'reward' is to have his brave act go unrecognized\"",
+"answer": "Boo Radley",
+"players": [
+{
+"name": "Alison",
+"response": "Who is I hope they both bet everything :)",
+"wager": "$414",
+"right": false
+},
+{
+"name": "Isaac",
+"response": "Who is Randall",
+"wager": "$7,600",
+"right": false
+},
+{
+"name": "Josh",
+"response": "Who is Caulfield",
+"wager": "$7,600",
+"right": false
+}
+],
+"comment": "(Ken: [To Alison] Her response was \"I hope they both bet everything.\") [Laughter] (Ken: I don't know if you mean you want them to bet everything and get it right or get it wrong.) (Alison: The getting it wrong part is kind of key to my plan.) [Laughter] ... (Ken: [To Isaac] What did you wager? Everything--so far, Alison's plan is working.) ... (Ken: This fictional autistic character--[*], unsung heroism at the end of To Kill a Mockingbird. So, let's see if Alison was right. Josh bet...) [Audience groans] (Ken: He did it! He bet everything. He drops down to $0 as well. And with $2,786, Alison just manifested a spot in the semifinals.)",
+"note": "2026 Jeopardy! Invitational Tournament quarterfinal game 5.",
+"game_id": 9377
+},
+"9375": {
+"show": 9496,
+"aired": "2026-02-09",
+"category": "20th CENTURY LITERARY NAMES",
+"clue": "In 1950 he won a Tony for Best Play & 18 years after his 1965 death, he would go on to win 2 Tonys for a musical",
+"answer": "T.S. Eliot",
+"players": [
+{
+"name": "Drew",
+"response": "Who is Miller",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "T.L.",
+"response": "Who is Capote",
+"wager": "$5,399",
+"right": false
+},
+{
+"name": "Liz!",
+"response": "Who is Hudson",
+"wager": "$4,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Drew] No, it is not Arthur Miller, I'm afraid.) ... (Ken: [To Liz] No, the musical to think of here was Cats; [*] won the posthumous Tonys.)",
+"note": "2026 Jeopardy! Invitational Tournament quarterfinal game 3.",
+"game_id": 9375
 }
 }
