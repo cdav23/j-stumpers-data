@@ -1926,5 +1926,185 @@
 "comment": "(Ken: [To Tom] No, I'm afraid one of those is correct; the zero in particular took longer to dial back in those days.) (Tom: Yep. Yep.) (Ken: So it was not 202, for one thing.) ... (Ken: [To Dargan] [***]--that's correct, Chicago. [*]--that's correct, New York. But he also put 202. In fact, [**] for Los Angeles was the third one.)",
 "note": "Tom Devlin game 1.",
 "game_id": 9294
+},
+"9287": {
+"show": 9410,
+"aired": "2025-10-10",
+"category": "CLASSIC DRAMA",
+"clue": "The line \"Was this the face that launched a thousand ships?\" is asked by this title character in a play written in the 16th century",
+"answer": "Faustus",
+"players": [
+{
+"name": "Dave",
+"response": "Who Titus Andronicus",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "Aimée",
+"response": "Who is Nope",
+"wager": "$12,001",
+"right": false
+},
+{
+"name": "Spencer",
+"response": "Who is Trolius",
+"wager": "$16,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Spencer] This character is describing Helen of Troy because he wants the Devil to summon Helen for him; it's Doctor [*] in Marlowe's play about [*].)",
+"note": "",
+"game_id": 9287
+},
+"9284": {
+"show": 9407,
+"aired": "2025-10-07",
+"category": "SCIENCE RECORDS",
+"clue": "It was introduced in 1992 & the record 43.3 was set in the high Andes, where stratospheric ozone levels are naturally low",
+"answer": "the UV index",
+"players": [
+{
+"name": "Slade",
+"response": "What is cloud level",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Claudine",
+"response": "What is lifelong dream ☑︎",
+"wager": "$4,300",
+"right": false
+},
+{
+"name": "TJ",
+"response": "What is the greenhouse ca",
+"wager": "$200",
+"right": false
+}
+],
+"comment": "(Ken: [To Claudine] I assume being on Jeopardy!, right?) [Claudine nods.] ... (TJ: Maybe, maybe a cap? I thought it sounded sweet.) (Ken: No, you come from cloudy, foggy San Francisco, but if you come from a sunny place, you have to worry more about [*], and that's what was very high in the Andes.) ... (Ken: One more win gets him into the Tournament of Champions. We'll find out what happens tomorrow.)",
+"note": "TJ Fisher game 4.",
+"game_id": 9284
+},
+"9283": {
+"show": 9406,
+"aired": "2025-10-06",
+"category": "TV 2025",
+"clue": "The star of this new streaming drama said, \"Nobody could gain a pound, lose a pound... we had to look exactly the same for 7 months\"",
+"answer": "The Pitt",
+"players": [
+{
+"name": "Brian",
+"response": "What is Severence",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Kate",
+"response": "What is the Biggest Loser",
+"wager": "$0",
+"right": false
+},
+{
+"name": "TJ",
+"response": "What is the very sad diet",
+"wager": "$165",
+"right": false
+}
+],
+"comment": "[Kate's response was revealed first.] (Ken: [To Kate] That would be an unusual season of The Biggest Loser, if...) [Laughter] (Ken: ...if no one gained or lost weight.) ... (Ken: [To TJ] What is the very sad diet?) [Laughter] (Ken: Yeah, I think I've been on that diet before where nobody loses a pound. No, nobody could change their appearance because this whole show is set in a single ER shift. What is [*]?) ... (Ken: TJ will be back tomorrow going for a third win. We'll see you then.) [ERRATUM: Ken's statement was incorrect. TJ won his third game.]",
+"note": "TJ Fisher game 3.",
+"game_id": 9283
+},
+"9281": {
+"show": 9404,
+"aired": "2025-10-02",
+"category": "ANIMALS",
+"clue": "This 4-legged celebrity was named by his owner's employee, who once worked for a diplomat at the League of Nations",
+"answer": "Secretariat",
+"players": [
+{
+"name": "Alan",
+"response": "Who is Benji",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "Who is... Toto",
+"wager": "$5,700",
+"right": false
+},
+{
+"name": "TJ",
+"response": "Who is Francis",
+"wager": "$9,311",
+"right": false
+}
+],
+"comment": "(Ken: [To TJ] The talking mule, I guess?) (TJ: Why not?) (Ken: You're closer. You two thought of dogs, but a lot of celebrity animals are horses. And the League of Nations, like the United Nations, had a [*]. [*] the race horse, named in that way.)",
+"note": "TJ Fisher game 1.",
+"game_id": 9281
+},
+"9280": {
+"show": 9403,
+"aired": "2025-10-01",
+"category": "WORDS FROM WORLD WAR II",
+"clue": "As they lived below the surface of daily life, Jews who hid in Berlin in WWII were called human these, a German-derived word",
+"answer": "U-boats",
+"players": [
+{
+"name": "Curtis",
+"response": "What is IDK",
+"wager": "$799",
+"right": false
+},
+{
+"name": "James",
+"response": "What is Moles",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "What is I love you, Kai",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Curtis] It's true; you do not K, but we can't give you credit for that.) ... (Ken: [To Lisa] No, these people who were hidden were known as human [*] because they were beneath the surface, ironically enough.)",
+"note": "",
+"game_id": 9280
+},
+"9274": {
+"show": 9397,
+"aired": "2025-09-23",
+"category": "CHILDREN'S BOOKS",
+"clue": "Realizing he couldn't draw horses, the man behind this 1963 book drew the title characters purely from his imagination",
+"answer": "Where the Wild Things Are",
+"players": [
+{
+"name": "Hester",
+"response": "What Harold and the Purple Crayon",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What is Black Beauty",
+"wager": "$2,401",
+"right": false
+},
+{
+"name": "Steven",
+"response": "What is... My Little Pony",
+"wager": "$17,117",
+"right": false
+}
+],
+"comment": "(Ken: Not the right book, Hester, although I do love that book.) ... (Ken: [To Steven] No, actually no horses in the book in question, I guess because they were so hard to draw; Maurice Sendak's [*]. I guess the Wild Things would have been more horse-like...) [Hester laughs.] (Ken: ...if he could've drawn horses.)",
+"note": "Steven Olson game 3.",
+"game_id": 9274
 }
 }
