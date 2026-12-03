@@ -61,7 +61,15 @@ def season_games(season):
     page = get("showseason.php?season=%s" % season)
     if page is None:
         return None
-    return re.findall(r'showgame\.php\?game_id=(\d+)"[^>]*>&#35;\d+, aired&#160;([\d-]+)', page)
+    return re.findall(r'showgame\.php\?game_id=(\d+)"[^>]*>&#35;(\d+), aired&#160;([\d-]+)', page)
+
+
+def first_show(st, season, games):
+    """Season's first show number (episode = show - first + 1), remembered in state."""
+    firsts = st.setdefault("season_first", {})
+    if games:
+        firsts[str(season)] = min(int(sh) for _, sh, _ in games)
+    return firsts.get(str(season))
 
 
 def current_season():
@@ -70,7 +78,7 @@ def current_season():
     return max(nums) if nums else None
 
 
-def check_game(gid, st, pool):
+def check_game(gid, st, pool, season=None, first=None):
     """Fetch one game; returns False if its Final isn't archived yet."""
     page = get("showgame.php?game_id=%s" % gid)
     if page is None:
@@ -81,6 +89,10 @@ def check_game(gid, st, pool):
     st["seen"].append(int(gid))
     if is_stumper(g):
         g["game_id"] = int(gid)
+        if season is not None:
+            g["season"] = int(season)
+            if first:
+                g["ep"] = g["show"] - first + 1
         pool[str(gid)] = g
         print("STUMPER", g["aired"], g["category"], flush=True)
     return True
@@ -97,6 +109,25 @@ def fold(v):
     if isinstance(v, dict):
         return {k: fold(x) for k, x in v.items()}
     return v
+
+
+def fill_episodes(st, pool):
+    """Give older pool entries their season/episode (one season page per season that needs it)."""
+    if all("ep" in g for g in pool.values()):
+        return
+    oldest = 1 if st["backfill_next"] == "done" else st["backfill_next"] + 1
+    for s in range(st["current_season"], oldest - 1, -1):
+        need = [g for g in pool.values() if "ep" not in g]
+        if not need:
+            break
+        games = season_games(s)
+        if not games:
+            continue
+        first = first_show(st, s, games)
+        ids = {gid for gid, _, _ in games}
+        for g in need:
+            if str(g["game_id"]) in ids:
+                g["season"], g["ep"] = s, g["show"] - first + 1
 
 
 def today_et():
@@ -120,11 +151,13 @@ def daily():
         print("new season", cur, flush=True)
     st["current_season"] = cur
     games = season_games(cur) or []
+    first = first_show(st, cur, games)
     today = today_et()
-    for gid, aired in sorted(games, key=lambda g: g[1]):
+    for gid, _, aired in sorted(games, key=lambda g: g[2]):
         if int(gid) in seen or aired >= today.isoformat():
             continue
-        check_game(gid, st, pool)
+        check_game(gid, st, pool, cur, first)
+    fill_episodes(st, pool)
     # pick today's stumper (once per day)
     if (st.get("today") or {}).get("date") != today.isoformat() and pool:
         left = [k for k in pool if k not in set(st["shown"])]
@@ -158,15 +191,16 @@ def backfill(budget_min=150):
     games = season_games(s)
     if games is None:
         return
+    first = first_show(st, s, games)
     seen = set(st["seen"])
-    todo = [g for g, _ in games if int(g) not in seen]
+    todo = [g for g, _, _ in games if int(g) not in seen]
     print("season", s, len(games), "games,", len(todo), "to fetch", flush=True)
     missing = 0
     for n, gid in enumerate(todo, 1):
         if time.time() - t0 > budget_min * 60:
             print("time budget used; will resume next run", flush=True)
             break
-        if not check_game(gid, st, pool):
+        if not check_game(gid, st, pool, s, first):
             missing += 1
         if n % 20 == 0:
             save(STATE, st)
