@@ -4810,5 +4810,133 @@
 "game_id": 8841,
 "season": 40,
 "ep": 131
+},
+"8839": {
+"show": 9054,
+"aired": "2024-03-07",
+"category": "ANCIENT DRAMA",
+"clue": "From the 470s B.C., Aeschylus' earliest surviving work has this title; he'd fought them repeatedly in the preceding years",
+"answer": "The Persians",
+"players": [
+{
+"name": "Jared",
+"response": "What is take the online test This could be you",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Ike",
+"response": "What is The Spartans",
+"wager": "$10,400",
+"right": false
+},
+{
+"name": "Ben! 文瀚",
+"response": "What is The Censors",
+"wager": "$5,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Ike] You chose the wrong enemy of Athens, I'm afraid.) ... (Ken: Aeschylus's first play that survives--[*]; he was a veteran of the Persian wars.)",
+"note": "2024 Tournament of Champions semifinal game 1.",
+"game_id": 8839,
+"season": 40,
+"ep": 129
+},
+"8833": {
+"show": 9048,
+"aired": "2024-02-28",
+"category": "1950s POLITICS",
+"clue": "In 1959 Bob Bartlett & Hiram Fong each won a coin flip to gain this alliterative title",
+"answer": "senior senator",
+"players": [
+{
+"name": "Nick",
+"response": "What is a state senator",
+"wager": "$2,399",
+"right": false
+},
+{
+"name": "Jake",
+"response": "What is state senator",
+"wager": "$12,401",
+"right": false
+},
+{
+"name": "Yogesh",
+"response": "What is president pro tempore",
+"wager": "$2,001",
+"right": false
+}
+],
+"comment": "(Ken: When Alaska and Hawaii joined the Union in 1959, there was no way to know which of their senators was the [*], so they flipped a coin to determine who was senior and who was junior senator.)",
+"note": "2024 Tournament of Champions quarterfinal game 4.",
+"game_id": 8833,
+"season": 40,
+"ep": 123
+},
+"8829": {
+"show": 9044,
+"aired": "2024-02-22",
+"category": "ON VACATION IN ITALY",
+"clue": "About 30 miles from Florence, a little hill gives this tiny Tuscan town its name, familiar to American visitors",
+"answer": "Monticello",
+"players": [
+{
+"name": "Mira",
+"response": "What is... uh oh (in Italian) Go Deb & Jesse",
+"wager": "$5,600",
+"right": false
+},
+{
+"name": "Deb",
+"response": "What sorry I forgot... [arrow] thanks Mom + Dad",
+"wager": "$10,300",
+"right": false
+},
+{
+"name": "Jesse",
+"response": "What is Washington",
+"wager": "$19,800",
+"right": false
+}
+],
+"comment": "(Deb: I forgot to thank them earlier.) ... (Ken: Italian for \"little hill\"--[*], like Thomas Jefferson's home.)",
+"note": "2024 Champions Wildcard Group 2 final game 2.",
+"game_id": 8829,
+"season": 40,
+"ep": 119
+},
+"8824": {
+"show": 9039,
+"aired": "2024-02-15",
+"category": "LANDMARKS",
+"clue": "The distance between its 2 legs at ground level is 630 feet, making it as wide as it is tall",
+"answer": "the Gateway Arch",
+"players": [
+{
+"name": "David",
+"response": "What is the Eiffel Tower",
+"wager": "$7,600",
+"right": false
+},
+{
+"name": "James",
+"response": "What is Christ the Redeemer",
+"wager": "$12,800",
+"right": false
+},
+{
+"name": "Diandra",
+"response": "What is the Eiffel Tower",
+"wager": "$1,001",
+"right": false
+}
+],
+"comment": "(Ken: [To David] What is the Eiffel Tower? Sorry, that's not correct; quite a bit taller than it is wide.) ... (Ken: [To James] What is Christ the Redeemer? The statue in South America?) ... (Ken: This is [*] in St. Louis; you can actually inscribe the arch in a square.)",
+"note": "2024 Champions Wildcard Group 2 quarterfinal game 9.",
+"game_id": 8824,
+"season": 40,
+"ep": 114
 }
 }
