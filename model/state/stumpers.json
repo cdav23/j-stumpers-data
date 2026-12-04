@@ -5486,5 +5486,133 @@
 "game_id": 8653,
 "season": 40,
 "ep": 33
+},
+"8625": {
+"show": 8950,
+"aired": "2023-10-13",
+"category": "ROYALTY",
+"clue": "Before his death in 2005, he said he was \"probably the last head of state to be able to recognize all his compatriots in the street\"",
+"answer": "Prince Rainier (III of Monaco)",
+"players": [
+{
+"name": "Joe",
+"response": "Who is King Hussein",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Lawrence",
+"response": "Who is King Rainier",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Sam",
+"response": "Who is Juan Carlos I",
+"wager": "$1,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Joe] It's not a bad guess, King of Jordan.) ... (Ken: Lawrence, I think you're thinking of the right guy--[*]; unfortunately, Monaco does not have kings.)",
+"note": "2023 Champions Wildcard Spades semifinal game 1.",
+"game_id": 8625,
+"season": 40,
+"ep": 25
+},
+"8619": {
+"show": 8948,
+"aired": "2023-10-11",
+"category": "FINE ART",
+"clue": "An early owner of this 1889 painting full of blue & green noted how well the artist \"understood the exquisite nature of flowers!\"",
+"answer": "Irises",
+"players": [
+{
+"name": "Robert",
+"response": "What is Love you Mom and Dad",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Karla",
+"response": "What is Water Lilies",
+"wager": "$7,600",
+"right": false
+},
+{
+"name": "Sam",
+"response": "What is even happening right now",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: What is \"Love you Mom and Dad\"? That is always the correct response, well done.) [Laughter] (Ken: They will probably let you double your money, but that can't come from me...) ... (Ken: [Reading Sam's response] What is even happening right now?!?) [Laughter] (Ken: Well, the correct response is van Gogh's [*].)",
+"note": "2023 Champions Wildcard Spades quarterfinal game 8.",
+"game_id": 8619,
+"season": 40,
+"ep": 23
+},
+"8598": {
+"show": 8941,
+"aired": "2023-10-02",
+"category": "PRESIDENTIAL PROCLAMATIONS",
+"clue": "Both issued in April, 80 years apart, the first proclamations by these 2 presidents each declared national days of mourning",
+"answer": "Andrew Johnson & Harry Truman",
+"players": [
+{
+"name": "Emily",
+"response": "Who is Abraham Lincoln",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Burt :)",
+"response": "Who are Lincoln and Truman",
+"wager": "$7,200",
+"right": false
+},
+{
+"name": "Dane",
+"response": "Who are Lincoln & FD|",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Dane] It is after the deaths of Lincoln and FDR, but it was their successors; it was [*] and [**] that declared those national days of mourning. Lincoln, obviously, didn't know in advance.)",
+"note": "2023 Champions Wildcard Spades quarterfinal game 1.",
+"game_id": 8598,
+"season": 40,
+"ep": 16
+},
+"8596": {
+"show": 8940,
+"aired": "2023-09-29",
+"category": "U.S. SENATE HISTORY",
+"clue": "In 1805, after 4 years presiding over the Senate, he left the chamber, calling it \"a sanctuary; a citadel of law, of order\"",
+"answer": "Aaron Burr",
+"players": [
+{
+"name": "Barb",
+"response": "Who Richard Todd ❤",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Michalle",
+"response": "Who Jefferson",
+"wager": "$10,700",
+"right": false
+},
+{
+"name": "Jilana",
+"response": "Who is James Madison",
+"wager": "$2,201",
+"right": false
+}
+],
+"comment": "(Ken: [To Barb] Is that someone you know?) (Barb: That's my husband.) (Ken: Aw, husband. Sadly, he was not the president of the Senate in 1805...) ... (Ken: The president of the Senate back then would have been the vice president.) (Jilana: Oh.) (Ken: This was [*] leaving the Senate chamber--not a big law and order guy, which is why he had to give the big speech, I guess.)",
+"note": "2023 Second Chance competition week 3, final game 2.",
+"game_id": 8596,
+"season": 40,
+"ep": 15
 }
 }
