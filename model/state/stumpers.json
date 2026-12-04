@@ -4202,5 +4202,101 @@
 "game_id": 9010,
 "season": 41,
 "ep": 11
+},
+"9009": {
+"show": 9165,
+"aired": "2024-09-20",
+"category": "ISLAND CHAINS",
+"clue": "Named for a Spanish queen, this Pacific island chain was a starting point for famous explorations of 1960 & 2012",
+"answer": "the Mariana Islands",
+"players": [
+{
+"name": "Sarah",
+"response": "What are the Antilles",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Santhosh",
+"response": "What are the Isabella island",
+"wager": "$9,400",
+"right": false
+},
+{
+"name": "Jen",
+"response": "What is Isabella",
+"wager": "$1,050",
+"right": false
+}
+],
+"comment": "(Ken: This exploration in 2012 was James Cameron going down to the bottom of the Mariana Trench--what are [*]?)",
+"note": "",
+"game_id": 9009,
+"season": 41,
+"ep": 10
+},
+"9001": {
+"show": 9158,
+"aired": "2024-09-11",
+"category": "WORLD BORDERS",
+"clue": "After Canada & the U.S., these 2 countries share the longest land border at more than 4,700 miles",
+"answer": "Russia & Kazakhstan",
+"players": [
+{
+"name": "Kristen",
+"response": "What are Russia & China",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Ben",
+"response": "What are Chile and Argentina",
+"wager": "$3,801",
+"right": false
+},
+{
+"name": "Will",
+"response": "What are Russia & China",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Ben] I believe that's in third place after U.S. and Canada.)",
+"note": "",
+"game_id": 9001,
+"season": 41,
+"ep": 3
+},
+"9000": {
+"show": 9157,
+"aired": "2024-09-10",
+"category": "SIGNS & SYMBOLS",
+"clue": "Via a diplomatic conference in 2005, a diamond was added to supplement these 2 symbols, thought by some to have religious meaning",
+"answer": "a (red) cross & a (red) crescent",
+"players": [
+{
+"name": "Mary Catherine",
+"response": "What are a star and cre",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Adam",
+"response": "(blank)",
+"wager": "$2,601",
+"right": false
+},
+{
+"name": "Will",
+"response": "(blank)",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Will] Dora the Explorer fan?) (Will: Yes.) (Ken: This has to do with aid workers and medical workers who have long worn [*] or [**], but now to convey a non-religious neutrality, they can wear a red crystal, a diamond shape as well.)",
+"note": "",
+"game_id": 9000,
+"season": 41,
+"ep": 2
 }
 }
