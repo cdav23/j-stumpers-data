@@ -2278,5 +2278,37 @@
 "game_id": 9269,
 "season": 42,
 "ep": 7
+},
+"9251": {
+"show": 9374,
+"aired": "2025-07-10",
+"category": "CHART TOPPERS",
+"clue": "His mother named him after her dream car but he topped the charts in 2019 under this moniker",
+"answer": "Lil Nas X",
+"players": [
+{
+"name": "Austin",
+"response": "Who is Bruno Mar",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Scott",
+"response": "Who is Jelly Roll",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "Jolynda",
+"response": "Who is the Weekend",
+"wager": "$5,001",
+"right": false
+}
+],
+"comment": "(Ken: [To Jolynda] No, Montero Lamar Hall, named for the Mitsubishi Montero, better known to us as [*].)",
+"note": "Scott Riccardi game 6.",
+"game_id": 9251,
+"season": 41,
+"ep": 219
 }
 }
