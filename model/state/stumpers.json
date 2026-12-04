@@ -5358,5 +5358,133 @@
 "game_id": 8696,
 "season": 40,
 "ep": 52
+},
+"8691": {
+"show": 8973,
+"aired": "2023-11-15",
+"category": "WASHINGTON, D.C.",
+"clue": "It was proposed in Congress in 1926 in honor of a big 150th anniversary; it opened 17 years later",
+"answer": "the Jefferson Memorial",
+"players": [
+{
+"name": "Kit",
+"response": "What the Lincoln Memorial",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Leah",
+"response": "What is the Washington Monument",
+"wager": "$15,400",
+"right": false
+},
+{
+"name": "Henry",
+"response": "What is the Constitution Hall",
+"wager": "$16,700",
+"right": false
+}
+],
+"comment": "(Ken: [To Leah] Sorry, no, that was a 19th century project.) ... (Ken: [To Leah] So you're going to lose... all of it.) (Leah: Gotta bet it all.) ... (Ken: 150 years before 1926 gives us 1776--this is [*], for the author of the Declaration of Independence.)",
+"note": "2023 Champions Wildcard Clubs quarterfinal game 5.",
+"game_id": 8691,
+"season": 40,
+"ep": 48
+},
+"8662": {
+"show": 8965,
+"aired": "2023-11-03",
+"category": "BRITISH HISTORY",
+"clue": "At Leicester Cathedral in March 2015, the Archbishop of Canterbury led a religious ceremony for this deceased English monarch",
+"answer": "Richard III",
+"players": [
+{
+"name": "T.J.",
+"response": "Who is heath ledger love you, Mom",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "Leah",
+"response": "Who is Prince Phillip",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Aaron",
+"response": "(blank)",
+"wager": "$32",
+"right": false
+}
+],
+"comment": "(Ken: What is Heath Ledger, love you, Mom?) [Laughter] ... (Ken: No, this was the reinterment of [*], whose body had recently been rediscovered in Leicester.) ... (Ken: $32--that's your kids' age, I assume--the sum of it?) [Aaron kisses two fingers and points them to the audience.] (Aaron: Let's go, Chad! Let's go!)",
+"note": "2023 Champions Wildcard Diamonds semifinal game 2.",
+"game_id": 8662,
+"season": 40,
+"ep": 40
+},
+"8658": {
+"show": 8962,
+"aired": "2023-10-31",
+"category": "NAME'S THE SAME",
+"clue": "This first name is shared by a character introduced in 1941 & a member of royalty who is sixth in line to the British throne",
+"answer": "Archie",
+"players": [
+{
+"name": "Katie",
+"response": "What is Beat",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Aaron",
+"response": "What is Charlotte",
+"wager": "$3,202",
+"right": false
+},
+{
+"name": "Hari",
+"response": "What is James",
+"wager": "$11,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Katie] What is... Beatrice? I don't know; we'll never know.) ... (Ken: [To Aaron] I think she's higher than six.) ... (Ken: The name in common here is [*]; [*] Andrews of Riverdale began comic book life in 1941 and of course, Harry and Meghan's son, the Prince of Sussex, Prince [*].)",
+"note": "2023 Champions Wildcard Diamonds quarterfinal game 8.",
+"game_id": 8658,
+"season": 40,
+"ep": 37
+},
+"8653": {
+"show": 8958,
+"aired": "2023-10-25",
+"category": "HISTORIC LETTERS",
+"clue": "A letter from him begins, \"On the thirty-third day after I had left Cadiz, I reached the Indian Ocean\"",
+"answer": "(Christopher) Columbus",
+"players": [
+{
+"name": "Phillip",
+"response": "Who is Marco Polo",
+"wager": "$800",
+"right": false
+},
+{
+"name": "Carlos",
+"response": "Who is Vasco Magellan",
+"wager": "$13,400",
+"right": false
+},
+{
+"name": "Emily",
+"response": "Who is Marco Polo",
+"wager": "$1,601",
+"right": false
+}
+],
+"comment": "(Ken: There's a twist here, which is that the explorer in question thought he was in the Indian Ocean but was, in fact, in the Caribbean; it was [*]'s bad geography that made his voyages a success.)",
+"note": "2023 Champions Wildcard Diamonds quarterfinal game 4.",
+"game_id": 8653,
+"season": 40,
+"ep": 33
 }
 }
