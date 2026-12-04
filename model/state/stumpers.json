@@ -4298,5 +4298,101 @@
 "game_id": 9000,
 "season": 41,
 "ep": 2
+},
+"8991": {
+"show": 9148,
+"aired": "2024-07-17",
+"category": "LITERARY CHARACTERS",
+"clue": "In a 1980 National Book Award winner, we learn this title character gets his name from the rank of his late dad--technical sergeant",
+"answer": "(T.S.) Garp",
+"players": [
+{
+"name": "Zach",
+"response": "Who is Smith",
+"wager": "$1,800",
+"right": false
+},
+{
+"name": "Nella",
+"response": "(blank)",
+"wager": "$3,599",
+"right": false
+},
+{
+"name": "Jay",
+"response": "(blank)",
+"wager": "$5,300",
+"right": false
+}
+],
+"comment": "(Ken: Technical sergeant is what the T.S. stands for in [*], John Irving's The World According to [*].)",
+"note": "",
+"game_id": 8991,
+"season": 40,
+"ep": 223
+},
+"8990": {
+"show": 9147,
+"aired": "2024-07-16",
+"category": "1960s PEOPLE",
+"clue": "He said that California prison psych tests he took were ones he had designed, so he made himself look docile & unlikely to escape; then he did",
+"answer": "Dr. Timothy Leary",
+"players": [
+{
+"name": "Erika",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Isaac",
+"response": "Who is Manson",
+"wager": "$14,000",
+"right": false
+},
+{
+"name": "Jay",
+"response": "Who is Manson",
+"wager": "$14,401",
+"right": false
+}
+],
+"comment": "(Ken: No, this is [*], first the psychologist, then the inmate.) ... (Ken: We'll see Isaac back for the Tournament of Champions. And I hope we see you back here tomorrow. So long.)",
+"note": "Isaac Hirsch game 10.",
+"game_id": 8990,
+"season": 40,
+"ep": 222
+},
+"8981": {
+"show": 9138,
+"aired": "2024-07-03",
+"category": "HISTORIC WOMEN",
+"clue": "In the 16th century, she changed the \"EW\" in her family name to a \"U\" to help her new French in-laws spell it more easily",
+"answer": "Mary, Queen of Scots (Mary Stuart)",
+"players": [
+{
+"name": "Kelly",
+"response": "(blank)",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Dana",
+"response": "Who is -",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Isaac",
+"response": "Who is uhhh",
+"wager": "$615",
+"right": false
+}
+],
+"comment": "(Ken: This was [*] marrying the dauphin of France in 1558; [**] had to change her name to \"U-A\" because they don't have a \"W\" in France.)",
+"note": "Isaac Hirsch game 1.",
+"game_id": 8981,
+"season": 40,
+"ep": 213
 }
 }
