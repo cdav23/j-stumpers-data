@@ -3590,5 +3590,133 @@
 "game_id": 9094,
 "season": 41,
 "ep": 92
+},
+"9082": {
+"show": 9237,
+"aired": "2024-12-31",
+"category": "THEATER ETYMOLOGY",
+"clue": "A centuries-old type of performance, this word includes Greek roots meaning \"imitator of all\"",
+"answer": "pantomime",
+"players": [
+{
+"name": "Mike",
+"response": "What silog siloquiy",
+"wager": "$8,200",
+"right": false
+},
+{
+"name": "Scott",
+"response": "What is 3rd Chance Competition",
+"wager": "$5,001",
+"right": false
+},
+{
+"name": "Kaitlin",
+"response": "What are impressions",
+"wager": "$5,999",
+"right": false
+}
+],
+"comment": "(Ken: Looks like it was going to be \"soliloquy\"; it's not correct, Mike, don't sweat the spelling.) ... [The audience laughs when Scott's response is revealed.] (Ken: Well, we may see you there because I'm afraid that's incorrect, Scott.) ... (Ken: [To Kaitlin] That's not correct; it's probably the closest. The roots here are \"pan\" and \"mimo\" so [*] is correct.)",
+"note": "2024-2025 Second Chance competition week 1, semifinal game 2. With Happy New Year message from the Jeopardy! control room.",
+"game_id": 9082,
+"season": 41,
+"ep": 82
+},
+"9074": {
+"show": 9230,
+"aired": "2024-12-20",
+"category": "MOVIES & THE LAW",
+"clue": "\"Drafters... have to have a little fun sometimes\", said the author of this law when asked if he was inspired by 1931's \"Little Caesar\"",
+"answer": "the RICO Act",
+"players": [
+{
+"name": "Joe",
+"response": "What is the Taft-Hartley Act",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Laura",
+"response": "(blank)",
+"wager": "$4,600",
+"right": false
+},
+{
+"name": "Maria",
+"response": "What is Jackie The Child ar",
+"wager": "$10,001",
+"right": false
+}
+],
+"comment": "(Ken: [To Maria] The name of the gangster in Little Caesar is Rico--Little Rico and why the Racketeer Influenced and Corrupt Organization Act is [*].) ... (Maria: Go big or go home.)",
+"note": "Laura Faddah game 2.",
+"game_id": 9074,
+"season": 41,
+"ep": 75
+},
+"9073": {
+"show": 9229,
+"aired": "2024-12-19",
+"category": "SUPER BOWL HISTORY",
+"clue": "It's the only team to play in the Super Bowl before Neil Armstrong's Moon walk that has not been back to the Big Game since",
+"answer": "the Jets",
+"players": [
+{
+"name": "Neal",
+"response": "What is The Cleveland Browns",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Eric",
+"response": "What is giants",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Laura",
+"response": "What is Houston",
+"wager": "$2,400",
+"right": false
+}
+],
+"comment": "(Ken: [To Neal] And I'm afraid that's not one of the teams that played in an early Super Bowl.) ... (Ken: [To Laura] No; the Packers, the Colts, the Raiders and the Chiefs have all been back, but the winners of Super Bowl III, [*], are having a pretty rough 55-year streak, I think.)",
+"note": "Laura Faddah game 1.",
+"game_id": 9073,
+"season": 41,
+"ep": 74
+},
+"9070": {
+"show": 9226,
+"aired": "2024-12-16",
+"category": "GEOGRAPHY",
+"clue": "Jebel Musa in Morocco & Mount Hacho near Ceuta are candidates for the southern half of this pair",
+"answer": "the Pillars of Hercules",
+"players": [
+{
+"name": "Henry",
+"response": "What is I had Fun",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What are Straits of Gibraltar",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Ashley",
+"response": "What are Everest + K2",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: You're in the right spot, Matt, but that's not correct. It's not the strait itself.) ... (Ken: No, Matt was in the right part of the world. These are the two high points on either side of the Strait of Gibraltar; the ancients called those [*]. So it's the Rock of Gibraltar in the north, and one of these two in the south.)",
+"note": "Ashley Chan game 3.",
+"game_id": 9070,
+"season": 41,
+"ep": 71
 }
 }
