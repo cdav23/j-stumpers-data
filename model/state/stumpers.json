@@ -3302,5 +3302,293 @@
 "game_id": 9125,
 "season": 41,
 "ep": 118
+},
+"9117": {
+"show": 9265,
+"aired": "2025-02-07",
+"category": "EUROPEAN HISTORY",
+"clue": "At his trial, revolutionaries referred to the deposed Louis XVI with this last name, one used previously for a dynasty",
+"answer": "Capet",
+"players": [
+{
+"name": "Adriana",
+"response": "What is Merovingian",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Neilesh",
+"response": "What Valois",
+"wager": "$11,400",
+"right": false
+},
+{
+"name": "Isaac",
+"response": "What is Bourbon",
+"wager": "$9,001",
+"right": false
+}
+],
+"comment": "[Neilesh's response was revealed first.] ... (Ken: [To Isaac] His attempt? Louis's actual dynasty. No. In fact, he was called Citizen Louis [*] at his trial, Marie Antoinette was the widow [*], so an even older French dynasty.)",
+"note": "2025 Tournament of Champions final game 1.",
+"game_id": 9117,
+"season": 41,
+"ep": 110
+},
+"9111": {
+"show": 9260,
+"aired": "2025-01-31",
+"category": "U.S. PLACE NAMES",
+"clue": "Before 1867, this city that lends its name to a type of tree was known as Novo Arkhangelsk",
+"answer": "Sitka",
+"players": [
+{
+"name": "Kevin",
+"response": "What is Juneau",
+"wager": "$6,199",
+"right": false
+},
+{
+"name": "Allison",
+"response": "What is Palm Sp",
+"wager": "$2,001",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What Newport",
+"wager": "$4,401",
+"right": false
+}
+],
+"comment": "(Ken: You're in the right part of the U.S., but that is not correct, Kevin.) ... (Ken: [To Allison] Her response... was gonna be Palm Springs, I'm assuming?) [Allison nods.] (Ken: Uh, even if you'd finished it, Allison, don't worry.) (Allison: Yeah.) ... (Ken: Kevin was on the right track with Alaska, but this was [*], the capital of Russian Alaska, namesake of the [*] spruce; that was its old Russian name.)",
+"note": "2025 Tournament of Champions quarterfinal game 5.",
+"game_id": 9111,
+"season": 41,
+"ep": 105
+},
+"9110": {
+"show": 9259,
+"aired": "2025-01-30",
+"category": "LATIN PHRASES",
+"clue": "After Camillagate, a fire at Windsor Castle & marriage problems in her family, Queen Elizabeth II dubbed 1992 this",
+"answer": "annus horribilis",
+"players": [
+{
+"name": "Mehal",
+"response": "What is an Annus Horriblis",
+"wager": "$7,001",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What is annum non grata",
+"wager": "$501",
+"right": false
+},
+{
+"name": "Will",
+"response": "What is anno terribilis",
+"wager": "$14,000",
+"right": false
+}
+],
+"comment": "(Ken: \"What is an Annus Horriblis?\" And I'm afraid we cannot accept that, Mehal.) ... (Ryan: Non grata. I just made something up.) (Ken: [Chuckles] Like, not a great year?) [Ryan laughs.] (Ken: That's in the spirit of the right response, but it's also incorrect.) ... (Ken: Mehal, you were just a syllable away--it's [*], but because you dropped a vowel, you were a syllable off and we cannot accept that response.)",
+"note": "2025 Tournament of Champions quarterfinal game 4.",
+"game_id": 9110,
+"season": 41,
+"ep": 104
+},
+"9106": {
+"show": 9257,
+"aired": "2025-01-28",
+"category": "PALINDROMIC DATES",
+"clue": "This 7-digit date saw the premiere of Handel's \"Water Music\"",
+"answer": "7/17/1717",
+"players": [
+{
+"name": "Grant",
+"response": "What is 1/17/1771",
+"wager": "$2,801",
+"right": false
+},
+{
+"name": "Amy",
+"response": "What 1/17/1717",
+"wager": "$199",
+"right": false
+},
+{
+"name": "David",
+"response": "What 1/12/'17",
+"wager": "$6,001",
+"right": false
+}
+],
+"comment": "(Ken: We've got some very smart people thinking very hard right now. I can see the steam coming out of your ears.) ... (Ken: [To Grant] I'm afraid that's not quite it.) ... (Ken: [To Amy] She is even closer, but that's still not quite it.) ... (Ken: So it comes down to David Erb with $7,200. His response?) (David: [Shakes head] Didn't finish.) (Ken: Also in January; he didn't quite finish the year. No, it is in 1717, but to make the palindrome right, it's July 17--[*].) ... (Amy: Oh, my God.) (Grant: Good job.)",
+"note": "2025 Tournament of Champions quarterfinal game 2.",
+"game_id": 9106,
+"season": 41,
+"ep": 102
+},
+"9105": {
+"show": 9256,
+"aired": "2025-01-27",
+"category": "WORLD CAPITALS",
+"clue": "Home to more than 400,000, it's the only world capital in the \"Roaring Forties\" latitudes",
+"answer": "Wellington, New Zealand",
+"players": [
+{
+"name": "Rishabh",
+"response": "What is Reykjavik",
+"wager": "$5,800",
+"right": false
+},
+{
+"name": "Alison",
+"response": "What is Washington DC",
+"wager": "$5,401",
+"right": false
+},
+{
+"name": "Will",
+"response": "What is Reykjavik",
+"wager": "$4,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Rishabh] He wrote down Reykjavik and he's not in the right hemisphere, I'm afraid.) ... (Alison: I don't know latitude.) ... (Ken: [To Will] You had to go the southernmost world capital, this is [*].)",
+"note": "2025 Tournament of Champions quarterfinal game 1.",
+"game_id": 9105,
+"season": 41,
+"ep": 101
+},
+"9104": {
+"show": 9255,
+"aired": "2025-01-24",
+"category": "COMPOSERS",
+"clue": "\"Troll Hill\" is the name of his country home, the grounds of which include a concert hall & a lakeside cabin where he worked",
+"answer": "Edvard Grieg",
+"players": [
+{
+"name": "Will",
+"response": "Who is Wagner",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Drew",
+"response": "Who is Humperdinck",
+"wager": "$10,200",
+"right": false
+},
+{
+"name": "Mehal",
+"response": "Who is Sibelius",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Mehal] You're in the right part of the world, but it is not the Finnish composer, Sibelius; it's [*] who had trolls in Peer Gynt. How much did you wager, Mehal? He didn't wager anything at all. $19,600 today, in combination with yesterday's $27,200 makes him our Jeopardy! Champions Wildcard winner.) [Drew and Mehal shake hands.] (Ken: Mehal, you're headed to the Tournament of Champions. Will and Drew, $40,000 apiece. Congratulations. And Mehal doesn't get much time off. The Tournament of Champions starts Monday. We'll see you then. Have a great weekend.)",
+"note": "2025 Champions Wildcard final game 2.",
+"game_id": 9104,
+"season": 41,
+"ep": 100
+},
+"9097": {
+"show": 9250,
+"aired": "2025-01-17",
+"category": "HISTORIC STATEMENTS",
+"clue": "He wrote of his intent \"to reserve & throw away my first fire, & I have thoughts even of reserving my second fire\"",
+"answer": "(Alexander) Hamilton",
+"players": [
+{
+"name": "Will",
+"response": "(blank)",
+"wager": "$5,400",
+"right": false
+},
+{
+"name": "Adam",
+"response": "Who is Baldwin",
+"wager": "$18,600",
+"right": false
+},
+{
+"name": "Marko!",
+"response": "Who is Nixon",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: No, by throwing away his first fire, this was somebody planning on not going all out in a duel; it is [*] thinking of letting Aaron Burr pause and reflect. He did not throw away his shot and we know what happened.) ... (Ken: And joining Marko in the semis will be these four winners of their quarterfinal games.) (Will: Will Yancey, Banquete, Texas.) (Evan: Evan Dorey, Toronto, Ontario.) (Drew: Drew Goins, Honolulu, Hawaii.) (Joey: Joey DeSena, Raleigh, North Carolina.) (Ken: And that leaves four wildcards spots, the highest scorers among our nonwinners in this round. They will be...) (Mehal: Mehal Shah, Seattle, Washington.) (Jay: Jay Fisher, Lisle, Illinois.) (Jen: Jen Feldman, Brooklyn, New York.) (Paul: Paul Clauson, Madison Heights, Michigan.) (Ken: Those are your nine Champions Wildcard semifinalists. That round begins on Monday. You won't want to miss it. Have a great weekend.)",
+"note": "2025 Champions Wildcard quarterfinal game 5.",
+"game_id": 9097,
+"season": 41,
+"ep": 95
+},
+"9096": {
+"show": 9249,
+"aired": "2025-01-16",
+"category": "TREES",
+"clue": "Order Arecales, this tree gets its name from Roman times; a leaf from one was placed in a victor's hands after a contest was won",
+"answer": "a palm tree",
+"players": [
+{
+"name": "Eamonn",
+"response": "What is Laurel",
+"wager": "$9,600",
+"right": false
+},
+{
+"name": "Mehal",
+"response": "What is a laurel",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Joey",
+"response": "What is a Laurel",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: No, laurel was given to the victor of something, but I think it's of Greek origin; this tree got its name because it was shaped like the hand it was being placed in.)",
+"note": "2025 Champions Wildcard quarterfinal game 4.",
+"game_id": 9096,
+"season": 41,
+"ep": 94
+},
+"9094": {
+"show": 9247,
+"aired": "2025-01-14",
+"category": "COUNTRIES OF THE WORLD",
+"clue": "\"Bilady, Bilady, Bilady\", its national anthem, replaced a more militaristic one following a 1979 peace treaty",
+"answer": "Egypt",
+"players": [
+{
+"name": "Stevie",
+"response": "What is Ireland",
+"wager": "$1,801",
+"right": false
+},
+{
+"name": "davey!",
+"response": "What is... Iran",
+"wager": "$8,800",
+"right": false
+},
+{
+"name": "Evan",
+"response": "What Vietnam",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: 1979 was maybe the most helpful part of the clue; it followed the Camp David Accords--this is [*]'s national anthem, \"Bilady, Bilady, Bilady\", \"my homeland, my homeland, my homeland\".)",
+"note": "2025 Champions Wildcard quarterfinal game 2.",
+"game_id": 9094,
+"season": 41,
+"ep": 92
 }
 }
