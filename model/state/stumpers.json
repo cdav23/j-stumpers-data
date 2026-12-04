@@ -4394,5 +4394,69 @@
 "game_id": 8981,
 "season": 40,
 "ep": 213
+},
+"8972": {
+"show": 9129,
+"aired": "2024-06-20",
+"category": "AUTHORS' WIVES",
+"clue": "When asked if she was the inspiration for the wife in a 1922 novel, this woman replied, \"No. She was much fatter\"",
+"answer": "Nora Joyce",
+"players": [
+{
+"name": "Bob",
+"response": "Who is Molly Joyce",
+"wager": "$2,202",
+"right": false
+},
+{
+"name": "Jonquil",
+"response": "Who is Anais Miller",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Drew",
+"response": "Who is Zelda Fitzgerald",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(Ken: Bob, you were so close, it's Molly Bloom, the character based on [*].)",
+"note": "Drew Basile game 2.",
+"game_id": 8972,
+"season": 40,
+"ep": 204
+},
+"8959": {
+"show": 9116,
+"aired": "2024-06-03",
+"category": "COLLEGES",
+"clue": "Of the Seven Sisters colleges, this one located in a place of the same name is the farthest south",
+"answer": "Bryn Mawr",
+"players": [
+{
+"name": "Carol",
+"response": "What is Princeton",
+"wager": "$5,800",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "What is Bryn Maw",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Adriana",
+"response": "What is Smith",
+"wager": "$2,400",
+"right": false
+}
+],
+"comment": "(Ken: He was one \"R\" away from a response and that's not correct, Matthew, I'm afraid.) ... (Ken: Six of the Seven Sisters are in New York or Massachusetts, but one is in Pennsylvania and Matthew was almost there because it is [*], Matthew, I'm afraid.)",
+"note": "Adriana Harmeyer game 4.",
+"game_id": 8959,
+"season": 40,
+"ep": 191
 }
 }
