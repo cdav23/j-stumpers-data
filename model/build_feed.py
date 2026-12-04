@@ -79,10 +79,11 @@ def current_season():
 
 
 def check_game(gid, st, pool, season=None, first=None):
-    """Fetch one game; returns False if its Final isn't archived yet."""
+    """Fetch one game; False if its Final isn't archived yet, None if the
+    page couldn't be fetched (left unseen, so a later run tries it again)."""
     page = get("showgame.php?game_id=%s" % gid)
     if page is None:
-        return False
+        return None
     g = parse(page)
     if g is None:
         return False
@@ -195,20 +196,27 @@ def backfill(budget_min=150):
     seen = set(st["seen"])
     todo = [g for g, _, _ in games if int(g) not in seen]
     print("season", s, len(games), "games,", len(todo), "to fetch", flush=True)
-    missing = 0
+    missing = unreached = 0
     for n, gid in enumerate(todo, 1):
         if time.time() - t0 > budget_min * 60:
             print("time budget used; will resume next run", flush=True)
             break
-        if not check_game(gid, st, pool, s, first):
+        r = check_game(gid, st, pool, s, first)
+        if r is None:
+            unreached += 1
+        elif not r:
             missing += 1
         if n % 20 == 0:
             save(STATE, st)
             save(POOL, pool)
             os.system("bash ../.github/save_state.sh 'Backfill season %s (%d/%d)'" % (s, n, len(todo)))
     else:
-        st["backfill_next"] = s - 1 if s > 1 else "done"
-        print("season", s, "complete (%d without a Final)" % missing, flush=True)
+        if unreached:
+            # some games couldn't be fetched: stay on this season next run
+            print("season", s, "- %d game(s) unreachable, will retry next run" % unreached, flush=True)
+        else:
+            st["backfill_next"] = s - 1 if s > 1 else "done"
+            print("season", s, "complete (%d without a Final)" % missing, flush=True)
     save(STATE, st)
     save(POOL, pool)
 
