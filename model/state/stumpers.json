@@ -4714,5 +4714,101 @@
 "game_id": 8881,
 "season": 40,
 "ep": 153
+},
+"8855": {
+"show": 9069,
+"aired": "2024-03-28",
+"category": "20th CENTURY BOOKS",
+"clue": "TIME mentioned \"cruelty & enforced conformity\" when summing up this novel with a \"stonily silent narrator\"",
+"answer": "One Flew Over the Cuckoo's Nest",
+"players": [
+{
+"name": "Chuck",
+"response": "What is Lord of the Flies",
+"wager": "$4,801",
+"right": false
+},
+{
+"name": "Sam",
+"response": "What is 1984",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Monica",
+"response": "What is 1984",
+"wager": "$8,201",
+"right": false
+}
+],
+"comment": "(Ken: The \"stonely silent narrator\" would be Chief Bromden, one of the inmates in Ken Kesey's [*].)",
+"note": "2024 Jeopardy! Invitational Tournament quarterfinal game 7.",
+"game_id": 8855,
+"season": 40,
+"ep": 144
+},
+"8852": {
+"show": 9066,
+"aired": "2024-03-25",
+"category": "NOTORIOUS FIGURES",
+"clue": "Never even a soldier, this man lied that his nickname came from a shrapnel wound while fighting in the Argonne",
+"answer": "Al Capone",
+"players": [
+{
+"name": "Celeste",
+"response": "Who is Bullitt",
+"wager": "$800",
+"right": false
+},
+{
+"name": "Austin!",
+"response": "Who What is How can I beat Amy",
+"wager": "$1,696",
+"right": false
+},
+{
+"name": "Amy",
+"response": "Who is Colonel Parker",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: It's actually [*]; his nickname of \"Scarface\", he claimed was a war wound that, in fact, never actually happened.)",
+"note": "2024 Jeopardy! Invitational Tournament quarterfinal game 4.",
+"game_id": 8852,
+"season": 40,
+"ep": 141
+},
+"8841": {
+"show": 9056,
+"aired": "2024-03-11",
+"category": "WORD ORIGINS",
+"clue": "A radical in an 1833 failed uprising in Germany, Ludwig von Rochau coined this term for acts taken for practical reasons not ethics",
+"answer": "Realpolitik",
+"players": [
+{
+"name": "Brian",
+"response": "What is I love you Mom, Dad, Katie, Danny & Dave! GG :)",
+"wager": "$6,195",
+"right": false
+},
+{
+"name": "Luigi",
+"response": "What is pragmatism",
+"wager": "$18,599",
+"right": false
+},
+{
+"name": "Troy",
+"response": "What is pragmatic",
+"wager": "$8,801",
+"right": false
+}
+],
+"comment": "(Ken: His book was called Grundsätze der [*]; this is where [*] comes from.)",
+"note": "2024 Tournament of Champions semifinal game 3.",
+"game_id": 8841,
+"season": 40,
+"ep": 131
 }
 }
