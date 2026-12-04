@@ -4458,5 +4458,133 @@
 "game_id": 8959,
 "season": 40,
 "ep": 191
+},
+"8955": {
+"show": 9112,
+"aired": "2024-05-28",
+"category": "EUROPEAN SCIENTISTS",
+"clue": "On the 2022 Bicentennial of his birth, the body of this man was exhumed & DNA used to determine his genetic afflictions",
+"answer": "Gregor Mendel",
+"players": [
+{
+"name": "Abby",
+"response": "Who is Charles D",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Amar",
+"response": "Who is Tesla",
+"wager": "$14,199",
+"right": false
+},
+{
+"name": "Steve",
+"response": "Who is Hersch",
+"wager": "$13,001",
+"right": false
+}
+],
+"comment": "(Ken: [To Abby] Who is Charles--didn't quite get to Darwin, I think?) ... (Steve: It was going to be Herschel.) ... (Ken: The reason why they celebrated this man by looking at his genes is because it was [*], the father of heredity.)",
+"note": "Amar Kakirde game 5.",
+"game_id": 8955,
+"season": 40,
+"ep": 187
+},
+"8954": {
+"show": 9111,
+"aired": "2024-05-27",
+"category": "FEMALE SINGERS",
+"clue": "In December 2023 she became the oldest solo artist, at 78, to top the Billboard Hot 100 chart, with a song she recorded in 1958",
+"answer": "Brenda Lee",
+"players": [
+{
+"name": "Tim",
+"response": "Who is Cher",
+"wager": "$2,251",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "Who is Parton",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Amar",
+"response": "Who is Dolly Parton",
+"wager": "$1,500",
+"right": false
+}
+],
+"comment": "(Ken: This was December 2023, because Christmas songs can now re-chart even if they're not brand new; in this case, it was \"Rockin' Around The Christmas Tree\" by [*].)",
+"note": "Amar Kakirde game 4.",
+"game_id": 8954,
+"season": 40,
+"ep": 186
+},
+"8937": {
+"show": 9102,
+"aired": "2024-05-14",
+"category": "BUSINESS LOGOS",
+"clue": "Early 1900s labels for this beverage brand featured a beaver sitting on a log at the top of a map",
+"answer": "Canada Dry",
+"players": [
+{
+"name": "Ashley",
+"response": "(blank)",
+"wager": "$5,001",
+"right": false
+},
+{
+"name": "Omar",
+"response": "What is Ozarka",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Will",
+"response": "What is Baro",
+"wager": "$2,400",
+"right": false
+}
+],
+"comment": "(Ken: [To Will] Didn't quite get through...) (Will: I was trying to write Barq's.) ... (Ken: The beaver is the national symbol of Canada; you'll still see a map on the [*] logo today.)",
+"note": "Will Stewart game 3.",
+"game_id": 8937,
+"season": 40,
+"ep": 177
+},
+"8927": {
+"show": 9098,
+"aired": "2024-05-08",
+"category": "RHYME TIME: OPERA VERSION",
+"clue": "Telling the story of a duke, a jester & the jester's daughter, it was written by poet Francesco Maria Piave",
+"answer": "the Rigoletto libretto",
+"players": [
+{
+"name": "Ben",
+"response": "What is_",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Kelcy",
+"response": "(blank)",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "Allison",
+"response": "What is Don Juan",
+"wager": "$2,401",
+"right": false
+}
+],
+"comment": "(Ken: This is a reference to Verdi, we are describing [*].)",
+"note": "Allison Gross game 2.",
+"game_id": 8927,
+"season": 40,
+"ep": 173
 }
 }
