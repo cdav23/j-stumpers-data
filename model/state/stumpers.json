@@ -2822,5 +2822,165 @@
 "game_id": 9187,
 "season": 41,
 "ep": 171
+},
+"9186": {
+"show": 9325,
+"aired": "2025-05-02",
+"category": "BOATS & SHIPS",
+"clue": "Nearly a century after her 1851 sporting triumph, she was a rotting hulk finally scrapped in 1945",
+"answer": "the America",
+"players": [
+{
+"name": "Shweta",
+"response": "What is Titanic",
+"wager": "$680",
+"right": false
+},
+{
+"name": "Sam",
+"response": "What is SS Rotting Hulk",
+"wager": "$2,611",
+"right": false
+},
+{
+"name": "Ben",
+"response": "What",
+"wager": "$2,500",
+"right": false
+}
+],
+"comment": "(Ken: [To Sam] What a terrible name for a ship--who would book tickets on the SS Rotting Hulk?) ... (Ken: [To Ben] No, this is a reference to the first [*]'s Cup race, so called because it was won by a yacht named [*].)",
+"note": "Ben Ganger game 4.",
+"game_id": 9186,
+"season": 41,
+"ep": 170
+},
+"9180": {
+"show": 9322,
+"aired": "2025-04-29",
+"category": "20th CENTURY FIGURES",
+"clue": "After studying business in Chicago in the 1920s, this man obsessed with Sherlock Holmes was an investigator for a credit company",
+"answer": "Eliot Ness",
+"players": [
+{
+"name": "Erin",
+"response": "Who is Raymond Chandler",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Rahel",
+"response": "Who is Dashiell Hamett",
+"wager": "$11,601",
+"right": false
+},
+{
+"name": "Ben",
+"response": "Who is Pinkerton",
+"wager": "$901",
+"right": false
+}
+],
+"comment": "(Ken: [To Ben] You're on the right track, if Chicago and investigator made you think of somebody in the early 20th century, it should have been [*] of The Untouchables.)",
+"note": "Ben Ganger game 1.",
+"game_id": 9180,
+"season": 41,
+"ep": 167
+},
+"9178": {
+"show": 9320,
+"aired": "2025-04-25",
+"category": "1990s BESTSELLERS",
+"clue": "In this 1995 book, Pilgrim is taken to Tom, whose job it is to utter secrets \"softly into pricked and troubled ears\"",
+"answer": "The Horse Whisperer",
+"players": [
+{
+"name": "Simon",
+"response": "What is The Poisonwood Bible",
+"wager": "$1,001",
+"right": false
+},
+{
+"name": "Jenn",
+"response": "What is the da Vinci Code",
+"wager": "$6,900",
+"right": false
+},
+{
+"name": "Liam",
+"response": "What is A Clockwork Orange",
+"wager": "$18",
+"right": false
+}
+],
+"comment": "(Ken: [To Liam] No, in this book Pilgrim is a horse, and Tom Booker whispering secrets to him is [*].)",
+"note": "Liam Starnes game 6.",
+"game_id": 9178,
+"season": 41,
+"ep": 165
+},
+"9170": {
+"show": 9313,
+"aired": "2025-04-16",
+"category": "PLACES IN THE AMERICAN PAST",
+"clue": "It's the building where the Stax Records classic \"Knock On Wood\" was written but it's remembered for other reasons",
+"answer": "the Lorraine Motel",
+"players": [
+{
+"name": "Denise",
+"response": "What is Love U",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "Brenden",
+"response": "(blank)",
+"wager": "$3,801",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is Ford's Theatre",
+"wager": "$8,800",
+"right": false
+}
+],
+"comment": "(Ken: [To Andrew] No, but you're on the right track; it might've helped to remember that Stax was a soul label from Memphis and that song was composed in what is now the National Civil Rights Museum--it was [*] where Dr. King was shot.)",
+"note": "Andrew Hayes game 6.",
+"game_id": 9170,
+"season": 41,
+"ep": 158
+},
+"9162": {
+"show": 9306,
+"aired": "2025-04-07",
+"category": "AMERICAN LITERATURE",
+"clue": "His 1821 novel was inspired by stories told to him by John Jay of Jay's experiences with spies during the Revolution",
+"answer": "James Fenimore Cooper",
+"players": [
+{
+"name": "Taylor",
+"response": "Who Nathaniel Hawthorne",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Erin",
+"response": "Who is Crane",
+"wager": "$15,000",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who is Irving",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Ken: [To Erin] It's also not Stephen Crane.) ... (Ken: [To Mike] Washington Irving, no. This novel is called The Spy, as you might imagine, abut Revolutionary War spies, and it's by [*]. A lot of adventure novels of that period.)",
+"note": "Mike Dawson game 2.",
+"game_id": 9162,
+"season": 41,
+"ep": 151
 }
 }
