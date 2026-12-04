@@ -2310,5 +2310,229 @@
 "game_id": 9251,
 "season": 41,
 "ep": 219
+},
+"9241": {
+"show": 9364,
+"aired": "2025-06-26",
+"category": "20th CENTURY FIGURES",
+"clue": "Ironic in light of her name, she was remembered in a eulogy as \"the most hunted person of the modern age\"",
+"answer": "Diana, Princess of Wales",
+"players": [
+{
+"name": "Kiley",
+"response": "Who is Sanger",
+"wager": "$5,800",
+"right": false
+},
+{
+"name": "Janis",
+"response": "Who is Found",
+"wager": "$3,801",
+"right": false
+},
+{
+"name": "Rocco",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Janis] Hunted and Found; that's a good guess, but no, I'm afraid there's no such person. ... (Ken: No, if being hunted made you think of the goddess of the hunt, you might've thought of [*], [**], famously hunted in so many ways.)",
+"note": "",
+"game_id": 9241,
+"season": 41,
+"ep": 209
+},
+"9239": {
+"show": 9362,
+"aired": "2025-06-24",
+"category": "WEBSITES",
+"clue": "A 2006 WSJ article described this website as having \"row after row of blue... hyperlinks & nary another color or graphic in sight\"",
+"answer": "Craigslist",
+"players": [
+{
+"name": "Nicholas",
+"response": "What is Google",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is Reddit",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Micah",
+"response": "What is Wikipedia",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Nicholas] That is a minimalist website but not the right one, I'm afraid, Nicholas.) ... (Ken: This is an even more stripped down website; they were talking about [*] with its list of links--classified ads.)",
+"note": "",
+"game_id": 9239,
+"season": 41,
+"ep": 207
+},
+"9236": {
+"show": 9359,
+"aired": "2025-06-19",
+"category": "U.S. NATIONAL PARKS",
+"clue": "Much of this 73-square-mile National Park is located beneath the Chihuahuan Desert",
+"answer": "Carlsbad Caverns",
+"players": [
+{
+"name": "Vivek",
+"response": "What is Arches",
+"wager": "$11,998",
+"right": false
+},
+{
+"name": "Bevin",
+"response": "What is Carlsbad [something scribbled out]",
+"wager": "$13,000",
+"right": false
+},
+{
+"name": "Jacob",
+"response": "What Carlsbad Cavrans",
+"wager": "$13,600",
+"right": false
+}
+],
+"comment": "(Ken: [To Bevin] I'm afraid that is not the name of the national park, Bevin.) ... (Ken: [To Jacob] But because the \"R\" is before the vowel, that changes the pronunciation, and we can't accept that either. Caverns with an \"E-R\" we would have taken; it is [*].)",
+"note": "",
+"game_id": 9236,
+"season": 41,
+"ep": 204
+},
+"9235": {
+"show": 9358,
+"aired": "2025-06-18",
+"category": "FAMOUS AMERICAN HOMES",
+"clue": "The name of this residence completed in 1895 combines part of the owner's Dutch name with an English word for an open expanse",
+"answer": "Biltmore",
+"players": [
+{
+"name": "Sunny",
+"response": "(blank)",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Jacob",
+"response": "What is Broodmoor",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "Dan",
+"response": "What is PRairie ____",
+"wager": "$8,101",
+"right": false
+}
+],
+"comment": "(Ken: The Dutch name you had to think of here is Vanderbilt; the Vanderbilts lived in [*], in North Carolina.)",
+"note": "",
+"game_id": 9235,
+"season": 41,
+"ep": 203
+},
+"9234": {
+"show": 9357,
+"aired": "2025-06-17",
+"category": "THE 1960s",
+"clue": "Following the Baptist Church bombing in 1963, MLK telegrammed him that the blood of 4 girls \"is on your hands\"",
+"answer": "George Wallace",
+"players": [
+{
+"name": "Sarah",
+"response": "Who is H J.E. Hoover",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Stefany",
+"response": "Who is H JFK",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Dan",
+"response": "Who Who John [a downstroke stroke] Kennedy",
+"wager": "$5,201",
+"right": false
+}
+],
+"comment": "(Ken: Those terrible bombings were in Birmingham, Alabama; King was writing to [*], the segregationist governor of Alabama.)",
+"note": "",
+"game_id": 9234,
+"season": 41,
+"ep": 202
+},
+"9230": {
+"show": 9353,
+"aired": "2025-06-11",
+"category": "U.S. BUSINESS",
+"clue": "The \"stencil\" logo released in 1979 for this chain used only 2 colors, one of which emphasized \"energy\" & \"value\"",
+"answer": "The Home Depot",
+"players": [
+{
+"name": "Jan",
+"response": "What is Staples Meow [cat drawn]",
+"wager": "$3,199",
+"right": false
+},
+{
+"name": "Rob",
+"response": "What was K-Mart",
+"wager": "$5,999",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What K-Mart",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Rob] You're on the right track though, it is retail.) ... (Ken: [To Matt] It is a big box store; you had to think of the stencil letters in [*] logo. I guess orange is the color of energy and value.)",
+"note": "Matt Massie game 2.",
+"game_id": 9230,
+"season": 41,
+"ep": 198
+},
+"9222": {
+"show": 9349,
+"aired": "2025-06-05",
+"category": "BRAND NAMES",
+"clue": "Founded in 1972, this company got its name from a term meaning \"hit the target\" in the board game Go",
+"answer": "Atari",
+"players": [
+{
+"name": "Sarah",
+"response": "What is H&R Block",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Nikhil",
+"response": "What is Nintendo",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Joey",
+"response": "What... Sam sung LOL",
+"wager": "$3,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Sarah] What is H&R Block?) [Laughter] (Ken: Come on, why am I catching strays out here, Sarah? What did I ever do to you? It is not H&R Block I'm delighted to say.) ... (Ken: I'm afraid it's not Nintendo, Nikhil, but you're on the right track.) ... (Ken: The American video game company with a Japanese name.)",
+"note": "",
+"game_id": 9222,
+"season": 41,
+"ep": 194
 }
 }
