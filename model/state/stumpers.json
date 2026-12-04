@@ -3718,5 +3718,261 @@
 "game_id": 9070,
 "season": 41,
 "ep": 71
+},
+"9068": {
+"show": 9224,
+"aired": "2024-12-12",
+"category": "TV PROPS",
+"clue": "A prop central to the title character on this '60s sitcom began as a special Christmas edition whiskey decanter",
+"answer": "I Dream of Jeannie",
+"players": [
+{
+"name": "Alex",
+"response": "(blank)",
+"wager": "$601",
+"right": false
+},
+{
+"name": "Bill",
+"response": "What is Dick van Dyke",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Ashley",
+"response": "What is Dick van Dyke",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: What sitcom could you not make without a bottle?) ... (Ken: And we cannot accept that, but you're on the right track, Bill.) ... (Ken: But as I think Bill realized too late, it was the bottle that Jeannie comes out of on [*]. It's actually a Jim Beam decanter.)",
+"note": "Ashley Chan game 1.",
+"game_id": 9068,
+"season": 41,
+"ep": 69
+},
+"9066": {
+"show": 9222,
+"aired": "2024-12-10",
+"category": "PRESIDENTIAL CANDIDATES",
+"clue": "The running mates of this candidate included John Kern, Arthur Sewall & Adlai Stevenson I",
+"answer": "William Jennings Bryan",
+"players": [
+{
+"name": "Dan",
+"response": "Who is Richard Nixon",
+"wager": "$7,799",
+"right": false
+},
+{
+"name": "Sara",
+"response": "Who is Teddy Roosevelt",
+"wager": "$3,198",
+"right": false
+},
+{
+"name": "Bill",
+"response": "Who is Cleveland [heart drawing with \"J+J\" inside]",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Bill] That's a good thought; he ran three times, but no, this is a three-time runner-up--[*].)",
+"note": "",
+"game_id": 9066,
+"season": 41,
+"ep": 67
+},
+"9065": {
+"show": 9221,
+"aired": "2024-12-09",
+"category": "ISLANDS OF EUROPE",
+"clue": "In February 1793 the French were repulsed in an attack on this island from one just north that they controlled",
+"answer": "Sardinia",
+"players": [
+{
+"name": "Lisa",
+"response": "What is Corsica",
+"wager": "$6,799",
+"right": false
+},
+{
+"name": "Dave",
+"response": "What is Corsica",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Bill",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Lisa] You're close, but that's not quite it, I'm afraid.) ... (Ken: [To Bill] The French launched their attack from French Corsica onto the Kingdom of [*].)",
+"note": "",
+"game_id": 9065,
+"season": 41,
+"ep": 66
+},
+"9063": {
+"show": 9219,
+"aired": "2024-12-05",
+"category": "BRAND NAMES",
+"clue": "They've been described as having the unique scent of \"slightly earthy soap with pungent, leather-like clay undertones\"",
+"answer": "Crayola (Crayons)",
+"players": [
+{
+"name": "Lisa",
+"response": "(blank)",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Stevie",
+"response": "What are Play-doh",
+"wager": "$4,799",
+"right": false
+},
+{
+"name": "Dave",
+"response": "What are Birkenstocks",
+"wager": "$200",
+"right": false
+}
+],
+"comment": "(Ken: [To Dave] Boy, I wish my Birkenstocks smelled that good.) [Laughter] (Ken: I think there are overtones of something else. It is a brand from childhood, Stevie, but it's [*] that describe their scent that way when they registered the trademark for the smell.)",
+"note": "",
+"game_id": 9063,
+"season": 41,
+"ep": 64
+},
+"9061": {
+"show": 9217,
+"aired": "2024-12-03",
+"category": "19th CENTURY EUROPEAN LITERATURE",
+"clue": "An early version of this novel was first published as a serial under the title \"The Year 1805\"",
+"answer": "War and Peace",
+"players": [
+{
+"name": "Luca",
+"response": "What is A Farewell to Arms",
+"wager": "$20",
+"right": false
+},
+{
+"name": "Evan",
+"response": "What is A Tale of 2 Cities",
+"wager": "$3,301",
+"right": false
+},
+{
+"name": "Stevie",
+"response": "What is Great Expectations",
+"wager": "$413",
+"right": false
+}
+],
+"comment": "(Ken: [To Evan] It's a good guess, Dickens serialized his novels; unfortunately, the year is a little too late.) ... (Ken: [*] is set in the year 1805, the Napoleonic Wars.)",
+"note": "",
+"game_id": 9061,
+"season": 41,
+"ep": 62
+},
+"9060": {
+"show": 9216,
+"aired": "2024-12-02",
+"category": "POETIC CHARACTERS",
+"clue": "In an 1842 poem, it is said of this legendary character that his \"quaint attire\" is much admired",
+"answer": "the Pied Piper (of Hamelin)",
+"players": [
+{
+"name": "Susan",
+"response": "Who is Longfellow",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who is Falstaff",
+"wager": "$3,100",
+"right": false
+},
+{
+"name": "Evan",
+"response": "Who is Daniel Boone",
+"wager": "$4,601",
+"right": false
+}
+],
+"comment": "(Ken: This is Robert Browning's [*] who is dressed in an odd, uh, multicolored way, I guess, hence the \"Pied\" in [*].)",
+"note": "",
+"game_id": 9060,
+"season": 41,
+"ep": 61
+},
+"9059": {
+"show": 9215,
+"aired": "2024-11-29",
+"category": "WORLD AIRPORTS",
+"clue": "This city's international airport opened in 1942, just in time to be the destination of a flight at the end of a movie",
+"answer": "Lisbon",
+"players": [
+{
+"name": "Laurel",
+"response": "What is Casablanca",
+"wager": "$3,800",
+"right": false
+},
+{
+"name": "Nick",
+"response": "What is Casablanca",
+"wager": "$3,001",
+"right": false
+},
+{
+"name": "Susan",
+"response": "What is Los Angeles",
+"wager": "$2,500",
+"right": false
+}
+],
+"comment": "(Ken: So at the end of Casablanca, Victor and Ilsa are leaving Casablanca; they are flying to... [*].)",
+"note": "",
+"game_id": 9059,
+"season": 41,
+"ep": 60
+},
+"9052": {
+"show": 9208,
+"aired": "2024-11-20",
+"category": "FIGURES OF MYTH",
+"clue": "Ovid says he \"toppled, beating wild with naked arms the unsustaining air... shrieking for succour from his sire\"",
+"answer": "Icarus",
+"players": [
+{
+"name": "Elizabeth",
+"response": "Who is Polyphemus",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Mikey",
+"response": "Who is Prometheus",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Mehal!",
+"response": "Who is Aeneas",
+"wager": "$3,001",
+"right": false
+}
+],
+"comment": "(Ken: Who would be shrieking in mid-air?) ... (Ken: This is [*], flying too close to the Sun; his dad couldn't help him.)",
+"note": "Mehal Shah game 1.",
+"game_id": 9052,
+"season": 41,
+"ep": 53
 }
 }
