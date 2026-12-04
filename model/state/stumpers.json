@@ -3974,5 +3974,69 @@
 "game_id": 9052,
 "season": 41,
 "ep": 53
+},
+"9049": {
+"show": 9205,
+"aired": "2024-11-15",
+"category": "20th CENTURY TRANSPORTATION",
+"clue": "A 1947 article read, its \"wings were not clipped by the Senate fishermen & ghost hunters after all\"",
+"answer": "the Spruce Goose",
+"players": [
+{
+"name": "Kristen",
+"response": "(blank)",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Stephanie",
+"response": "What is Area 51",
+"wager": "$7,589",
+"right": false
+},
+{
+"name": "Paul",
+"response": "What is an airplane",
+"wager": "$399",
+"right": false
+}
+],
+"comment": "(Ken: [To Paul] It is an airplane, but we needed you to be more specific; Howard Hughes's [*] is what we were looking for.)",
+"note": "",
+"game_id": 9049,
+"season": 41,
+"ep": 50
+},
+"9045": {
+"show": 9201,
+"aired": "2024-11-11",
+"category": "19th CENTURY AMERICA",
+"clue": "It caused rich amusement that the name of this president, whose wife didn't allow dancing, was similar to that of a dance",
+"answer": "James K. Polk",
+"players": [
+{
+"name": "Chris",
+"response": "Who",
+"wager": "$7,999",
+"right": false
+},
+{
+"name": "Rachel",
+"response": "Who is Rutherford Hayes",
+"wager": "$9,399",
+"right": false
+},
+{
+"name": "Joey",
+"response": "Who is Madison",
+"wager": "$703",
+"right": false
+}
+],
+"comment": "(Ken: [To Chris] Didn't quite finish hi to somebody.) (Chris: [Turning to audience] Hi, Meg.) ... (Ken: This was [*]; [*] could not Polka, not allowed.)",
+"note": "",
+"game_id": 9045,
+"season": 41,
+"ep": 46
 }
 }
