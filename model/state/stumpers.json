@@ -3142,5 +3142,165 @@
 "game_id": 9145,
 "season": 41,
 "ep": 137
+},
+"9138": {
+"show": 9285,
+"aired": "2025-03-07",
+"category": "SCIENCE FICTION",
+"clue": "Name shared by a groundbreaking magazine launched in April 1926 & a TV anthology series that premiered in September 1985",
+"answer": "Amazing Stories",
+"players": [
+{
+"name": "Omar",
+"response": "What is Poplular Science N Pop Startu",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Roger",
+"response": "What is Outer Limits",
+"wager": "$3,601",
+"right": false
+},
+{
+"name": "Laura",
+"response": "What is Unsolved Mysteries",
+"wager": "$4,001",
+"right": false
+}
+],
+"comment": "(Ken: [To Laura] No, the landmark magazine and the Steven Spielberg anthology show were called [*].)",
+"note": "Laura Faddah game 8.",
+"game_id": 9138,
+"season": 41,
+"ep": 130
+},
+"9137": {
+"show": 9284,
+"aired": "2025-03-06",
+"category": "BRITISH ROYALTY",
+"clue": "In the 12th c. after walking barefoot, this man stripped down & allowed himself to be flogged by dozens of monks",
+"answer": "Henry II",
+"players": [
+{
+"name": "Roger",
+"response": "Who Edward Richard I Henry",
+"wager": "$4,201",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who Richard I",
+"wager": "$2,401",
+"right": false
+},
+{
+"name": "Juveria",
+"response": "Who is richard the lionheart",
+"wager": "$11,201",
+"right": false
+}
+],
+"comment": "(Ken: Who was in trouble with the Church in the 12th century? We'll begin with Roger Craig. $9,400. Not you, you won't. You're--you're great.) [Laughter] ... (Ken: [To Juveria] No, this was doing penance for the murder of Thomas à Becket, so it's [*].) ... (Ken: It gives Matt Amodio his second win, and he is now the winner of this Jeopardy! Invitational Tournament in two straight games.) [Matt and Roger shake hands.] (Ken: $150,000 for Matt, $50,000 each for our runners-up, and Matt, we will be seeing you in Jeopardy! Masters. The tournaments are over, and we are back with a regular game of Jeopardy! tomorrow. We'll see you then.)",
+"note": "2025 Jeopardy! Invitational Tournament final game 2.",
+"game_id": 9137,
+"season": 41,
+"ep": 129
+},
+"9129": {
+"show": 9277,
+"aired": "2025-02-25",
+"category": "WORLD GEOGRAPHY",
+"clue": "Located on an island, in 2016 this world capital began following 2 different time zones",
+"answer": "Nicosia",
+"players": [
+{
+"name": "Robin",
+"response": "What is Paris",
+"wager": "$601",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What is Bangkok",
+"wager": "$9,700",
+"right": false
+},
+{
+"name": "Ray",
+"response": "What is Copenhagen",
+"wager": "$2,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Ray] No, this time oddity comes about because Cyprus is divided into Turkish and Greek halves, so \"What is [*]?\")",
+"note": "2025 Jeopardy! Invitational Tournament quarterfinal game 7.",
+"game_id": 9129,
+"season": 41,
+"ep": 122
+},
+"9128": {
+"show": 9276,
+"aired": "2025-02-24",
+"category": "AMERICAN AUTHORS",
+"clue": "Enlisting in the Army in 1917, he was sent to Camp Sheridan in Montgomery, where he met the woman who became his wife",
+"answer": "(F.) Scott Fitzgerald",
+"players": [
+{
+"name": "Avi",
+"response": "Who is Faulkner",
+"wager": "$7,233",
+"right": false
+},
+{
+"name": "Amy",
+"response": "Who is Faulkner",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Luigi",
+"response": "Who is Faulkner",
+"wager": "$4,801",
+"right": false
+}
+],
+"comment": "(Ken: [To Luigi] No, this is where [*] met Southern belle Zelda, the future Zelda Fitzgerald.)",
+"note": "2025 Jeopardy! Invitational Tournament quarterfinal game 6.",
+"game_id": 9128,
+"season": 41,
+"ep": 121
+},
+"9125": {
+"show": 9273,
+"aired": "2025-02-19",
+"category": "THE ANCIENTS SPEAK",
+"clue": "He wrote, \"I must make the founder of lovely & famous Athens the counterpart... to the father of... glorious Rome\"",
+"answer": "Plutarch",
+"players": [
+{
+"name": "Rachael",
+"response": "Who is Herodotus",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "Who is Virgil",
+"wager": "$399",
+"right": false
+},
+{
+"name": "Emily",
+"response": "Who",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: ...the parallel between Greece and Rome might've made you think of Parallel Lives by [*]. \"Who is [*]?\" Or maybe not.) ... (Emily: I almost had a heart attack writing zero.)",
+"note": "2025 Jeopardy! Invitational Tournament quarterfinal game 3.",
+"game_id": 9125,
+"season": 41,
+"ep": 118
 }
 }
