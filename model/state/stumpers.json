@@ -4938,5 +4938,261 @@
 "game_id": 8824,
 "season": 40,
 "ep": 114
+},
+"8804": {
+"show": 9034,
+"aired": "2024-02-08",
+"category": "COUNTRY MUSIC",
+"clue": "\"It was kind of a prodding to myself to play it straight\", said Johnny Cash of this 1956 hit",
+"answer": "\"I Walk The Line\"",
+"players": [
+{
+"name": "Ed",
+"response": "What is \"Walk The Line\"",
+"wager": "$407",
+"right": false
+},
+{
+"name": "Suzanne",
+"response": "What is Walk the Line",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Alex",
+"response": "What is Walk the Line",
+"wager": "$7,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Ed] I'm afraid that's not quite the name of the song; we can't give you credit for that.) ... (Ken: Unfortunately, the full name of the song is [*].)",
+"note": "2024 Champions Wildcard Group 2 quarterfinal game 4.",
+"game_id": 8804,
+"season": 40,
+"ep": 109
+},
+"8802": {
+"show": 9033,
+"aired": "2024-02-07",
+"category": "WONDERS OF THE ANCIENT WORLD",
+"clue": "Achilles Tatius wrote that it \"was like a mountain... at the top of this mountain rose a second sun\"",
+"answer": "the Lighthouse at Alexandria",
+"players": [
+{
+"name": "Justin",
+"response": "What is the Colossus of Rhodes",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "What is •ᴗ•",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Taylor",
+"response": "What is the Collosus of Rhodes",
+"wager": "$7,400",
+"right": false
+}
+],
+"comment": "(Ken: This was the ancient [*]; the second sun, the fire atop it.)",
+"note": "2024 Champions Wildcard Group 2 quarterfinal game 3.",
+"game_id": 8802,
+"season": 40,
+"ep": 108
+},
+"8799": {
+"show": 9032,
+"aired": "2024-02-06",
+"category": "LITERARY CHARACTERS",
+"clue": "A 1902 work says an enigmatic character has a half-English mom & a half-French dad, but this name of his is German for \"short\"",
+"answer": "Kurtz",
+"players": [
+{
+"name": "Crystal",
+"response": "(blank)",
+"wager": "$300",
+"right": false
+},
+{
+"name": "Deb",
+"response": "What—",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is Shorty",
+"wager": "$5,401",
+"right": false
+}
+],
+"comment": "(Ken: The German word for \"short\" is [*]--Mr. [*] from Heart of Darkness is the enigmatic character in question.)",
+"note": "2024 Champions Wildcard Group 2 quarterfinal game 2.",
+"game_id": 8799,
+"season": 40,
+"ep": 107
+},
+"8791": {
+"show": 9030,
+"aired": "2024-02-02",
+"category": "ARMY TECHNOLOGY",
+"clue": "Bearing the name of a man who died in Iowa in 1838, these began service in 1979 & today number in the thousands",
+"answer": "Black Hawk helicopters",
+"players": [
+{
+"name": "Andy",
+"response": "What are Hummers",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Juveria",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Michael!",
+"response": "What are Sherman Abrams tanks",
+"wager": "$10,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Michael] No, it's not a tank, it's a helicopter.)",
+"note": "2024 Champions Wildcard Group 1 final game 2.",
+"game_id": 8791,
+"season": 40,
+"ep": 105
+},
+"8784": {
+"show": 9023,
+"aired": "2024-01-24",
+"category": "1980s MOVIE CHARACTERS",
+"clue": "Oliver Stone, screenwriter of this 1983 movie, named its main character to honor the Super Bowl-winning QB from 1982",
+"answer": "Scarface",
+"players": [
+{
+"name": "Kelly",
+"response": "(blank)",
+"wager": "$600",
+"right": false
+},
+{
+"name": "Dillon",
+"response": "What is Platoon",
+"wager": "$13,000",
+"right": false
+},
+{
+"name": "Lloyd",
+"response": "What is Platoon",
+"wager": "$801",
+"right": false
+}
+],
+"comment": "(Ken: [To Dillon] Not the right Oliver Stone movie, I'm afraid.) ... (Ken: [To Lloyd] In honor of Joe Montana, Oliver Stone named his gangster character, Tony Montana, in [*]; so [*], the correct response.)",
+"note": "2024 Champions Wildcard Group 1 quarterfinal game 7.",
+"game_id": 8784,
+"season": 40,
+"ep": 98
+},
+"8781": {
+"show": 9021,
+"aired": "2024-01-22",
+"category": "PRESIDENTS & VICE PRESIDENTS",
+"clue": "The first vice president & the first president not born in one of the original 13 states were both born in this state",
+"answer": "Kentucky",
+"players": [
+{
+"name": "Holly",
+"response": "What is Tennessee",
+"wager": "$8,700",
+"right": false
+},
+{
+"name": "Daniel",
+"response": "What is Tennesee",
+"wager": "$13,200",
+"right": false
+},
+{
+"name": "Ron",
+"response": "What is New Hampshire",
+"wager": "$12,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Holly] I also thought Andrew Jackson was from Tennessee, but born in the Carolinas, in fact.) ... (Ken: [To Ron] No, that's one of the original colonies.) ... (Ken: Abraham Lincoln, the first president not born in one of the 13 colonies.)",
+"note": "2024 Champions Wildcard Group 1 quarterfinal game 5.",
+"game_id": 8781,
+"season": 40,
+"ep": 96
+},
+"8779": {
+"show": 9019,
+"aired": "2024-01-18",
+"category": "20th CENTURY HISTORY",
+"clue": "After the Vietnam War, Vietnam got bogged down in a campaign against this leader whom it managed to overthrow in 1979",
+"answer": "Pol Pot",
+"players": [
+{
+"name": "Nik",
+"response": "Who is Ho Chi Minh",
+"wager": "$1",
+"right": false
+},
+{
+"name": "Kendra",
+"response": "Who is Ho Chi Minh",
+"wager": "$4,800",
+"right": false
+},
+{
+"name": "Martha",
+"response": "Who is Ho Chi Minh",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: It was [*] in neighboring Cambodia who got knocked out of of office by the conflict with Vietnam.)",
+"note": "2024 Champions Wildcard Group 1 quarterfinal game 3.",
+"game_id": 8779,
+"season": 40,
+"ep": 94
+},
+"8774": {
+"show": 9016,
+"aired": "2024-01-15",
+"category": "ON THE STAGE",
+"clue": "Paul Robeson said that even as this character \"kills, his honor is at stake... the honor of his whole culture is involved\"",
+"answer": "Othello",
+"players": [
+{
+"name": "Rotimi",
+"response": "Who is: I lost the buzzer race but I just won $10,000! :) gg",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Roy",
+"response": "Who is Bea Arthur",
+"wager": "$350",
+"right": false
+},
+{
+"name": "Long",
+"response": "Who is Kunta Kinte",
+"wager": "$123",
+"right": false
+}
+],
+"comment": "(Ken: [To Roy] Now, Paul Robeson, famously distinguished and versatile actor, but I don't know if he ever played Bea Arthur.) ... (Ken: Robeson, the great African-American actor, was the first Black actor to play [*] on Broadway.)",
+"note": "2023-2024 Second Chance competition week 4, final game 2.",
+"game_id": 8774,
+"season": 40,
+"ep": 91
 }
 }
