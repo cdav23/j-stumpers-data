@@ -4586,5 +4586,133 @@
 "game_id": 8927,
 "season": 40,
 "ep": 173
+},
+"8918": {
+"show": 9093,
+"aired": "2024-05-01",
+"category": "EXECUTIVE ORDERS",
+"clue": "On Nov. 15, 1961 JFK suspended the 8-hour workday at this agency, saying its work needed to proceed \"with all possible speed\"",
+"answer": "NASA",
+"players": [
+{
+"name": "Amy",
+"response": "What is the CIA",
+"wager": "$3,599",
+"right": false
+},
+{
+"name": "Nils",
+"response": "What is the CIA",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Weckiai",
+"response": "What is NORAD",
+"wager": "$1,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Amy] Thinking of Cuba, perhaps?) [Amy nods.] ... (Ken: No, it wasn't Cuba at all; it was the Moon, he wanted [*] working longer shifts.)",
+"note": "Amy Hummel game 6. Weckiai Rannila game 1.",
+"game_id": 8918,
+"season": 40,
+"ep": 168
+},
+"8914": {
+"show": 9089,
+"aired": "2024-04-25",
+"category": "STATUES",
+"clue": "The 42-foot-high statue of Athena in this state capital is the tallest indoor statue in the United States",
+"answer": "Nashville",
+"players": [
+{
+"name": "Justin",
+"response": "What is Juneau",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Tyler",
+"response": "What is Little |",
+"wager": "$4,599",
+"right": false
+},
+{
+"name": "Amy",
+"response": "What is Bos Springfield",
+"wager": "$5",
+"right": false
+}
+],
+"comment": "(Ken: [To Tyler] Didn't quite finish Little Rock.) ... (Ken: You had to think of that big replica of the Parthenon in [*].)",
+"note": "Amy Hummel game 2.",
+"game_id": 8914,
+"season": 40,
+"ep": 164
+},
+"8905": {
+"show": 9084,
+"aired": "2024-04-18",
+"category": "ALPHABETICAL AMERICA",
+"clue": "Until Alabama became the 22nd state, this one was first alphabetically",
+"answer": "Connecticut",
+"players": [
+{
+"name": "Rob",
+"response": "What is Arkansas",
+"wager": "$9,559",
+"right": false
+},
+{
+"name": "Alison",
+"response": "What is Arizo Arkansas",
+"wager": "$8,500",
+"right": false
+},
+{
+"name": "Marko",
+"response": "What is Arkansas",
+"wager": "$9,101",
+"right": false
+}
+],
+"comment": "(Ken: [To Rob] Arkansas didn't become a state until later in 1836.) ... (Ken: [To Marko] You had to go a little further in the alphabet, the 7th state alphabetically, [*]--alphabetically first for the first 45 years or so of the nation.)",
+"note": "Alison Betts game 6.",
+"game_id": 8905,
+"season": 40,
+"ep": 159
+},
+"8881": {
+"show": 9078,
+"aired": "2024-04-10",
+"category": "ANIMATED FILM CHARACTERS",
+"clue": "In this 2017 film Dante is a hairless breed known as a Xolo dog",
+"answer": "Coco",
+"players": [
+{
+"name": "Lee",
+"response": "What is a Chinese Crested",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Daniel",
+"response": "What is Zootopia Superpets",
+"wager": "$7,200",
+"right": false
+},
+{
+"name": "Lucas",
+"response": "What is Luca",
+"wager": "$7,600",
+"right": false
+}
+],
+"comment": "(Ken: [To Lucas] The Xolo dog is the national dog of Mexico--the Xoloitzcuintli.)",
+"note": "Lucas Partridge game 4. First regular-play game of Season 40. Consolation prizes increased to $3,000 and $2,000.",
+"game_id": 8881,
+"season": 40,
+"ep": 153
 }
 }
