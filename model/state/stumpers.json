@@ -2982,5 +2982,165 @@
 "game_id": 9162,
 "season": 41,
 "ep": 151
+},
+"9157": {
+"show": 9304,
+"aired": "2025-04-03",
+"category": "FICTIONAL CHARACTERS",
+"clue": "Boq is one of these fictional people, \"not as big as the grown folk... but neither were they very small\"",
+"answer": "a Munchkin",
+"players": [
+{
+"name": "Mary",
+"response": "What is a Lilliputian",
+"wager": "$5,999",
+"right": false
+},
+{
+"name": "Alfred",
+"response": "What are [something crossed out] Lili",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Bryce",
+"response": "What are Lilliputians Dwarves",
+"wager": "$5,201",
+"right": false
+}
+],
+"comment": "(Ken: I'm afraid it's not the Lilliputians from Gulliver's Travels, Mary.) ... (Alfred: Almost Lilliputians.) (Ken: It was about to be Lilliputian, if you'd had a few more seconds.) ... (Ken: [To Bryce] You were kind of on the right track; in the 1939 movie of The Wizard of Oz, the [*]s are very small. But in the book the [*]s are said to be about Dorothy's height.)",
+"note": "Bryce Wargin game 4.",
+"game_id": 9157,
+"season": 41,
+"ep": 149
+},
+"9153": {
+"show": 9300,
+"aired": "2025-03-28",
+"category": "GEOGRAPHIC NEIGHBORS",
+"clue": "The \"Hermit Nation\" & the \"Land of the Morning Calm\" are nicknames for these 2 neighbors",
+"answer": "North Korea & South Korea",
+"players": [
+{
+"name": "Revell",
+"response": "What are Tibet and Nepal",
+"wager": "$1,100",
+"right": false
+},
+{
+"name": "Mike",
+"response": "What are Scotland & England",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Josh",
+"response": "What are Nepal + Bhutan",
+"wager": "$1,600",
+"right": false
+}
+],
+"comment": "(Ken: [To Revell] You're in the right part of the world, but I'm afraid that's not correct, Revell.) ... (Ken: [To Josh] No, these are Asian countries, but the \"Hermit Nation\" is [*]--you could see why--and the \"Land of the Morning Calm\", [**].)",
+"note": "Josh Weikert game 6.",
+"game_id": 9153,
+"season": 41,
+"ep": 145
+},
+"9152": {
+"show": 9299,
+"aired": "2025-03-27",
+"category": "LANDMARKS",
+"clue": "This landmark features a relief of Agrippa approving the design of an aqueduct as well as Pietro Bracci's statue of Oceanus",
+"answer": "the Trevi Fountain",
+"players": [
+{
+"name": "David",
+"response": "What is the Aqueduct of Rome",
+"wager": "$2,801",
+"right": false
+},
+{
+"name": "Neha",
+"response": "What is the [a couple of letters] Colosseum",
+"wager": "$801",
+"right": false
+},
+{
+"name": "Josh",
+"response": "What does the last-place finisher in the TOC earn",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Josh] You're already making your plans, is that right? You gotta have a budget. Well, we don't know if you'll finish last, but it looks to me like you're guaranteed a spot in the TOC, Josh. Oceanus, aqueduct--both water, this is [*] in Rome that features that statuary.)",
+"note": "Josh Weikert game 5.",
+"game_id": 9152,
+"season": 41,
+"ep": 144
+},
+"9151": {
+"show": 9298,
+"aired": "2025-03-26",
+"category": "SEAFARING BRITS",
+"clue": "In 1804 an officer of HMS Warrior formally charged this captain with \"calling me rascal, scoundrel & shaking his fist in my face\"",
+"answer": "Captain Bligh",
+"players": [
+{
+"name": "John",
+"response": "Who is Nelson",
+"wager": "$1,600",
+"right": false
+},
+{
+"name": "Josh",
+"response": "Who is Nelson",
+"wager": "$6,399",
+"right": false
+},
+{
+"name": "Melanie",
+"response": "Who is Nelson",
+"wager": "$11,201",
+"right": false
+}
+],
+"comment": "(Ken: I'm afraid it's not Lord Nelson, John.) ... (Ken: [To Melanie] No, if you thought of British sea captains of the time with famously volatile tempers, you might've landed on [*] of the Mutiny on the Bounty; yet another HR problem for [*] in this clue.)",
+"note": "Josh Weikert game 4.",
+"game_id": 9151,
+"season": 41,
+"ep": 143
+},
+"9145": {
+"show": 9292,
+"aired": "2025-03-18",
+"category": "CLASSIC TV SHOWS",
+"clue": "Posted over the door of this show's setting was a notice reading, \"Maximum room capacity 75 persons\"",
+"answer": "Cheers",
+"players": [
+{
+"name": "Lily",
+"response": "What is a TV show I don't kn",
+"wager": "$2,198",
+"right": false
+},
+{
+"name": "David",
+"response": "What is M.A.S.H MASH",
+"wager": "$11,111",
+"right": false
+},
+{
+"name": "Alex",
+"response": "What is M*A*S*H",
+"wager": "$6,001",
+"right": false
+}
+],
+"comment": "(Ken: What kind of a place would have a maximum capacity sign?) ... (Ken: [To Lily] I think we might have to give your credit for that because apparently--but wait, if we give you credit, then maybe it's wrong; it's a paradox.) ... (Ken: [To David] That's a good guess, but that is not it.) ... (Ken: [To Alex] No, I'm very alarmed to learn that the '80s shows of my childhood are now classic TV. \"What is [*]?\" The bar in [*]--only 75 people.)",
+"note": "Alex DeFrank game 3.",
+"game_id": 9145,
+"season": 41,
+"ep": 137
 }
 }
