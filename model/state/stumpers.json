@@ -5258,5 +5258,105 @@
 "game_id": 8730,
 "season": 40,
 "ep": 74
+},
+"8702": {
+"show": 8983,
+"aired": "2023-11-29",
+"category": "A BIT OF BRITAIN",
+"clue": "In disarray, it was sold at auction in 1915 to a local Wiltshire man, who would donate it to the British government 3 years later",
+"answer": "Stonehenge",
+"players": [
+{
+"name": "Henry",
+"response": "What is the Stone of Scone",
+"wager": "$2,601",
+"right": false
+},
+{
+"name": "Rhone",
+"response": "What is the Magna Carta",
+"wager": "$5,401",
+"right": false
+},
+{
+"name": "Nell",
+"response": "What is the Stone of stone",
+"wager": "$8,801",
+"right": false,
+"fixed": [
+"Scone",
+"stone"
+]
+}
+],
+"comment": "(Ken: [To Nell] You're close; there is stone involved here. This guy paid £6,600 and bought his wife [*].)",
+"note": "2023 Champions Wildcard Hearts quarterfinal game 1.",
+"game_id": 8702,
+"season": 40,
+"ep": 58
+},
+"8700": {
+"show": 8981,
+"aired": "2023-11-27",
+"category": "BRITISH CITIES",
+"clue": "Over the motto \"Fortis est Veritas\", the coat of arms of this city features a beast of burden crossing over some water",
+"answer": "Oxford",
+"players": [
+{
+"name": "Dennis",
+"response": "What is Manchester",
+"wager": "$3,800",
+"right": false
+},
+{
+"name": "Jen",
+"response": "What is Canterbury",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Nick",
+"response": "What is Hereford",
+"wager": "$7,500",
+"right": false
+}
+],
+"comment": "(Ken: What is Hereford?) (Nick: I know it now, though.) (Ken: [To Nick] You were halfway there; ford is correct--it's a picture of an ox--) (Jen: Ah!--) (Ken: Crossing a ford in a river, [*].) (Ken: [To Nick] I wish I could give you half credit...)",
+"note": "2023 Champions Wildcard Clubs final game 1.",
+"game_id": 8700,
+"season": 40,
+"ep": 56
+},
+"8696": {
+"show": 8977,
+"aired": "2023-11-21",
+"category": "TELEVISION",
+"clue": "This series grew out of a screenplay titled \"Murdoch\"",
+"answer": "Succession",
+"players": [
+{
+"name": "Nick",
+"response": "What is Daredevil",
+"wager": "$5,799",
+"right": false
+},
+{
+"name": "Sandy",
+"response": "What is Matlock",
+"wager": "$10,600",
+"right": false
+},
+{
+"name": "Ed",
+"response": "What is Matlock",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Nick] What is Daredevil? I'm sorry, although he is named Murdock; I like the guess.) ... (Ken: [To Sandy] What is Matlock? It sounds like Murdoch.) ... (Ken: It's Murdoch as in Rupert Murdoch; the Roy family in [*] is based on the Murdochs and News Corp.) [Ed's $0 wager had a smiley face inside.]",
+"note": "2023 Champions Wildcard Clubs quarterfinal game 9.",
+"game_id": 8696,
+"season": 40,
+"ep": 52
 }
 }
