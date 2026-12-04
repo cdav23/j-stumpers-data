@@ -5194,5 +5194,69 @@
 "game_id": 8774,
 "season": 40,
 "ep": 91
+},
+"8754": {
+"show": 9010,
+"aired": "2024-01-05",
+"category": "CHILDREN'S BOOKS",
+"clue": "A 2020 edition of this beloved 1911 novel came with a glossary of horticultural terms & a location guide",
+"answer": "The Secret Garden",
+"players": [
+{
+"name": "Randall",
+"response": "What is Peter Rabbit",
+"wager": "$7,600",
+"right": false
+},
+{
+"name": "Michael",
+"response": "What is a children's garden of verses",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is the Wind in The Willows",
+"wager": "$6,200",
+"right": false
+}
+],
+"comment": "(Ken: [To Randall] It does have a garden, but that's not the book, I'm afraid.) ... (Ken: [*] by Frances Hodgson Burnett.)",
+"note": "2023-2024 Second Chance competition week 3, final game 1.",
+"game_id": 8754,
+"season": 40,
+"ep": 85
+},
+"8730": {
+"show": 8999,
+"aired": "2023-12-21",
+"category": "FROM PAGE TO STAGE",
+"clue": "The opera based on this 1993 memoir was staged at a prison for the first time in 2023, at Sing Sing with a chorus of 14 inmates",
+"answer": "Dead Man Walking",
+"players": [
+{
+"name": "Michael",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Iris",
+"response": "What are the chances of a 3rd chance tourney",
+"wager": "$2,300",
+"right": false
+},
+{
+"name": "Karen",
+"response": "What on earth",
+"wager": "$5,001",
+"right": false
+}
+],
+"comment": "(Ken: [Reading Iris' response] Well, we don't know if you need one, yet.) ... (Ken: This was [*], the Helen Prejean memoir that's now a successful opera.)",
+"note": "2023-2024 Second Chance competition week 1, semifinal game 3.",
+"game_id": 8730,
+"season": 40,
+"ep": 74
 }
 }
