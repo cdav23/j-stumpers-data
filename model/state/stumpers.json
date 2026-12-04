@@ -2534,5 +2534,293 @@
 "game_id": 9222,
 "season": 41,
 "ep": 194
+},
+"9211": {
+"show": 9342,
+"aired": "2025-05-27",
+"category": "AMERICAN HISTORY",
+"clue": "In 1847, a decade before making national news, he was the plaintiff in a Missouri case against Irene Emerson",
+"answer": "Dred Scott",
+"players": [
+{
+"name": "Judith",
+"response": "Who is Gary Powers",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Jackie",
+"response": "Who is John Brown",
+"wager": "$10,500",
+"right": false
+},
+{
+"name": "Tyler",
+"response": "Who is Ferguson",
+"wager": "$10,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Tyler] No, I'm sorry. That's a little closer, but it was [*], ten years before his Supreme Court case, the infamous [*] decision.)",
+"note": "",
+"game_id": 9211,
+"season": 41,
+"ep": 187
+},
+"9205": {
+"show": 9338,
+"aired": "2025-05-21",
+"category": "WORLD NEWS 2024",
+"clue": "Headlines read of the fall of Hama on December 5, Homs on December 7 & this city on December 8",
+"answer": "Damascus",
+"players": [
+{
+"name": "Sam",
+"response": "What is Ramallah",
+"wager": "$10,599",
+"right": false
+},
+{
+"name": "Romy",
+"response": "What is Aleppo",
+"wager": "$12,600",
+"right": false
+},
+{
+"name": "Brendan",
+"response": "What is Gaza Kharkiv",
+"wager": "$1",
+"right": false
+}
+],
+"comment": "(Ken: [To Romy] You wagered... everything, had to do it; trying to tie Brendan.) ... (Ken: [To Brendan] Romy was correct--Hama and Homs are cities in Syria, but it was [*] that fell, and with it the Assad regime, on December 8.)",
+"note": "Brendan Liaw game 2.",
+"game_id": 9205,
+"season": 41,
+"ep": 183
+},
+"9202": {
+"show": 9337,
+"aired": "2025-05-20",
+"category": "NFL GEOGRAPHY",
+"clue": "It's the state with the lowest population density that's home to an NFL team",
+"answer": "Nevada",
+"players": [
+{
+"name": "Wendy",
+"response": "What is Colorado",
+"wager": "$8,100",
+"right": false
+},
+{
+"name": "Mitch",
+"response": "What is Indiana",
+"wager": "$6,180",
+"right": false
+},
+{
+"name": "Brendan",
+"response": "What is Wis Minnesota",
+"wager": "$5,601",
+"right": false
+}
+],
+"comment": "(Ken: It would have been a different state a few years ago.) ... (Ken: [To Wendy] \"What is Colorado?\" Because of the Broncos. I think that is the second least dense state today.) ... (Ken: [To Brendan] In 2020, the Raiders moved from Oakland to very sparsely populated [*]; they're in Las Vegas now.)",
+"note": "Brendan Liaw game 1.",
+"game_id": 9202,
+"season": 41,
+"ep": 182
+},
+"9200": {
+"show": 9335,
+"aired": "2025-05-16",
+"category": "NATIONAL MONUMENTS",
+"clue": "Also called \"great gray horn\" & \"bear's tipi\", this site in the western U.S. was made a national monument in 1906",
+"answer": "Devils Tower",
+"players": [
+{
+"name": "Brandon",
+"response": "What is the Transamerica Building",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Mitch",
+"response": "What is Mt. Wilson",
+"wager": "$5,400",
+"right": false
+},
+{
+"name": "Erin",
+"response": "What is Chimney Rock",
+"wager": "$11,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Erin] Also incorrect, although you are the closest. You had to think about the mashed potatoes in Close Encounters--[*], Wyoming. It looks like a horn or tipi. The first national monument ever declared, in fact.)",
+"note": "",
+"game_id": 9200,
+"season": 41,
+"ep": 180
+},
+"9199": {
+"show": 9334,
+"aired": "2025-05-15",
+"category": "WOMEN OF HISTORY",
+"clue": "Regarding the idea of \"women first\", she queried, \"Women demand equal rights on land--why not on sea?\"",
+"answer": "Molly Brown",
+"players": [
+{
+"name": "Brandon",
+"response": "Who is Aerhart",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Neeraj",
+"response": "Who is Phyllis Schafly",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Nick",
+"response": "Who is Roosevelt",
+"wager": "$10,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Brandon] Who is Earhart? And once again, I have to say, Brandon no-no.) [Laughter] ... (Ken: [To Nick] Eleanor, I assume, but that's also incorrect. This was someone thinking about women and children first because she had been involved in that situation. The Unsinkable [*] from the Titanic, before she went into women's suffrage.)",
+"note": "",
+"game_id": 9199,
+"season": 41,
+"ep": 179
+},
+"9192": {
+"show": 9331,
+"aired": "2025-05-12",
+"category": "TEXAS TECHNOLOGY",
+"clue": "Just 27 in 1992, he's still the youngest-ever CEO of a company when it entered the Fortune 500",
+"answer": "(Michael) Dell",
+"players": [
+{
+"name": "Kara",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "Who is Mark Cuban",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Rachel",
+"response": "Who is Sergei Brin",
+"wager": "$5,100",
+"right": false
+}
+],
+"comment": "(Ken: It was [*]; he was still a student at UT Austin when he founded [*] Computer.)",
+"note": "",
+"game_id": 9192,
+"season": 41,
+"ep": 176
+},
+"9190": {
+"show": 9329,
+"aired": "2025-05-08",
+"category": "MOVIE DIRECTORS",
+"clue": "As of 2025 this director has made just 4 feature films; 3 were Oscar nominated for Best Picture",
+"answer": "Greta Gerwig",
+"players": [
+{
+"name": "Christen",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Michael",
+"response": "Who is Damien Chazelle",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "Dan",
+"response": "Who is Chloe Zhao",
+"wager": "$2,500",
+"right": false
+}
+],
+"comment": "(Ken: [To Dan] This director was nominated for her last three movies: Lady Bird, Little Women and Barbie. Who is [*]?)",
+"note": "",
+"game_id": 9190,
+"season": 41,
+"ep": 174
+},
+"9189": {
+"show": 9328,
+"aired": "2025-05-07",
+"category": "THE GRAMMYS",
+"clue": "Best New Artist at the 7th annual Grammys, this band would be nominated the next 6 years but not again until the 39th & 67th events",
+"answer": "The Beatles",
+"players": [
+{
+"name": "Sarah",
+"response": "Who is The Marine Marching Band Thx",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Michelle",
+"response": "Who are Springsteen",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Dan",
+"response": "Who are The Rolling Stones",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Sarah] Hmm, no, I'm afraid not.) [Laughter] (Ken: But I'm sure they'll be happy to see the shout-out.) ... (Ken: [To Dan] You're the closest of the three, Dan; in fact, [*] were the Best New Artist that year.)",
+"note": "",
+"game_id": 9189,
+"season": 41,
+"ep": 173
+},
+"9187": {
+"show": 9326,
+"aired": "2025-05-05",
+"category": "OFFICIAL LANGUAGES",
+"clue": "Of the 4 independent nations of the Americas without English or Spanish as an official language, it's the smallest in area",
+"answer": "Haiti",
+"players": [
+{
+"name": "Rhyne",
+"response": "What is Suriname",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Ellen",
+"response": "What is Suriname",
+"wager": "$1,201",
+"right": false
+},
+{
+"name": "Ben",
+"response": "What is Suriname",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Ken: There's one quite a bit smaller than Suriname, Rhyne.) ... (Ken: [To Ben] Brazil, Portuguese, Suriname is Dutch, Mexico, no official language, interestingly, but French-speaking [*], French and Creole the official languages. Quite a bit smaller than Suriname.)",
+"note": "Ben Ganger game 5.",
+"game_id": 9187,
+"season": 41,
+"ep": 171
 }
 }
