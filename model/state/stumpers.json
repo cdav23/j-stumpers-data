@@ -4038,5 +4038,169 @@
 "game_id": 9045,
 "season": 41,
 "ep": 46
+},
+"9022": {
+"show": 9178,
+"aired": "2024-10-09",
+"category": "WORD ORIGINS",
+"clue": "This word for one who cuts a trail comes from a name of a character in an 1840 novel",
+"answer": "pathfinder",
+"players": [
+{
+"name": "Colleen",
+"response": "What is a",
+"wager": "$5,600",
+"right": false
+},
+{
+"name": "Rob",
+"response": "(blank)",
+"wager": "$130",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What is Pioneers",
+"wager": "$0",
+"right": false,
+"fixed": [
+"Pioneer",
+"Pioneers"
+]
+}
+],
+"comment": "(Ken: [To Mark] You're on right track, there is a James Fenimore Cooper novel called The Pioneers, but also one called The [*] about Natty Bumppo--[*] the correct response.)",
+"note": "Mark Fitzpatrick game 4.",
+"game_id": 9022,
+"season": 41,
+"ep": 23
+},
+"9021": {
+"show": 9177,
+"aired": "2024-10-08",
+"category": "WORLD FLAGS",
+"clue": "The 12 stars on its flag symbolize perfection, not geographic or political units",
+"answer": "the European Union",
+"players": [
+{
+"name": "Andrew!",
+"response": "What is Australia",
+"wager": "$417",
+"right": false
+},
+{
+"name": "Gino",
+"response": "(blank)",
+"wager": "$17,400",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What is Liberia",
+"wager": "$13,601",
+"right": false
+}
+],
+"comment": "(Ken: Now, this one might be tough because it's actually not a nation of the world; we're talking about the flag of [*], those 12 stars in a circle.)",
+"note": "Mark Fitzpatrick game 3.",
+"game_id": 9021,
+"season": 41,
+"ep": 22
+},
+"9020": {
+"show": 9176,
+"aired": "2024-10-07",
+"category": "BRAND NAMES",
+"clue": "In 1886 this brand's bookkeeper came up with its name & flowing script logo, saying, \"the two Cs would look well in advertising\"",
+"answer": "Coca-Cola",
+"players": [
+{
+"name": "Amanda",
+"response": "What is Chanel",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Daniel",
+"response": "What is Currier",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What is Coco Chanel",
+"wager": "$3,400",
+"right": false
+}
+],
+"comment": "",
+"note": "Mark Fitzpatrick game 2.",
+"game_id": 9020,
+"season": 41,
+"ep": 21
+},
+"9013": {
+"show": 9169,
+"aired": "2024-09-26",
+"category": "STARS OF THE 20th CENTURY",
+"clue": "A 1927 N.Y. Times headline: \"Witness testifies\" this woman \"rewrote play and insisted on the spicy scenes because city liked them\"",
+"answer": "Mae West",
+"players": [
+{
+"name": "David",
+"response": "Who is Parker",
+"wager": "$123",
+"right": false
+},
+{
+"name": "Maddie",
+"response": "Who is Woolf",
+"wager": "$2,200",
+"right": false
+},
+{
+"name": "Alex",
+"response": "Who is Gertrude Stein",
+"wager": "$12,000",
+"right": false
+}
+],
+"comment": "(Ken: [To David] Dorothy Parker, I assume?) [David nods.] ... (Ken: The actress here who spent 8 days in jail, brought up on morals charges because of her play Sex, was [*].)",
+"note": "David Erb game 4.",
+"game_id": 9013,
+"season": 41,
+"ep": 14
+},
+"9010": {
+"show": 9166,
+"aired": "2024-09-23",
+"category": "19th CENTURY AMERICANS",
+"clue": "Among those who attended his 1864 funeral were Ralph Waldo Emerson, Bronson Alcott & Franklin Pierce",
+"answer": "Nathaniel Hawthorne",
+"players": [
+{
+"name": "Dana",
+"response": "Who is Frederick Douglass",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Jen",
+"response": "Who is Thoreau",
+"wager": "$4,001",
+"right": false
+},
+{
+"name": "David",
+"response": "Who was H[a letter scribbled] Adams",
+"wager": "$12,345",
+"right": false
+}
+],
+"comment": "(Ken: [To David] Is that Henry Adams?) [David nods.] (Ken: That is also incorrect. It was a writer, as I think some of you knew. But in fact, Franklin Pierce had been the Bowdoin College schoolmate of [*]. That's why he was at [*]'s funeral.)",
+"note": "David Erb game 1.",
+"game_id": 9010,
+"season": 41,
+"ep": 11
 }
 }
