@@ -8122,5 +8122,101 @@
 "game_id": 7278,
 "season": 38,
 "ep": 111
+},
+"7258": {
+"show": 8569,
+"aired": "2022-02-03",
+"category": "FAMOUS AMERICANS",
+"clue": "He was buried in 1969 in one of the World War II uniform jackets named for him",
+"answer": "Dwight Eisenhower",
+"players": [
+{
+"name": "Heather",
+"response": "Who is Flak",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Zach",
+"response": "Who is Lindbergh",
+"wager": "$7,401",
+"right": false
+},
+{
+"name": "Emma",
+"response": "Who is Flak",
+"wager": "$5,401",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--[*]; it was this iconic short-waisted jacket that was designed at his request and made famous by him.)",
+"note": "",
+"game_id": 7258,
+"season": 38,
+"ep": 104
+},
+"7254": {
+"show": 8566,
+"aired": "2022-01-31",
+"category": "WOMEN WHO WRITE",
+"clue": "Mimicking her style, a 1912 rejection note read: \"Only one look, only one look is enough. Hardly one copy would sell here. Hardly one\"",
+"answer": "Gertrude Stein",
+"players": [
+{
+"name": "Riley",
+"response": "Who is Plath",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "Who Aust",
+"wager": "$9,999",
+"right": false
+},
+{
+"name": "Jay",
+"response": "Who is Virginia Woolf",
+"wager": "$4,401",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--\"Who is [*]?\" That was mimicking her repetitive writing style.)",
+"note": "Mayim Bialik hosts.",
+"game_id": 7254,
+"season": 38,
+"ep": 101
+},
+"7251": {
+"show": 8564,
+"aired": "2022-01-27",
+"category": "18th CENTURY NAMES",
+"clue": "In 1793 he left Dublin for the United States, saying, \"I expect to make a fortune\" off George Washington, & he did",
+"answer": "Gilbert Stuart",
+"players": [
+{
+"name": "Rhone",
+"response": "Who is Guinness",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Chris",
+"response": "(blank)",
+"wager": "$9,199",
+"right": false
+},
+{
+"name": "Carrie",
+"response": "Who is Madison",
+"wager": "$5,500",
+"right": false
+}
+],
+"comment": "[Rhone's response was revealed first.] (Ken: You had to think about art--[*] was the painter who painted all those famous portraits of Washington, including the one on the dollar bill.)",
+"note": "",
+"game_id": 7251,
+"season": 38,
+"ep": 99
 }
 }
