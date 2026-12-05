@@ -7602,5 +7602,229 @@
 "game_id": 7374,
 "season": 38,
 "ep": 192
+},
+"7371": {
+"show": 8654,
+"aired": "2022-06-02",
+"category": "UNESCO WORLD HERITAGE SITES",
+"clue": "Known as the female Lawrence of Arabia, Gertrude Bell called this place \"a fairy tale city, all pink & wonderful\"",
+"answer": "Petra",
+"players": [
+{
+"name": "Maya",
+"response": "What is Jaipur",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Tom",
+"response": "What is Jaipur",
+"wager": "$18,800",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What is Baghdad",
+"wager": "$3,500",
+"right": false
+}
+],
+"comment": "",
+"note": "Ryan Long game 15.",
+"game_id": 7371,
+"season": 38,
+"ep": 189
+},
+"7370": {
+"show": 8653,
+"aired": "2022-06-01",
+"category": "THE EARLY 19th CENTURY",
+"clue": "Admiral Pierre-Charles Villeneuve signaled \"engage the enemy\" around noon & surrendered at 1:45 PM during this battle",
+"answer": "the Battle of Trafalgar",
+"players": [
+{
+"name": "Vanessa",
+"response": "What is Waterloo",
+"wager": "$2,200",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What is Waterloo",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Meagan",
+"response": "What What is Waterloo",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "",
+"note": "Ryan Long game 14.",
+"game_id": 7370,
+"season": 38,
+"ep": 188
+},
+"7368": {
+"show": 8651,
+"aired": "2022-05-30",
+"category": "IN MEMORIAM 2022",
+"clue": "On the death of this trailblazing man, friend & mentor, Oprah said, \"For me, the greatest of the 'great trees' has fallen\"",
+"answer": "Sidney Poitier",
+"players": [
+{
+"name": "Mandy",
+"response": "Who is Lewis",
+"wager": "$4,800",
+"right": false
+},
+{
+"name": "Steve",
+"response": "Who is John Lewis",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "Who is Donahue",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Mayim: [To Ryan] Fortunately, Phil Donahue is still with us... the first Black man to win a Best Actor Oscar.)",
+"note": "Ryan Long game 12.",
+"game_id": 7368,
+"season": 38,
+"ep": 186
+},
+"7366": {
+"show": 8649,
+"aired": "2022-05-26",
+"category": "HISTORIC GEOGRAPHY",
+"clue": "A 1946 speech declared the terminuses of the Iron Curtain to be port cities serving these 2 seas",
+"answer": "the Baltic & Adriatic Seas",
+"players": [
+{
+"name": "John",
+"response": "What is Greenbrier + Tennessee",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Tory",
+"response": "What are the Black Adriatic & Caspian Seas",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What are North & Baltic",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(John: That's my hometown.) [Laughter]",
+"note": "Ryan Long game 10.",
+"game_id": 7366,
+"season": 38,
+"ep": 184
+},
+"7363": {
+"show": 8646,
+"aired": "2022-05-23",
+"category": "MEDICINE",
+"clue": "Post-this disease syndrome affects many survivors, of which the U.S. is estimated to have 300,000, the vast majority over 65",
+"answer": "polio",
+"players": [
+{
+"name": "Jodi",
+"response": "What is stroke",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Mari",
+"response": "What is post traumatic stress disorder",
+"wager": "$12,100",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What is measles",
+"wager": "$4,600",
+"right": false
+}
+],
+"comment": "",
+"note": "Ryan Long game 7.",
+"game_id": 7363,
+"season": 38,
+"ep": 181
+},
+"7350": {
+"show": 8638,
+"aired": "2022-05-11",
+"category": "SAY IT IN ITALIAN",
+"clue": "It's an Italian word for \"mercy\", but also the name of a movie character who kills Stracci & Carlo",
+"answer": "clemenza",
+"players": [
+{
+"name": "Mallory",
+"response": "What is Maes",
+"wager": "$3,500",
+"right": false
+},
+{
+"name": "Micaela",
+"response": "What is Mercia",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Daniel",
+"response": "What is Sko Vi Vikes",
+"wager": "$5,801",
+"right": false
+}
+],
+"comment": "(Mallory: I was trying to get maestro.) ... (Mayim: [*], from the word \"clemency\" and [*] in The Godfather.)",
+"note": "",
+"game_id": 7350,
+"season": 38,
+"ep": 173
+},
+"7348": {
+"show": 8636,
+"aired": "2022-05-09",
+"category": "NOVEL TITLES",
+"clue": "A 1590 poem written for the retirement of Queen Elizabeth's champion knight shares its title with this 1929 novel by an American",
+"answer": "A Farewell to Arms",
+"players": [
+{
+"name": "Karim",
+"response": "What is this has been so cool",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is The Grapes of Wrath",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Danielle",
+"response": "What The Great Gatsby",
+"wager": "$2,201",
+"right": false
+}
+],
+"comment": "(Mayim: [To Karim] This has been very cool and it's been cool having you.) ... (Mayim: Correct response--\"What is [*]?\" By Hemingway.)",
+"note": "Mayim Bialik hosts.",
+"game_id": 7348,
+"season": 38,
+"ep": 171
 }
 }
