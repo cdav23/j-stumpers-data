@@ -7026,5 +7026,229 @@
 "game_id": 7488,
 "season": 39,
 "ep": 35
+},
+"7478": {
+"show": 8725,
+"aired": "2022-10-21",
+"category": "19th CENTURY LITERARY CHARACTERS",
+"clue": "This character from an 1859 novel symbolizes the Fates, who in mythology spin the web of life, measure it & cut it off",
+"answer": "Madame Defarge",
+"players": [
+{
+"name": "James",
+"response": "Who is Uriah Heep",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Molly",
+"response": "(blank)",
+"wager": "$10,600",
+"right": false
+},
+{
+"name": "Jessica",
+"response": "Who is Penelope",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "(Ken: [To James] It's the right author, but not the right character, I'm afraid.) ... (Ken: Molly... wrote down... three question marks, like the Riddler.) ... (Ken: This would be [*], from A Tale of Two Cities, knitting by the guillotine, symbol of death.)",
+"note": "2022 Second Chance competition week 1, final game 2.",
+"game_id": 7478,
+"season": 39,
+"ep": 30
+},
+"7474": {
+"show": 8722,
+"aired": "2022-10-18",
+"category": "LANDMARKS OF SCIENCE",
+"clue": "Clones of an original one of these grow outside the math faculty at Cambridge University & in the President's Garden at M.I.T.",
+"answer": "an apple tree",
+"players": [
+{
+"name": "Tracy",
+"response": "What is a pea plant",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "Molly",
+"response": "What are ros roses",
+"wager": "$1,801",
+"right": false
+},
+{
+"name": "Erica",
+"response": "What is an oak tree",
+"wager": "$11,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Tracy] With Gregor Mendel in mind, I assume?) ... (Ken: All three of you were stumped--no pun intended; this was [*] taken from the garden of none other than Isaac Newton.)",
+"note": "2022 Second Chance competition week 1, semifinal game 2.",
+"game_id": 7474,
+"season": 39,
+"ep": 27
+},
+"7469": {
+"show": 8720,
+"aired": "2022-10-14",
+"category": "AUTHORS",
+"clue": "Featuring a statue of a man escaping his grave, his tomb in Amiens contrasts with the title of his 1864 adventure novel",
+"answer": "(Jules) Verne",
+"players": [
+{
+"name": "Marianne",
+"response": "Who is Dumas",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Rhianan",
+"response": "Who is Lovecraft",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Cris",
+"response": "Who is Dumas",
+"wager": "$12,221",
+"right": false
+}
+],
+"comment": "(Cris: [After Ken reads his response] It was [*], wasn't it? Journey to the Center of the Earth.) (Ken: Very good. Unlike the novel Journey to the Center of the Earth, this is a man journeying out of the earth on [*]'s tomb. Came to you a little too late.) ... (Ken: Cris will be back in about a month, but we've got some other superchampions for you in the meantime. On Monday, we begin our Second Chance competition, which will head right into this years Tournament of Champions. It's gonna be great. You're gonna love it. I'll see you on Monday.)",
+"note": "Cris Pannullo game 11.",
+"game_id": 7469,
+"season": 39,
+"ep": 25
+},
+"7458": {
+"show": 8712,
+"aired": "2022-10-04",
+"category": "ASIAN COUNTRY NAMES",
+"clue": "Like the T-U-V in Tuvalu, this landlocked country has 3 consecutive letters in its English name in alphabetic sequence",
+"answer": "Afghanistan",
+"players": [
+{
+"name": "Jacqueline",
+"response": "What is Mongolia",
+"wager": "$800",
+"right": false
+},
+{
+"name": "Sean",
+"response": "What Kyrgyr",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Cris",
+"response": "What is Tajikistan",
+"wager": "$15,221",
+"right": false
+}
+],
+"comment": "(Ken: [To Jacqueline] It does have M-N-O, but not in alphabetic sequence, I'm afraid.) ... (Sean: I tried Kyrgyzstan.) ... (Ken: The letters are consecutive F-G-H in [*]. [To Cris and Sean] You were in the right neighborhood--both of you in the 'stans.)",
+"note": "Cris Pannullo game 3.",
+"game_id": 7458,
+"season": 39,
+"ep": 17
+},
+"7453": {
+"show": 8709,
+"aired": "2022-09-29",
+"category": "INNOVATIONS",
+"clue": "Seen by a worldwide audience in 1970, black pentagons were added to these to help viewers follow them better on TV",
+"answer": "soccer balls",
+"players": [
+{
+"name": "Moira",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Sonalee",
+"response": "What are closed captions",
+"wager": "$1",
+"right": false
+},
+{
+"name": "David",
+"response": "What are hockey pucks",
+"wager": "$1",
+"right": false
+}
+],
+"comment": "[Sonalee's response was revealed first.] (Ken: [To David] It was the 1970 World Cup; these were [*], didn't have the black pentagons before then.)",
+"note": "David Sibley game 4.",
+"game_id": 7453,
+"season": 39,
+"ep": 14
+},
+"7451": {
+"show": 8708,
+"aired": "2022-09-28",
+"category": "WORLD RIVERS",
+"clue": "These 2 rivers share the names of countries, end with the same 4 letters & both join up with the Paraná River",
+"answer": "Paraguay & Uruguay",
+"players": [
+{
+"name": "Sam",
+"response": "What are Congo & Zimbabwe",
+"wager": "$7,700",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What are the Panama +",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "David",
+"response": "What is Peru + Ecuador",
+"wager": "$3,001",
+"right": false
+}
+],
+"comment": "(Ken: The Paraná's the second-longest river in South America, this is [*].)",
+"note": "David Sibley game 3.",
+"game_id": 7451,
+"season": 39,
+"ep": 13
+},
+"7448": {
+"show": 8706,
+"aired": "2022-09-26",
+"category": "MAGAZINES",
+"clue": "A now-annual issue of this magazine was inspired by the high society parties of Caroline Astor, whose ballroom fit about 400 people",
+"answer": "Forbes",
+"players": [
+{
+"name": "Sue",
+"response": "What is Harper's Bazaar",
+"wager": "$1,399",
+"right": false
+},
+{
+"name": "Michael",
+"response": "What is Salon",
+"wager": "$1",
+"right": false
+},
+{
+"name": "David",
+"response": "What is Vanity Fair",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: This is the [*] 400, the list of the richest people in the United States, so it was [*] magazine.)",
+"note": "David Sibley game 1.",
+"game_id": 7448,
+"season": 39,
+"ep": 11
 }
 }
