@@ -5710,5 +5710,101 @@
 "game_id": 8222,
 "season": 39,
 "ep": 211
+},
+"8202": {
+"show": 8904,
+"aired": "2023-06-29",
+"category": "THE MOVIES",
+"clue": "Centenarian ceramic artist Beatrice Wood helped inspire one of the main characters & the narrator of this film from the 1990s",
+"answer": "Titanic",
+"players": [
+{
+"name": "Tenysa",
+"response": "What is Ed Wood",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Alicia",
+"response": "What is Toy Story",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "Bryan",
+"response": "What is Ghost",
+"wager": "$2,323",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--\"What is [*]?\" The lead character of Rose was inspired.)",
+"note": "",
+"game_id": 8202,
+"season": 39,
+"ep": 209
+},
+"8107": {
+"show": 8895,
+"aired": "2023-06-16",
+"category": "AMERICAN GEOGRAPHY",
+"clue": "Native Americans called it Okwa-ta, or \"wide water\"; Pierre Le Moyne d'Iberville would rename it for a countryman",
+"answer": "Lake Pontchartrain",
+"players": [
+{
+"name": "Suzanne",
+"response": "What is Lake Huron",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Ben",
+"response": "What's Lake Champlain",
+"wager": "$2,402",
+"right": false
+},
+{
+"name": "Erica",
+"response": "What is St. Lawrence River",
+"wager": "$6,201",
+"right": false
+}
+],
+"comment": "",
+"note": "Ben Goldstein game 1.",
+"game_id": 8107,
+"season": 39,
+"ep": 200
+},
+"8096": {
+"show": 8893,
+"aired": "2023-06-14",
+"category": "TV & FILM CHARACTERS",
+"clue": "He debuted on TV in 1967; the show's creator wanted someone from behind the Iron Curtain to be on \"our side\"",
+"answer": "Chekov",
+"players": [
+{
+"name": "Suresh",
+"response": "Who is Love Mom Dad Hema",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Holly",
+"response": "Who is Kojak",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "Neilay",
+"response": "Who",
+"wager": "$11,601",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--\"Who is [*]?\"--who joined the original Star Trek in Season 2.) ... (Mayim: Holly, congratulations. You are our new Jeopardy! champion. And, Suresh, congratulations for a wonderful run. We will see you in the Tournament of Champions. And we have a new champion in Holly. Let's see what happens tomorrow. Have a great night.)",
+"note": "Suresh Krishnan game 7.",
+"game_id": 8096,
+"season": 39,
+"ep": 198
 }
 }
