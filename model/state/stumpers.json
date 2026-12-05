@@ -6418,5 +6418,69 @@
 "game_id": 7764,
 "season": 39,
 "ep": 133
+},
+"7756": {
+"show": 8825,
+"aired": "2023-03-10",
+"category": "INVASIONS",
+"clue": "Backed by 14,000 troops, he invaded England to restore, in his words, its \"religion, laws, and liberties\"",
+"answer": "William of Orange",
+"players": [
+{
+"name": "Nick",
+"response": "Who is William the Conqueror",
+"wager": "$4,201",
+"right": false
+},
+{
+"name": "Jannette",
+"response": "Who was William the Conqueror",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Stephen",
+"response": "Who is Charles II",
+"wager": "$150",
+"right": false
+}
+],
+"comment": "(Ken: [To Nick] That is a famous British invader, but not for religious liberty.) ... (Ken: This was the Glorious Protestant Revolution; this is [*] invading.)",
+"note": "Stephen Webb game 4. Ken Jennings hosts.",
+"game_id": 7756,
+"season": 39,
+"ep": 130
+},
+"7748": {
+"show": 8821,
+"aired": "2023-03-06",
+"category": "U.S. HISTORY",
+"clue": "An 1869 presidential pardon was granted to this man, due in part to a plea by the Medical Society of Harford County, Maryland",
+"answer": "Dr. Samuel Mudd",
+"players": [
+{
+"name": "Stephanie",
+"response": "Who is Johnson",
+"wager": "$3,500",
+"right": false
+},
+{
+"name": "Justin",
+"response": "Who is Frederick Douglas",
+"wager": "$2,001",
+"right": false
+},
+{
+"name": "Claire",
+"response": "Who is Booth",
+"wager": "$8,201",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--[*], who set the broken leg of Lincoln's assassin.)",
+"note": "2023 High School Reunion Tournament semifinal game 2.",
+"game_id": 7748,
+"season": 39,
+"ep": 126
 }
 }
