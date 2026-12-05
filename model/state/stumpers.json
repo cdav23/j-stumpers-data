@@ -8602,5 +8602,69 @@
 "game_id": 7178,
 "season": 38,
 "ep": 33
+},
+"7167": {
+"show": 8490,
+"aired": "2021-10-15",
+"category": "LITERATURE FOR CHILDREN",
+"clue": "These stories got their collective title because little Josephine Kipling insisted they be told exactly the same way each time",
+"answer": "Just So Stories",
+"players": [
+{
+"name": "Nima",
+"response": "What is the Oft-Repeated Epic",
+"wager": "$3,401",
+"right": false
+},
+{
+"name": "Connie",
+"response": "What are The Jungle Books",
+"wager": "$11,000",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "What are Twice Told Tales",
+"wager": "$400",
+"right": false
+}
+],
+"comment": "",
+"note": "Jonathan Fisher game 5.",
+"game_id": 7167,
+"season": 38,
+"ep": 25
+},
+"7159": {
+"show": 8483,
+"aired": "2021-10-06",
+"category": "HISTORIC CALENDARS",
+"clue": "Following Messidor, this summer month in the 18th century French Revolutionary calendar had a name meaning \"heat gift\"",
+"answer": "Thermidor",
+"players": [
+{
+"name": "David",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Casey",
+"response": "What is August",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is August",
+"wager": "$22,000",
+"right": false
+}
+],
+"comment": "(Mayim: The revolutionaries hoped to change the world with a more rational and scientific approach, even down to their calendar.)",
+"note": "Matt Amodio game 36.",
+"game_id": 7159,
+"season": 38,
+"ep": 18
 }
 }
