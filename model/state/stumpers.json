@@ -8378,5 +8378,133 @@
 "game_id": 7231,
 "season": 38,
 "ep": 80
+},
+"7217": {
+"show": 8534,
+"aired": "2021-12-16",
+"category": "WORLD WAR II GEOGRAPHY",
+"clue": "Body-of-water battles included the Coral Sea, Philippine Sea & this one that allowed Japan to seize Jakarta",
+"answer": "the Java Sea",
+"players": [
+{
+"name": "Alisa",
+"response": "What is the South China Sea",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "Ed",
+"response": "What is the Sea South China Sea",
+"wager": "$5,200",
+"right": false
+},
+{
+"name": "Sam",
+"response": "What is a Indonesian Sea",
+"wager": "$3,200",
+"right": false
+}
+],
+"comment": "",
+"note": "2021 Professors Tournament final game 1.",
+"game_id": 7217,
+"season": 38,
+"ep": 69
+},
+"7216": {
+"show": 8533,
+"aired": "2021-12-15",
+"category": "AWARDS",
+"clue": "The Theodore Roosevelt Rough Rider Award honors influential people from this state, including Western author Louis L'Amour",
+"answer": "North Dakota",
+"players": [
+{
+"name": "Deborah",
+"response": "What is Texas",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Gary",
+"response": "What is New Mexico",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Ed",
+"response": "What is Wyoming",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Mayim: Roosevelt spent many years there in the badlands.) ... (Mayim: With $10,600, congratulations, Ed, you are advancing to the finals. You will be joined by...) (Sam: Sam Buttrey, Naval Postgraduate School.) (Alisa: Alisa Hove, Warren Wilson College.) (Mayim: And congratulations as well to Gary and to Deborah who will each take home $10,000. Well, tomorrow begins the first of our two-day finals. You do not want to miss it. We can not wait to see you then.)",
+"note": "2021 Professors Tournament semifinal game 3.",
+"game_id": 7216,
+"season": 38,
+"ep": 68
+},
+"7214": {
+"show": 8532,
+"aired": "2021-12-14",
+"category": "20th CENTURY PHYSICS",
+"clue": "Puzzlingly heavy & long-lived particles discovered in the 1940s were dubbed this adjective later applied to even smaller particles",
+"answer": "strange",
+"players": [
+{
+"name": "Marti",
+"response": "What are quarks",
+"wager": "$2,200",
+"right": false
+},
+{
+"name": "Hester",
+"response": "What are nano particles",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Alisa",
+"response": "What is subatomic",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Mayim: These [*] particles are made up of what is still called [*] quarks.)",
+"note": "2021 Professors Tournament semifinal game 2.",
+"game_id": 7214,
+"season": 38,
+"ep": 67
+},
+"7209": {
+"show": 8528,
+"aired": "2021-12-08",
+"category": "20th CENTURY PEOPLE",
+"clue": "Gen. MacArthur said this man's death by \"violence is one of those bitter anachronisms that seems to refute all logic\"",
+"answer": "\"Mahatma\" Gandhi",
+"players": [
+{
+"name": "Ashleigh",
+"response": "Who is John F. Kennedy",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "Who is Dr. Martin Luther King Jr",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Sam",
+"response": "Who is J.F. Kennedy",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Mayim: The correct response, [*], a famous proponent of nonviolence.)",
+"note": "2021 Professors Tournament quarterfinal game 3.",
+"game_id": 7209,
+"season": 38,
+"ep": 63
 }
 }
