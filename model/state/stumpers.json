@@ -6706,5 +6706,133 @@
 "game_id": 7579,
 "season": 39,
 "ep": 72
+},
+"7554": {
+"show": 8761,
+"aired": "2022-12-12",
+"category": "LATIN PHRASES",
+"clue": "Originally, this 3-word phrase referred to when a doctor or apothecary substituted one medicine for another",
+"answer": "quid pro quo",
+"players": [
+{
+"name": "Kris Anne",
+"response": "What is vis a vis",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "What is placebo",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Sean",
+"response": "(blank)",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Ken: The expression--[*], substituting one thing for something else; started out with prescriptions.)",
+"note": "Sean McShane game 1.",
+"game_id": 7554,
+"season": 39,
+"ep": 66
+},
+"7549": {
+"show": 8759,
+"aired": "2022-12-08",
+"category": "NAME'S THE SAME",
+"clue": "A cocktail, an island & a WWII venture originally called \"Development of Substitute Materials\" all bear this name",
+"answer": "Manhattan",
+"players": [
+{
+"name": "A.Z.",
+"response": "What is a mai tai",
+"wager": "$6,270",
+"right": false
+},
+{
+"name": "Ron",
+"response": "What is martini",
+"wager": "$5,201",
+"right": false
+},
+{
+"name": "Sriram",
+"response": "What is Mai tai",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: In this case, the cocktail and island are [*] and it was the [*] Project that had the code name.)",
+"note": "",
+"game_id": 7549,
+"season": 39,
+"ep": 64
+},
+"7547": {
+"show": 8758,
+"aired": "2022-12-07",
+"category": "U.S. PRESIDENTS",
+"clue": "He was sworn in twice as president within 2 years, first by his father & then later by a former U.S. President",
+"answer": "(Calvin) Coolidge",
+"players": [
+{
+"name": "Andy",
+"response": "Who is Theodore Roosevelt",
+"wager": "$10,001",
+"right": false
+},
+{
+"name": "Ron",
+"response": "Who is John Quincy Adams",
+"wager": "$2,401",
+"right": false
+},
+{
+"name": "Tammy",
+"response": "Who is F. Roosevelt",
+"wager": "$21,801",
+"right": false
+}
+],
+"comment": "(Ken: It was [*] who had to be sworn in the first time when Warren Harding died and then again by former President Taft.)",
+"note": "",
+"game_id": 7547,
+"season": 39,
+"ep": 63
+},
+"7532": {
+"show": 8751,
+"aired": "2022-11-28",
+"category": "CHILDREN'S AUTHORS",
+"clue": "Reversing the story of this heroine she created, Patricia MacLachlan was born on the prairie but spent much of her life in New England",
+"answer": "Sarah (Wheaton)",
+"players": [
+{
+"name": "Michael",
+"response": "Who is Anne of Green Gables",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Xanni",
+"response": "Who is Anne of Green Gables",
+"wager": "$1,114",
+"right": false
+},
+{
+"name": "Cris",
+"response": "Who is Ann of Green Gables",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: Cris Pannullo, looked noticeably uncomfortable, I believe, when the CHILDREN'S AUTHORS category was announced.) [Cris shrugs in agreement] ... (Ken: This would be [*] from [*], Plain and Tall; she is from Maine but moves to the prairie.)",
+"note": "Cris Pannullo game 16.",
+"game_id": 7532,
+"season": 39,
+"ep": 56
 }
 }
