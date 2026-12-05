@@ -5806,5 +5806,165 @@
 "game_id": 8096,
 "season": 39,
 "ep": 198
+},
+"8009": {
+"show": 8883,
+"aired": "2023-05-31",
+"category": "SPORTS & THE MOVIES",
+"clue": "A Geena Davis Institute study found shortly after a 2012 franchise film's release, women's participation in this sport rose 105%",
+"answer": "archery",
+"players": [
+{
+"name": "Lisa",
+"response": "What is softball",
+"wager": "$4,599",
+"right": false
+},
+{
+"name": "Kyle",
+"response": "What is baseball",
+"wager": "$9,800",
+"right": false
+},
+{
+"name": "Ilhana",
+"response": "What is tennis",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--[*]; the film was The Hunger Games.)",
+"note": "",
+"game_id": 8009,
+"season": 39,
+"ep": 188
+},
+"8005": {
+"show": 8882,
+"aired": "2023-05-30",
+"category": "LITERARY GROUPS",
+"clue": "Windermere, Thirlmere & Grasmere are 3 of the sites that helped give a 19th century literary group this name",
+"answer": "the Lake Poets",
+"players": [
+{
+"name": "Diandra",
+"response": "Who are the Algonquin Round Table",
+"wager": "$7,199",
+"right": false
+},
+{
+"name": "Nathan",
+"response": "Who are the Meadowmen",
+"wager": "$3,745",
+"right": false
+},
+{
+"name": "Ilhana",
+"response": "Who What is Algonquin Round Table",
+"wager": "$600",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--\"Who are [*]?\" Made up of Wordsworth, Coleridge and Southey.)",
+"note": "",
+"game_id": 8005,
+"season": 39,
+"ep": 187
+},
+"7985": {
+"show": 8880,
+"aired": "2023-05-26",
+"category": "GROUPS IN HISTORY",
+"clue": "The third-most famous group that invaded Britain in the 5th century, they gave their name to the continental part of Denmark",
+"answer": "the Jutes",
+"players": [
+{
+"name": "Diandra",
+"response": "Who are the Visigoths",
+"wager": "$4,501",
+"right": false
+},
+{
+"name": "Jesse",
+"response": "Who are the Normans",
+"wager": "$8,600",
+"right": false
+},
+{
+"name": "Alice",
+"response": "Who are the Danes",
+"wager": "$8,301",
+"right": false
+}
+],
+"comment": "(Mayim: The Angles and the Saxons were more famous than [*].)",
+"note": "",
+"game_id": 7985,
+"season": 39,
+"ep": 185
+},
+"7981": {
+"show": 8878,
+"aired": "2023-05-24",
+"category": "CLASSICAL MUSIC",
+"clue": "When the opera \"Lohengrin\" premiered in 1850, this man, a future in-law of the composer, was the conductor",
+"answer": "Franz Liszt",
+"players": [
+{
+"name": "Lynn",
+"response": "Who is Toscanini",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Ed",
+"response": "Who is Haydn",
+"wager": "$2,401",
+"right": false
+},
+{
+"name": "Joyce",
+"response": "Who is Rachmaninoff",
+"wager": "$10,500",
+"right": false
+}
+],
+"comment": "(Mayim: Wagner, the opera's composer, married [*]'s daughter in 1870.)",
+"note": "",
+"game_id": 7981,
+"season": 39,
+"ep": 183
+},
+"7977": {
+"show": 8877,
+"aired": "2023-05-23",
+"category": "SHAKESPEARE'S CHARACTERS",
+"clue": "Both of the names of these 2 lovers in a Shakespeare play come from Latin words for \"blessed\"",
+"answer": "Beatrice & Benedick",
+"players": [
+{
+"name": "Danny",
+"response": "Who Romeo + Juliet",
+"wager": "$1,400",
+"right": false
+},
+{
+"name": "Lynn",
+"response": "Who are Romeo and Juli",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Ben!",
+"response": "Who are Beatrice & Benedict Benedict",
+"wager": "$12,201",
+"right": false
+}
+],
+"comment": "(Mayim: [To Ben] Unfortunately, that is not correct--correct response--[*] from Much Ado About Nothing.)",
+"note": "Ben Chan game 10.",
+"game_id": 7977,
+"season": 39,
+"ep": 182
 }
 }
