@@ -7378,5 +7378,229 @@
 "game_id": 7418,
 "season": 38,
 "ep": 225
+},
+"7401": {
+"show": 8674,
+"aired": "2022-06-30",
+"category": "U.S. CITIES",
+"clue": "This U.S. city now has 10 times the population of the other U.S. city for which it was named in 1845",
+"answer": "Portland, Oregon",
+"players": [
+{
+"name": "Halley",
+"response": "What is New Yor",
+"wager": "$7,199",
+"right": false
+},
+{
+"name": "Hoa",
+"response": "What is San Francisco",
+"wager": "$13,000",
+"right": false
+},
+{
+"name": "David",
+"response": "What is New York",
+"wager": "$13,000",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--[*], named for [*], Maine.)",
+"note": "",
+"game_id": 7401,
+"season": 38,
+"ep": 209
+},
+"7399": {
+"show": 8673,
+"aired": "2022-06-29",
+"category": "TELEVISION HISTORY",
+"clue": "In the opening scene of its July 21, 1969 pilot episode, a man carves the letter D into wet cement",
+"answer": "Sesame Street",
+"players": [
+{
+"name": "Pete",
+"response": "What is Dick Tracy",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Lauryl",
+"response": "What is Ge",
+"wager": "$6,201",
+"right": false
+},
+{
+"name": "Halley",
+"response": "What is l",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Mayim: The educational program teaching about letters, numbers, values like friendship...)",
+"note": "",
+"game_id": 7399,
+"season": 38,
+"ep": 208
+},
+"7398": {
+"show": 8672,
+"aired": "2022-06-28",
+"category": "POETS' CORNER AT WESTMINSTER ABBEY",
+"clue": "At his 1892 burial, fit for a baron, the organist put music to his words, \"I hope to see my Pilot face to face, when I have crost the bar\"",
+"answer": "Alfred, Lord Tennyson",
+"players": [
+{
+"name": "Joe",
+"response": "Who is Lord Byron",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Pete",
+"response": "Who is Lord Byron",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Marina",
+"response": "Who is Lord Byron",
+"wager": "$5,500",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--[*], from his famous poem, \"Crossing the Bar\".)",
+"note": "",
+"game_id": 7398,
+"season": 38,
+"ep": 207
+},
+"7395": {
+"show": 8669,
+"aired": "2022-06-23",
+"category": "CLASSIC ALBUMS",
+"clue": "This classic album by a Southern rocker gets its title from a Civil War quote by a Union admiral",
+"answer": "Damn the Torpedoes",
+"players": [
+{
+"name": "Whitney",
+"response": "(blank)",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is Let it Burn",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Jeff",
+"response": "What is the whites of their eyes",
+"wager": "$2,001",
+"right": false
+}
+],
+"comment": "(Mayim: Correct response--\"What is [*]?\" The 1979 album by Tom Petty and the Heartbreakers.)",
+"note": "",
+"game_id": 7395,
+"season": 38,
+"ep": 204
+},
+"7392": {
+"show": 8666,
+"aired": "2022-06-20",
+"category": "BRITISH HISTORY",
+"clue": "From the Greek for \"alone\", it was nixed by Parliament in 1649 after being deemed \"unnecessary, burdensome & dangerous\"",
+"answer": "the monarchy",
+"players": [
+{
+"name": "Ketty",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Megan",
+"response": "What is [a few letters crossed out] the crown",
+"wager": "$9,599",
+"right": false
+},
+{
+"name": "Tory",
+"response": "What is solo",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "(Mayim: Megan, you were on the right track, but because we needed the root for the Greek word \"alone\", we were looking for [*]; Oliver Cromwell's parliament abolished [*] and beheaded King Charles I.)",
+"note": "Megan Wachspress game 5.",
+"game_id": 7392,
+"season": 38,
+"ep": 201
+},
+"7387": {
+"show": 8664,
+"aired": "2022-06-16",
+"category": "DEBUT NOVELS",
+"clue": "Published in 1991, this novel, the first in a series, has been described as \"historical fiction with a Moebius twist\"",
+"answer": "Outlander",
+"players": [
+{
+"name": "Megan",
+"response": "What is Wolf Hall",
+"wager": "$6,199",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What is Interview with a Vampire",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Steve",
+"response": "What is Abraham Lin",
+"wager": "$10,601",
+"right": false
+}
+],
+"comment": "(Mayim: That's Diana Gabaldon's series about Jamie and Claire; their love endures over centuries thanks to time travel.)",
+"note": "Megan Wachspress game 3.",
+"game_id": 7387,
+"season": 38,
+"ep": 199
+},
+"7374": {
+"show": 8657,
+"aired": "2022-06-07",
+"category": "WRITING OLD & NEW",
+"clue": "This 2013 bestseller shares its title with the first section of a poem from 7 centuries before",
+"answer": "Inferno",
+"players": [
+{
+"name": "Elaine",
+"response": "What is the Canterbury Tale Handmaids Tale",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Michael",
+"response": "What is Twilight: New Moon",
+"wager": "$5,454",
+"right": false
+},
+{
+"name": "Eric",
+"response": "What The Handmaid's Tale",
+"wager": "$4,200",
+"right": false
+}
+],
+"comment": "[Laughter when Michael's response is revealed] ... (Mayim: [*] by Dan Brown--Dante's The Divine Comedy written in 1321.)",
+"note": "Eric Ahasic game 2.",
+"game_id": 7374,
+"season": 38,
+"ep": 192
 }
 }
