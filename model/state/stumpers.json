@@ -5646,5 +5646,69 @@
 "game_id": 9592,
 "season": 43,
 "ep": 60
+},
+"8233": {
+"show": 8907,
+"aired": "2023-07-04",
+"category": "CLASSICAL MUSIC",
+"clue": "Composed around 1720, this group of instrumental works was dedicated to a younger brother of Prussian king Frederick I",
+"answer": "the Brandenburg Concertos",
+"players": [
+{
+"name": "Elliott",
+"response": "(blank)",
+"wager": "$806",
+"right": false
+},
+{
+"name": "Chuck",
+"response": "What is The Planet",
+"wager": "$1,399",
+"right": false
+},
+{
+"name": "Kate",
+"response": "What are the four seasons",
+"wager": "$87",
+"right": false
+}
+],
+"comment": "(Ken: This royal was the Margrave of Brandenburg.)",
+"note": "",
+"game_id": 8233,
+"season": 39,
+"ep": 212
+},
+"8222": {
+"show": 8906,
+"aired": "2023-07-03",
+"category": "FASHION",
+"clue": "The name of these items that became a 1940s fad derives in part from a word meaning \"to cut short\"",
+"answer": "bobby socks",
+"players": [
+{
+"name": "Ilena",
+"response": "What is demiskirt",
+"wager": "$1,800",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What are culottes",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Elliott",
+"response": "What is culotte",
+"wager": "$2,800",
+"right": false
+}
+],
+"comment": "(Ken: This item comes from the word \"bob\", like bobbing your hair very short. That's where [*] come from; the bobby soxers of the '40s.)",
+"note": "Ken Jennings hosts.",
+"game_id": 8222,
+"season": 39,
+"ep": 211
 }
 }
