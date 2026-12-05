@@ -8506,5 +8506,101 @@
 "game_id": 7209,
 "season": 38,
 "ep": 63
+},
+"7190": {
+"show": 8509,
+"aired": "2021-11-11",
+"category": "PRICELESS OBJECTS",
+"clue": "It dates back to the \"French Blue\", which was set in gold & suspended from a neck ribbon when Louis XIV wore it on ceremonial occasions",
+"answer": "the Hope Diamond",
+"players": [
+{
+"name": "Willa",
+"response": "What is cordon bleu",
+"wager": "$7,500",
+"right": false
+},
+{
+"name": "Tucker",
+"response": "What is the Croix de Guerre",
+"wager": "$9,599",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is Mastercard",
+"wager": "$5,500",
+"right": false
+}
+],
+"comment": "(Ken: [To Willa] Were you changing your answer?) (Willa: Yes, I was.) (Ken: What did--you originally wrote \"Cordon Bleu\".) (Willa: I was going to put it in English.) ... (Ken: What is Mastercard?) [Ken and audience laughter] (Ken: Now, that is a priceless object, I guess, depending on what your balance is. No, this was the famous blue diamond, [*] that you can see in the Smithsonian, came from a French royal gem.)",
+"note": "Andrew He game 2.",
+"game_id": 7190,
+"season": 38,
+"ep": 44
+},
+"7188": {
+"show": 8507,
+"aired": "2021-11-09",
+"category": "1970s SONGS",
+"clue": "In 1976 \"Bohemian Rhapsody\" was replaced at No. 1 on the U.K. charts by this Europop song whose title is heard in Queen's lyrics",
+"answer": "\"Mamma Mia\"",
+"players": [
+{
+"name": "Greg",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Dane",
+"response": "What is Waterloo",
+"wager": "$9,801",
+"right": false
+},
+{
+"name": "Hillary",
+"response": "What is Carry On",
+"wager": "$16,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Dane] You got the band right, but I'm afraid not the song.) ... (Ken: [To Hillary] Now that is in the lyrics. What Freddie Mercury sang was, \"[*], [*], [*], let me go\". And the ABBA song is, of course, [*].)",
+"note": "",
+"game_id": 7188,
+"season": 38,
+"ep": 42
+},
+"7178": {
+"show": 8498,
+"aired": "2021-10-27",
+"category": "LITERARY MOVIE ROLES",
+"clue": "Among the actresses who have portrayed her are Greta Garbo twice, Vivien Leigh, Tatiana Samoilova & Keira Knightley",
+"answer": "Anna Karenina",
+"players": [
+{
+"name": "Jennifer",
+"response": "Who is Elizabeth Bennett",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Nancy",
+"response": "Who is Blanche Dubois",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Tyler",
+"response": "Who is Elizabeth Bennett",
+"wager": "$100",
+"right": false
+}
+],
+"comment": "(Mayim: That was from film adaptations of the classic novel by Tolstoy.)",
+"note": "Tyler Rhode game 1.",
+"game_id": 7178,
+"season": 38,
+"ep": 33
 }
 }
