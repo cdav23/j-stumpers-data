@@ -5966,5 +5966,229 @@
 "game_id": 7977,
 "season": 39,
 "ep": 182
+},
+"7880": {
+"show": 8861,
+"aired": "2023-05-01",
+"category": "18th CENTURY LITERATURE",
+"clue": "The first name of this title character is from Hebrew for \"devoted to God\"; his last name suggests he can be easily duped",
+"answer": "(Lemuel) Gulliver",
+"players": [
+{
+"name": "Cyrus",
+"response": "Who is Candide",
+"wager": "$7,600",
+"right": false
+},
+{
+"name": "Maryhelen",
+"response": "Who is Jude the Obscure",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Kevin",
+"response": "Who is Simple Simon",
+"wager": "$1,201",
+"right": false
+}
+],
+"comment": "(Mayim: [*] from Swift's [*]'s Travels.)",
+"note": "Kevin Belle game 2. Mayim Bialik hosts.",
+"game_id": 7880,
+"season": 39,
+"ep": 166
+},
+"7870": {
+"show": 8860,
+"aired": "2023-04-28",
+"category": "U.S. LANDMARKS",
+"clue": "In April 1975, to symbolize the start of America's Bicentennial, President Ford lit a third lantern at this landmark",
+"answer": "the Old North Church",
+"players": [
+{
+"name": "Eric",
+"response": "What is Washington Mon",
+"wager": "$1,199",
+"right": false
+},
+{
+"name": "Katherine",
+"response": "What is Independence Hall",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Kevin",
+"response": "What is Plymouth Rock",
+"wager": "$2,601",
+"right": false
+}
+],
+"comment": "(Ken: President Ford went to Boston and lit a third lantern in [*], where the two lanterns of the \"One if by land, two if by sea\" signal had been hung in the Paul Revere story.)",
+"note": "Kevin Belle game 1.",
+"game_id": 7870,
+"season": 39,
+"ep": 165
+},
+"7864": {
+"show": 8858,
+"aired": "2023-04-26",
+"category": "HOLLYWOOD HISTORY",
+"clue": "Last name of 3 men who missed the 1927 premiere of \"The Jazz Singer\" because a 4th of that name had died hours before",
+"answer": "Warner",
+"players": [
+{
+"name": "Jesse",
+"response": "What is Marx",
+"wager": "$8,200",
+"right": false
+},
+{
+"name": "Liz",
+"response": "What is Marx",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Johanna",
+"response": "What is Jolsen",
+"wager": "$10,001",
+"right": false
+}
+],
+"comment": "(Ken: Al Jolson did star in that movie, of course, the first successful talking picture; but it was released by [*] Brothers and three of the four [*]s missed the premiere because their brother Sam had just passed away.)",
+"note": "",
+"game_id": 7864,
+"season": 39,
+"ep": 163
+},
+"7862": {
+"show": 8857,
+"aired": "2023-04-25",
+"category": "TV HISTORY",
+"clue": "The 1980s \"Magnum, P.I.\" used a soundstage of this long-running drama that had just ended, & even referred to its lead character",
+"answer": "Hawaii Five-O",
+"players": [
+{
+"name": "Dillon",
+"response": "What is MASH",
+"wager": "$10,600",
+"right": false
+},
+{
+"name": "Ian",
+"response": "What is Mannix",
+"wager": "$11,000",
+"right": false
+},
+{
+"name": "Johanna",
+"response": "What is M.A.S.H",
+"wager": "$8,601",
+"right": false
+}
+],
+"comment": "(Ken: [To Ian] Wow, I hadn't thought about Mannix in a while.) ... (Ken: No, Magnum, P.I., you may recall, was shot in Hawaii and in fact they used the same Honolulu stage where [*] had been filmed; it even mentioned Steve McGarrett, the lead character for [*].)",
+"note": "",
+"game_id": 7862,
+"season": 39,
+"ep": 162
+},
+"7852": {
+"show": 8854,
+"aired": "2023-04-20",
+"category": "MODERN WORDS",
+"clue": "Neal Stephenson coined this word in his 1992 novel \"Snow Crash\"; it was later shortened by a company to become its new name",
+"answer": "metaverse",
+"players": [
+{
+"name": "Devin",
+"response": "What is powder",
+"wager": "$8,300",
+"right": false
+},
+{
+"name": "Emma",
+"response": "What is uber",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Sam",
+"response": "What is avalanche",
+"wager": "$12,401",
+"right": false
+}
+],
+"comment": "(Ken: In Neal Stephenson's novel--it's a cyberpunk work; he coined the word [*] and Facebook, of course, is now Meta.)",
+"note": "",
+"game_id": 7852,
+"season": 39,
+"ep": 159
+},
+"7850": {
+"show": 8853,
+"aired": "2023-04-19",
+"category": "LIVES OF THE POETS",
+"clue": "At a seminary that classified students' degree of faith, Emily Dickinson was \"without\" this, which she compares to a bird in a poem",
+"answer": "hope",
+"players": [
+{
+"name": "Ben",
+"response": "What is faith",
+"wager": "$4,399",
+"right": false
+},
+{
+"name": "Deb",
+"response": "What is doubt",
+"wager": "$18,800",
+"right": false
+},
+{
+"name": "Devin",
+"response": "What is God",
+"wager": "$19,400",
+"right": false
+}
+],
+"comment": "(Ken: No, the seminary at Mount Holyoke said that Emily was \"without [*]\". \"[*] is the thing with feathers\", she wrote.)",
+"note": "Deb Bilodeau game 2.",
+"game_id": 7850,
+"season": 39,
+"ep": 158
+},
+"7836": {
+"show": 8847,
+"aired": "2023-04-11",
+"category": "NOBEL PEACE PRIZE WINNERS",
+"clue": "At times they each lived on Vilakazi St. in Soweto, so it claims to be the world's only street home to 2 Nobel Peace Prize winners",
+"answer": "Nelson Mandela & Archbishop Desmond Tutu",
+"players": [
+{
+"name": "Robbi",
+"response": "Who are Kissinger and Merkel",
+"wager": "$7,300",
+"right": false
+},
+{
+"name": "Mark",
+"response": "Who are Mandela and Gandhi",
+"wager": "$13,600",
+"right": false
+},
+{
+"name": "Kat",
+"response": "Who are Mandela + Obam",
+"wager": "$3,401",
+"right": false
+}
+],
+"comment": "(Ken: [To Mark] I like the guess, but Gandhi never won the Nobel Peace Prize; he was assassinated too soon.) ... (Ken: The other anti-apartheid activist who lived in the neighborhood--[**].)",
+"note": "",
+"game_id": 7836,
+"season": 39,
+"ep": 152
 }
 }
