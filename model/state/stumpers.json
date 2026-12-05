@@ -7990,5 +7990,137 @@
 "game_id": 7315,
 "season": 38,
 "ep": 138
+},
+"7302": {
+"show": 8590,
+"aired": "2022-03-04",
+"category": "LITERARY CHARACTERS",
+"clue": "Dostoyevsky wrote that this title man in an earlier European novel is \"beautiful only because he is ridiculous\"",
+"answer": "Don Quixote",
+"players": [
+{
+"name": "Adrian",
+"response": "Who is prince Myshkin",
+"wager": "$4,600",
+"right": false,
+"fixed": [
+"mishkin",
+"Myshkin"
+]
+},
+{
+"name": "Caitlin",
+"response": "Who is Dorian Gray",
+"wager": "$3,601",
+"right": false
+},
+{
+"name": "Margaret",
+"response": "Who is Candide",
+"wager": "$2,500",
+"right": false
+}
+],
+"comment": "(Ken: [To Adrian] Dostoyevsky actually was thinking about Prince Myshkin when he wrote this letter, but it was a different novel.) ... (Ken: [To Margaret] While Dostoyevsky was writing The Idiot, he was thinking about [*], \"Beautiful but ridiculous\".)",
+"note": "Margaret Shelton game 4.",
+"game_id": 7302,
+"season": 38,
+"ep": 125
+},
+"7292": {
+"show": 8582,
+"aired": "2022-02-22",
+"category": "AMERICAN WOMEN",
+"clue": "In 1914 she received a patent on a trefoil emblem, which she would transfer to an organization a few years later",
+"answer": "Juliette Gordon Low",
+"players": [
+{
+"name": "Holly",
+"response": "Who is Julia Howe",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Henry",
+"response": "Who is Margaret Sanger",
+"wager": "$7,800",
+"right": false
+},
+{
+"name": "Hieu",
+"response": "Who is [one letter crossed out] Baker",
+"wager": "$14,700",
+"right": false
+}
+],
+"comment": "(Ken: [To Holly] I think I know who you were thinking of, but that's not correct, I'm afraid.) ... (Ken: The correct response--[*], founder of the Girl Scouts, who I think Holly was thinking of...) [Holly: [Moves arm across her chest] Yes!) (Ken: But got her name a little scrambled.)",
+"note": "",
+"game_id": 7292,
+"season": 38,
+"ep": 117
+},
+"7282": {
+"show": 8578,
+"aired": "2022-02-16",
+"category": "18th CENTURY HISTORY",
+"clue": "The stated aim of this period was using violence to achieve political goals; its success aided in its demise in under a year",
+"answer": "the Reign of Terror",
+"players": [
+{
+"name": "Dave",
+"response": "What is anarchism",
+"wager": "$800",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is the French",
+"wager": "$9,999",
+"right": false
+},
+{
+"name": "Charles",
+"response": "What is the French Revolution",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Ken: [Emily's response revealed] She wrote down, \"What is the French...\") (Emily: I was going for Revolution.) ... (Ken: It was a part of the French Revolution that lasted less than a year--[*]. If you live by the guillotine, you die by the guillotine as Robespierre found out.)",
+"note": "",
+"game_id": 7282,
+"season": 38,
+"ep": 113
+},
+"7278": {
+"show": 8576,
+"aired": "2022-02-14",
+"category": "THE MIDWEST",
+"clue": "At about 90,000 it's the most populous U.S. city on North America's biggest lake",
+"answer": "Duluth, Minnesota",
+"players": [
+{
+"name": "Hung",
+"response": "What is Green Bay",
+"wager": "$1,025",
+"right": false
+},
+{
+"name": "Carrie",
+"response": "What is Minneapolis",
+"wager": "$5,199",
+"right": false
+},
+{
+"name": "Dave",
+"response": "What is Green Bay",
+"wager": "$2,400",
+"right": false
+}
+],
+"comment": "(Ken: [Prior to revealing the responses] We have players from both coasts today, but no one from the Midwest.) ... (Ken: This is the most important port on Lake Superior which is [*]. [*] getting its day in the sun on Final Jeopardy!) ... (Ken: [To Dave] You are now the longest-running mohawk champion in Jeopardy! history.) [Applause]",
+"note": "Ken Jennings hosts.",
+"game_id": 7278,
+"season": 38,
+"ep": 111
 }
 }
