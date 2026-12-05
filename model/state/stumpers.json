@@ -7894,5 +7894,101 @@
 "game_id": 7331,
 "season": 38,
 "ep": 154
+},
+"7326": {
+"show": 8614,
+"aired": "2022-04-07",
+"category": "INVENTIONS",
+"clue": "Patented in 1955, it did not go over well in the high-end fashion world but the then-new aerospace industry found it very useful",
+"answer": "Velcro",
+"players": [
+{
+"name": "Mike",
+"response": "What is I'm going to lose but the Mets will win it all this year",
+"wager": "$7",
+"right": false
+},
+{
+"name": "Reagan",
+"response": "What is pantyhose",
+"wager": "$11,600",
+"right": false
+},
+{
+"name": "Mattea",
+"response": "What is rayon nylon",
+"wager": "$6,801",
+"right": false
+}
+],
+"comment": "(Mayim: In fashion, [*] wasn't sticky enough to keep bras fastened and petticoats from falling off, but in aerospace, it secures floor coverings and miles of cables.)",
+"note": "Mattea Roach game 3.",
+"game_id": 7326,
+"season": 38,
+"ep": 149
+},
+"7317": {
+"show": 8605,
+"aired": "2022-03-25",
+"category": "U.S. CITY NAMES",
+"clue": "Adopted in 1845, the name of this state capital is a feminized form of a big body of water",
+"answer": "Atlanta, Georgia",
+"players": [
+{
+"name": "Jackie",
+"response": "(blank)",
+"wager": "$3,100",
+"right": false
+},
+{
+"name": "Nicole",
+"response": "(blank)",
+"wager": "$11,201",
+"right": false
+},
+{
+"name": "Ciara",
+"response": "What is Annapolis :(",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Nicole] An \"A\" crossed out, interesting.) ... (Ken: It's [*], named for the Western and Atlantic Railroad.)",
+"note": "Jackie Kelly game 1.",
+"game_id": 7317,
+"season": 38,
+"ep": 140
+},
+"7315": {
+"show": 8603,
+"aired": "2022-03-23",
+"category": "POEMS",
+"clue": "The title of this poem comes from a 1920 book that refers to its possible \"restoration to fruitfulness\"",
+"answer": "The Waste Land",
+"players": [
+{
+"name": "Nadège",
+"response": "What is Trees",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Mihir",
+"response": "What is a Raisin in the Sun",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Tim",
+"response": "What",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Nadège] The poem was \"Trees\" by Joyce Kilmer...) ... (Ken: [To Mihir] Well, I can see how you could restore that to fruitfulness...) ... (Ken: The poem here about the thing being restored to fruitfulness is T.S. Eliot's [*].)",
+"note": "",
+"game_id": 7315,
+"season": 38,
+"ep": 138
 }
 }
