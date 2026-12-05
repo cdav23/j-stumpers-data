@@ -7282,5 +7282,101 @@
 "game_id": 7435,
 "season": 39,
 "ep": 4
+},
+"7421": {
+"show": 8693,
+"aired": "2022-07-27",
+"category": "REAL PEOPLE IN POETRY",
+"clue": "Milton wrote of this contemporary: \"When by night the glass of\" him \"observes imagined lands and regions in the Moon\"",
+"answer": "Galileo",
+"players": [
+{
+"name": "Colleen",
+"response": "(blank)",
+"wager": "$2,200",
+"right": false
+},
+{
+"name": "Brianne",
+"response": "Who is John Donne",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Ed",
+"response": "Who is Spenser",
+"wager": "$11,800",
+"right": false
+}
+],
+"comment": "(Ken: The contemporary of Milton was not a fellow poet; this is a poem that he wrote that mentioned [*], observing regions on the Moon through his glass.)",
+"note": "",
+"game_id": 7421,
+"season": 38,
+"ep": 228
+},
+"7419": {
+"show": 8691,
+"aired": "2022-07-25",
+"category": "THE ROCK & ROLL HALL OF FAME",
+"clue": "Honored in 1998 as part of a rock group & in 2019 as a solo artist, this singer was the first woman to be inducted into the Hall twice",
+"answer": "Stevie Nicks",
+"players": [
+{
+"name": "Karla",
+"response": "Who is Beyonce",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Angela",
+"response": "Who is Gwen Stefani",
+"wager": "$7,399",
+"right": false
+},
+{
+"name": "Ed",
+"response": "Who is Tina Turner",
+"wager": "$1,301",
+"right": false
+}
+],
+"comment": "(Ken: [To Karla] No, there's a 25-year eligibility period for the Hall, so newer artists might not be eligible yet.) ... (Ken: [To Angela] No, maybe also on the cusp of being too recent.) ... (Ken: [To Ed] Tina Turner has since been inducted into the Hall a second time, but she was not the first... [*] of Fleetwood Mac received her second induction.)",
+"note": "",
+"game_id": 7419,
+"season": 38,
+"ep": 226
+},
+"7418": {
+"show": 8690,
+"aired": "2022-07-22",
+"category": "INAUGURAL BALLS",
+"clue": "At the 1993 Tennessee Inaugural Ball, Paul Simon performed this song, his most recent Top 40 hit",
+"answer": "\"You Can Call Me Al\"",
+"players": [
+{
+"name": "Emmie",
+"response": "(blank)",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Gunan",
+"response": "What is Walking in Memphis",
+"wager": "$4,001",
+"right": false
+},
+{
+"name": "Karla",
+"response": "What is Me and Julio Down by the School yard",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Karla] No, that is a Paul Simon song and it's a banger, but in this case, this 1993 Tennessee ball was to honor Al Gore, who had just been inaugurated as vice president, so Paul Simon played his most recent Top 40 hit, [*].)",
+"note": "",
+"game_id": 7418,
+"season": 38,
+"ep": 225
 }
 }
