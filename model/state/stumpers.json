@@ -5614,5 +5614,37 @@
 "game_id": 8596,
 "season": 40,
 "ep": 15
+},
+"9592": {
+"show": 9675,
+"aired": "2026-12-04",
+"category": "FAMOUS PLAYS",
+"clue": "A Shakespeare play-within-a-play with this title stops in mid-performance; a namesake play is famed for going on & on",
+"answer": "The Mousetrap",
+"players": [
+{
+"name": "Caroline!",
+"response": "What is Much Ado about Nothing",
+"wager": "$2,001",
+"right": false
+},
+{
+"name": "Mike",
+"response": "What is Hamlet Part 2",
+"wager": "$2,401",
+"right": false
+},
+{
+"name": "Eduardo!",
+"response": "What is Rosencrantz and Guildenstern",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Ken: What is Hamlet Part 2? Oh, I missed that one. Hamlet's the right play to be thinking about, but that's not correct.) ... (Ken: [To Eduardo] The play that Hamlet puts on to catch the conscience of the king is called [*] and that's also the Agatha Christie play that's the longest-running show on the West End in history.)",
+"note": "",
+"game_id": 9592,
+"season": 43,
+"ep": 60
 }
 }
