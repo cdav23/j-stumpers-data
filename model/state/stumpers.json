@@ -8218,5 +8218,165 @@
 "game_id": 7251,
 "season": 38,
 "ep": 99
+},
+"7242": {
+"show": 8555,
+"aired": "2022-01-14",
+"category": "CEMETERIES & MEMORIALS",
+"clue": "60,000 are at rest in a National Memorial Cemetery opened in 1949 in the crater of an extinct volcano in this state",
+"answer": "Hawaii",
+"players": [
+{
+"name": "Luis",
+"response": "What is Wyoming",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Rachel",
+"response": "What is Oregon",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Amy",
+"response": "What is California",
+"wager": "$20,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Amy] No, this is Punchbowl Crater in Honolulu, [*]--the war dead from World War II.)",
+"note": "Amy Schneider game 33.",
+"game_id": 7242,
+"season": 38,
+"ep": 90
+},
+"7239": {
+"show": 8552,
+"aired": "2022-01-11",
+"category": "BROADWAY MUSICALS",
+"clue": "Each in a show that ran more than 2 years, Ethel Merman & Sarah Jessica Parker played 2 different characters with this first name",
+"answer": "Annie",
+"players": [
+{
+"name": "Brigid",
+"response": "What is Mary",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Steve",
+"response": "What is Melissa",
+"wager": "$500",
+"right": false
+},
+{
+"name": "Amy",
+"response": "What is Rose",
+"wager": "$20,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Amy] Oh, from Gypsy, I guess? The musicals--[*] Get Your Gun and [*].)",
+"note": "Amy Schneider game 30.",
+"game_id": 7239,
+"season": 38,
+"ep": 87
+},
+"7238": {
+"show": 8551,
+"aired": "2022-01-10",
+"category": "19th CENTURY NOTABLES",
+"clue": "On his deathbed in France in 1890, he told his brother, \"The sadness will last forever\"",
+"answer": "Vincent van Gogh",
+"players": [
+{
+"name": "David",
+"response": "Who is Sartre",
+"wager": "$4,599",
+"right": false
+},
+{
+"name": "Jenni",
+"response": "Who is Napoleon",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Amy",
+"response": "Who is Dreyfuss",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Amy] The key here was the brother--the tortured artist who wrote many letters to his brother Theo; this was [*].)",
+"note": "Amy Schneider game 29.",
+"game_id": 7238,
+"season": 38,
+"ep": 86
+},
+"7234": {
+"show": 8547,
+"aired": "2022-01-04",
+"category": "WORD ORIGINS",
+"clue": "From the Greek for \"ring\", the first ones were built by the Romans, including one that could hold 250,000",
+"answer": "circus",
+"players": [
+{
+"name": "Gregg",
+"response": "What is an ampitheater",
+"wager": "$1,699",
+"right": false
+},
+{
+"name": "George",
+"response": "What is arena",
+"wager": "$6,199",
+"right": false
+},
+{
+"name": "Amy",
+"response": "What is Arena",
+"wager": "$7,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Amy] The word that comes from \"ring\" is a [*], like the [*] Maximus where they had the big chariot races and so forth.)",
+"note": "Amy Schneider game 25.",
+"game_id": 7234,
+"season": 38,
+"ep": 82
+},
+"7231": {
+"show": 8545,
+"aired": "2021-12-31",
+"category": "MUSIC LEGENDS",
+"clue": "Of their July 1957 first meeting at a church fair, one of this pair recalled: \"I was a fat schoolboy and… he was drunk\"",
+"answer": "John Lennon & Paul McCartney",
+"players": [
+{
+"name": "Dan",
+"response": "Who are Simon Simon + Garfunkel",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Arjun",
+"response": "Who are Simon & Garfunkel",
+"wager": "$6,999",
+"right": false
+},
+{
+"name": "Amy",
+"response": "Who are Simon and Garfunkel",
+"wager": "$18,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Amy] No, you had the era--this is a Liverpool church fair where young [*], apparently the drunk, met [**], the fat schoolboy, the first meeting of the songwriters of The Beatles.)",
+"note": "Amy Schneider game 23.",
+"game_id": 7231,
+"season": 38,
+"ep": 80
 }
 }
