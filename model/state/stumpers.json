@@ -7826,5 +7826,73 @@
 "game_id": 7348,
 "season": 38,
 "ep": 171
+},
+"7334": {
+"show": 8622,
+"aired": "2022-04-19",
+"category": "COUNTRIES OF AFRICA",
+"clue": "Old maps depicting what's now this 125,000-square-mile country labeled the area with the French word for \"teeth\"",
+"answer": "Côte d’Ivoire (Ivory Coast)",
+"players": [
+{
+"name": "Tina",
+"response": "What is Dent",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Josh!!",
+"response": "What is Sudan",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Mattea",
+"response": "What is Mali",
+"wager": "$119",
+"right": false
+}
+],
+"comment": "(Ken: [To Tina] That is the French for \"teeth\"...) ... (Ken: The Coast of Teeth or Côte de Dents, was named for the elephant tusks found there. We now know it as [*].)",
+"note": "Mattea Roach game 11.",
+"game_id": 7334,
+"season": 38,
+"ep": 157
+},
+"7331": {
+"show": 8619,
+"aired": "2022-04-14",
+"category": "WOMEN IN BRITISH HISTORY",
+"clue": "The orphaned future Queen Elizabeth I was devoted to this stepmother who died 2 days before Elizabeth's 15th birthday",
+"answer": "Catherine Parr",
+"players": [
+{
+"name": "Joe",
+"response": "Who is Catherines",
+"wager": "$2,300",
+"right": false,
+"fixed": [
+"Catherine",
+"Catherines"
+]
+},
+{
+"name": "Kristen",
+"response": "Who is Jane Seymour",
+"wager": "$750",
+"right": false
+},
+{
+"name": "Mattea",
+"response": "Who is Jane Seymour",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Ken: [Before revealing responses] If Queen Elizabeth is an orphan, then both of her parents are dead.) ... (Ken: [To Joe] Who is Catherine and you didn't get far enough to narrow it down; she came from a family with a couple of Catherines, three even.) ... Ken: [To Kristen] Also got the family right, but no, that's not the right stepmother.) ... (Ken: If Queen Elizabeth is an orphan, that means her father, King Henry VIII, is dead, which means her beloved stepmother is the final wife, [*].)",
+"note": "Mattea Roach game 8.",
+"game_id": 7331,
+"season": 38,
+"ep": 154
 }
 }
