@@ -6190,5 +6190,233 @@
 "game_id": 7836,
 "season": 39,
 "ep": 152
+},
+"7829": {
+"show": 8845,
+"aired": "2023-04-07",
+"category": "GEOGRAPHY",
+"clue": "Of the 13 nations through which the equator passes, it's the only one whose coastline borders the Caribbean Sea",
+"answer": "Colombia",
+"players": [
+{
+"name": "Brandie",
+"response": "What is Venezuelan",
+"wager": "$4,000",
+"right": false,
+"fixed": [
+"Venezuela",
+"Venezuelan"
+]
+},
+{
+"name": "Rachel",
+"response": "What is Ecuador",
+"wager": "$5,500",
+"right": false
+},
+{
+"name": "Brian",
+"response": "What is Brazil",
+"wager": "$8,800",
+"right": false
+}
+],
+"comment": "(Ken: [To Brandie] No, I'm afraid the Venezuelan border is somewhere between 50 and 100 miles from the equator.) ... (Ken: [To Rachel] The equator does pass through Ecuador, but, unfortunately, it doesn't border the Caribbean.) ... (Ken: [To Brian] Sadly does not border the Caribbean.... [*] borders both the Caribbean and is crossed by the equator.)",
+"note": "Brian Henegar game 4.",
+"game_id": 7829,
+"season": 39,
+"ep": 150
+},
+"7827": {
+"show": 8844,
+"aired": "2023-04-06",
+"category": "FASHION HISTORY",
+"clue": "These decorative items get their name from their origin in the port city of Strasbourg, on the border of France & Germany",
+"answer": "rhinestones",
+"players": [
+{
+"name": "Eliza",
+"response": "(blank)",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Cameron",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Brian",
+"response": "What are spats",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Ken: Strasbourg is a port on the Rhine River and that's how [*] get their name, apparently; it's kind of a tricky one.)",
+"note": "Brian Henegar game 3.",
+"game_id": 7827,
+"season": 39,
+"ep": 149
+},
+"7821": {
+"show": 8843,
+"aired": "2023-04-05",
+"category": "MOVIES OF THE '80s",
+"clue": "Based on an off-Broadway play with just 3 characters, it won the Best Picture Oscar & the actors in all 3 roles were nominated",
+"answer": "Driving Miss Daisy",
+"players": [
+{
+"name": "Teresa",
+"response": "What is Glengary Glen Ross",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Brandon",
+"response": "What is Dinner with Andre",
+"wager": "$9,201",
+"right": false
+},
+{
+"name": "Brian",
+"response": "What is Glengarry Glenross",
+"wager": "$2,999",
+"right": false
+}
+],
+"comment": "(Ken: This was [*]--Jessica Tandy, Morgan Freeman and Dan Aykroyd, all Oscar-nominated, as the only three characters carried over from the play.)",
+"note": "Brian Henegar game 2.",
+"game_id": 7821,
+"season": 39,
+"ep": 148
+},
+"7809": {
+"show": 8841,
+"aired": "2023-04-03",
+"category": "20th CENTURY EPONYMS",
+"clue": "A 1940 headline about this included \"failure\", \"liability when it came to offense\" & \"stout hearts no match for tanks\"",
+"answer": "the Maginot Line",
+"players": [
+{
+"name": "Dan",
+"response": "What is the [illegible]",
+"wager": "$5,400",
+"right": false
+},
+{
+"name": "Sharon",
+"response": "What is [letter scribbled out]",
+"wager": "$5,600",
+"right": false
+},
+{
+"name": "Crystal",
+"response": "What is a rifle",
+"wager": "$6,801",
+"right": false
+}
+],
+"comment": "(Ken: This was [*], meant to keep the Germans out of France but did not, in fact, keep the Germans out of France--spoiler warning.)",
+"note": "",
+"game_id": 7809,
+"season": 39,
+"ep": 146
+},
+"7791": {
+"show": 8838,
+"aired": "2023-03-29",
+"category": "AMERICAN AUTHORS",
+"clue": "In a periodical in 1807, he called New York City \"Gotham, Gotham! most enlightened of cities\"",
+"answer": "Washington Irving",
+"players": [
+{
+"name": "Jordan",
+"response": "Who is Thomas Paine",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Iris",
+"response": "Who is Harper",
+"wager": "$8,200",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "Who is goodbye cruel world",
+"wager": "$4,201",
+"right": false
+}
+],
+"comment": "(Ken: [To Lisa] Who is goodbye cruel world? Planning for your Jeopardy! exit?... The correct response, [*], a native New Yorker like yourself, Lisa, coined the nickname \"Gotham\".)",
+"note": "",
+"game_id": 7791,
+"season": 39,
+"ep": 143
+},
+"7774": {
+"show": 8832,
+"aired": "2023-03-21",
+"category": "MEDIEVAL PLACES",
+"clue": "One of the participants in an 1170 event at this place said, \"Let us away, knights; he will rise no more\"",
+"answer": "Canterbury Cathedral",
+"players": [
+{
+"name": "Brandon",
+"response": "What is The Holy Sepulchre",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Charlotte",
+"response": "What is Hasting",
+"wager": "$8,801",
+"right": false
+},
+{
+"name": "Melissa",
+"response": "What is Paris",
+"wager": "$5,201",
+"right": false
+}
+],
+"comment": "(Ken: [To Brandon] Thinking of the Crusades, I assume?) [Brandon nods.] ... (Ken: Our letter carrier, Charlotte Diffendale, was in second place. Did she deliver? Let's see her response. \"What is...\" Looks like it didn't quite get finished, there.) (Charlotte: No.) ... (Ken: This is the murder of Thomas à Becket in 1170, the famous murder in the cathedral, so this took place in [*]. We actually have eyewitness testimony with dialogue even though it was 850 years ago, which is nuts.)",
+"note": "Melissa Klapper game 2.",
+"game_id": 7774,
+"season": 39,
+"ep": 137
+},
+"7764": {
+"show": 8828,
+"aired": "2023-03-15",
+"category": "ART EXHIBITIONS",
+"clue": "In 1898 what's been called the first blockbuster art show was devoted to him & put on for Queen Wilhelmina's coronation",
+"answer": "Rembrandt",
+"players": [
+{
+"name": "Gwen",
+"response": "Who is Bu[",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Govind",
+"response": "Who is Van Gogh",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Stephen",
+"response": "Who is Munch",
+"wager": "$199",
+"right": false
+}
+],
+"comment": "[Govind's response was revealed first.] (Ken: [To Govind] It's a great guess--he hadn't quite yet been rediscovered by 1898, I'm afraid.) ... [Gwen had an unknown third letter in her response.] ... (Ken: [To Stephen] No, Queen Wilhelmina was not the queen of Norway; she was the queen of the Netherlands.)",
+"note": "Stephen Webb game 7.",
+"game_id": 7764,
+"season": 39,
+"ep": 133
 }
 }
