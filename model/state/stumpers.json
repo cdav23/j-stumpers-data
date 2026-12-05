@@ -6834,5 +6834,197 @@
 "game_id": 7532,
 "season": 39,
 "ep": 56
+},
+"7515": {
+"show": 8744,
+"aired": "2022-11-17",
+"category": "MOVIES & LITERATURE",
+"clue": "Ridley Scott's first feature film, \"The Duellists\", was based on a story by this author to whom Scott's film \"Alien\" also pays tribute",
+"answer": "Joseph Conrad",
+"players": [
+{
+"name": "Andrew",
+"response": "Who is Dick",
+"wager": "$5,999",
+"right": false
+},
+{
+"name": "Sam",
+"response": "Who is A.C. Clarke",
+"wager": "$20,000",
+"right": false
+},
+{
+"name": "Amy",
+"response": "Who is Lovecraft",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Andrew] Philip K. Dick, I assume?) [Andrew nods.] ... (Ken: [To Sam] Arthur C. Clarke, I assume?) [Sam nods.] ... (Ken: You all thought of science fiction or fantasy writers; in fact, many of the spaceships and other objects in the Alien movies are named in honor of the works of [*], like the Nostromo, the spaceship in Alien--[*] wrote The Duellists.)",
+"note": "2022 Tournament of Champions final game 4.",
+"game_id": 7515,
+"season": 39,
+"ep": 49
+},
+"7512": {
+"show": 8742,
+"aired": "2022-11-15",
+"category": "NAME'S THE SAME",
+"clue": "Name shared by a Victorian novelist & an 1805 flagship captain whose name is heard in a famous phrase",
+"answer": "(Thomas) Hardy",
+"players": [
+{
+"name": "Sam",
+"response": "What is Gridley",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Amy",
+"response": "What is Nelson",
+"wager": "$1,100",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is Gridley",
+"wager": "$21,201",
+"right": false
+}
+],
+"comment": "(Ken: [To Sam] You know your naval history, but that's not the right quote, I'm afraid.) ... (Ken: Amy, you were on the right track with Nelson; at Trafalgar, Nelson's famous last words to his flagship, to his captain were, \"Kiss me, [*]\". [*], both the novelist and the sailor.)",
+"note": "2022 Tournament of Champions final game 2.",
+"game_id": 7512,
+"season": 39,
+"ep": 47
+},
+"7507": {
+"show": 8740,
+"aired": "2022-11-11",
+"category": "LONDON LOCALES",
+"clue": "To fight malaria, this former royal estate helped move quinine-producing cinchona plants from South America to India",
+"answer": "Kew Gardens",
+"players": [
+{
+"name": "Mattea",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Eric",
+"response": "(blank)",
+"wager": "$217",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What",
+"wager": "$1,337",
+"right": false
+}
+],
+"comment": "(Ken: We stumped you all, three Jeopardy! champions. This is [*], where the Royal Botanical Gardens were; they grew the drugs that helped solve malaria problems.)",
+"note": "2022 Tournament of Champions semifinal game 3.",
+"game_id": 7507,
+"season": 39,
+"ep": 45
+},
+"7495": {
+"show": 8734,
+"aired": "2022-11-03",
+"category": "NOVEL LOCALES",
+"clue": "This place from a 1933 novel lies in the Valley of Blue Moon, below a peak called Karakal",
+"answer": "Shangri-La",
+"players": [
+{
+"name": "Courtney",
+"response": "What is the Big Valley",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "rowan",
+"response": "What is Brigadoon",
+"wager": "$399",
+"right": false
+},
+{
+"name": "John",
+"response": "What is Xanadu",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: [To Courtney] No, I'm sorry, great TV show though, Barbara Stanwyck.) ... (Ken: [To John] You're on the right lines there, it is an Asian paradise, but no, this is [*] from James Hilton's book Lost Horizon.)",
+"note": "2022 Tournament of Champions quarterfinal game 4.",
+"game_id": 7495,
+"season": 39,
+"ep": 39
+},
+"7492": {
+"show": 8732,
+"aired": "2022-11-01",
+"category": "POETS",
+"clue": "Inspired by stories from his grandfather, his \"Battle of Lovell's Pond\" appeared in the Portland Gazette in 1820 when he was 13",
+"answer": "Henry Wadsworth Longfellow",
+"players": [
+{
+"name": "Christine",
+"response": "Who is Whitman",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "Who is Holmes",
+"wager": "$1,799",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "Who is Thoreau",
+"wager": "$7,801",
+"right": false
+}
+],
+"comment": "(Ken: [To Andrew] Oliver Wendell Holmes, I assume?) ... (Ken: [To Jonathan] This is an early American poet, as you knew, but the Maine-born one from the Portland Gazette--[*].)",
+"note": "2022 Tournament of Champions quarterfinal game 2.",
+"game_id": 7492,
+"season": 39,
+"ep": 37
+},
+"7488": {
+"show": 8730,
+"aired": "2022-10-28",
+"category": "ARTISTS",
+"clue": "Sabena Airlines commissioned a painting by this artist, \"L'Oiseau de Ciel\", a bird whose body is filled with clouds in a blue sky",
+"answer": "René Magritte",
+"players": [
+{
+"name": "Sadie",
+"response": "Who is Picasso",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "rowan",
+"response": "Who is Picasso",
+"wager": "$12,201",
+"right": false
+},
+{
+"name": "Jack",
+"response": "Who is Pi",
+"wager": "$29,400",
+"right": false
+}
+],
+"comment": "(Ken: Sabena was the national carrier of Belgium, and the correct response--Belgian surrealist [*].)",
+"note": "2022 Second Chance competition week 2, final game 2.",
+"game_id": 7488,
+"season": 39,
+"ep": 35
 }
 }
