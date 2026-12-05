@@ -6482,5 +6482,165 @@
 "game_id": 7748,
 "season": 39,
 "ep": 126
+},
+"7684": {
+"show": 8797,
+"aired": "2023-01-31",
+"category": "U.S. STATE NAMES",
+"clue": "5 U.S. states have 6-letter names; only these 2 west of the Mississippi River border each other",
+"answer": "Oregon & Nevada",
+"players": [
+{
+"name": "Liz",
+"response": "What Kansas &",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Soren",
+"response": "What are Oregon and",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Jake",
+"response": "What are Kansas &",
+"wager": "$333",
+"right": false
+}
+],
+"comment": "",
+"note": "Jake DeArruda game 3.",
+"game_id": 7684,
+"season": 39,
+"ep": 102
+},
+"7682": {
+"show": 8796,
+"aired": "2023-01-30",
+"category": "WORD ORIGINS",
+"clue": "Originally relating to a story of suffering, this word now more commonly refers to strong emotion of any kind",
+"answer": "passion",
+"players": [
+{
+"name": "Sarah",
+"response": "What is intense pass",
+"wager": "$1,999",
+"right": false
+},
+{
+"name": "Sam",
+"response": "What is drama",
+"wager": "$13,400",
+"right": false
+},
+{
+"name": "Jake",
+"response": "What is mortal",
+"wager": "$803",
+"right": false
+}
+],
+"comment": "(Sarah: I originally wrote, \"What is intense\", but then I tried to correct it for [*].) ... (Ken: Sarah was on the right track; it was indeed [*], as in Jesus' [*].)",
+"note": "Jake DeArruda game 2.",
+"game_id": 7682,
+"season": 39,
+"ep": 101
+},
+"7678": {
+"show": 8795,
+"aired": "2023-01-27",
+"category": "WORLD CINEMA",
+"clue": "The 2007 biopic called \"La Môme\" in France, meaning \"The Kid\", was released in the U.S. under this other French title",
+"answer": "La Vie en rose",
+"players": [
+{
+"name": "Dee",
+"response": "What is La Fille",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Troy",
+"response": "What is Hugo",
+"wager": "$15,600",
+"right": false
+},
+{
+"name": "Jake",
+"response": "What is [couple of letters scribbled out]",
+"wager": "$5,003",
+"right": false
+}
+],
+"comment": "(Ken: \"La Môme\" was a nickname for singer Édith Piaf, so this would be [*] with Marion Cotillard.) ... (Ken: Troy had a great run. We'll be seeing him in the Tournament of Champions in November.) [Troy nods.]",
+"note": "Troy Meyer game 7. Jake DeArruda game 1.",
+"game_id": 7678,
+"season": 39,
+"ep": 100
+},
+"7658": {
+"show": 8787,
+"aired": "2023-01-17",
+"category": "GEOGRAPHY MNEMONICS",
+"clue": "MIMAL, sometimes said to be the silhouette of a chef or elf, stands for Minnesota, Iowa, Missouri, these 2 states",
+"answer": "Arkansas & Louisiana",
+"players": [
+{
+"name": "Stephanie",
+"response": "What are Alabama & Louisiana",
+"wager": "$899",
+"right": false
+},
+{
+"name": "Katie",
+"response": "What are Alabama + Louisiana",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Vince",
+"response": "What are Louisiana & Illinois",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Ken: These are the states to the west of the Mississippi that kind of look like a chef standing in profile, the bottom two, his pants and shoes are [*] and [**].)",
+"note": "",
+"game_id": 7658,
+"season": 39,
+"ep": 92
+},
+"7656": {
+"show": 8786,
+"aired": "2023-01-16",
+"category": "BUSINESS MILESTONES",
+"clue": "These were first sold in 1908, at a price equivalent to about $27,000 today",
+"answer": "Ford Model T",
+"players": [
+{
+"name": "Jimmy",
+"response": "What are stocks",
+"wager": "$11,400",
+"right": false
+},
+{
+"name": "Yogesh",
+"response": "What are Treasure Bonds",
+"wager": "$999",
+"right": false
+},
+{
+"name": "Katie",
+"response": "What are cars",
+"wager": "$2,500",
+"right": false
+}
+],
+"comment": "(Ken: [To Katie] I'm afraid the first cars were not sold in 1908, but you were so close, this was the [*]--the first affordable car for middle class consumers because of Henry Ford's assembly line technology.)",
+"note": "Yogesh Raut game 4.",
+"game_id": 7656,
+"season": 39,
+"ep": 91
 }
 }
