@@ -7250,5 +7250,37 @@
 "game_id": 7448,
 "season": 39,
 "ep": 11
+},
+"7435": {
+"show": 8699,
+"aired": "2022-09-15",
+"category": "U.S. COLLEGES & UNIVERSITIES",
+"clue": "Founded as a technical institute in 1900, its sports teams are the Tartans & its official mascot is a Scottish Terrier",
+"answer": "Carnegie Mellon",
+"players": [
+{
+"name": "Gilad",
+"response": "What is Glasgow",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Annabel!",
+"response": "What is Notre Dame",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "Luigi",
+"response": "What is NJIT",
+"wager": "$7,000",
+"right": false
+}
+],
+"comment": "(Ken: [To Luigi] New Jersey Institute of Technology, I assume?) ... (Ken: These Scottish symbols were chosen to honor the heritage of the founder of [*]--Scotsman Andrew Carnegie.)",
+"note": "Luigi de Guzman game 5.",
+"game_id": 7435,
+"season": 39,
+"ep": 4
 }
 }
