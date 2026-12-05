@@ -6642,5 +6642,69 @@
 "game_id": 7656,
 "season": 39,
 "ep": 91
+},
+"7642": {
+"show": 8782,
+"aired": "2023-01-10",
+"category": "CLASSIC TALE CHARACTERS",
+"clue": "In one 19th century translation, she \"perceived the dawn of day and ceased\" speaking nearly 1,000 times",
+"answer": "Scheherazade",
+"players": [
+{
+"name": "Suzanne",
+"response": "Who is the Little Mermaid",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Max!",
+"response": "Who is Sleeping Beauty",
+"wager": "$8,001",
+"right": false
+},
+{
+"name": "Connor",
+"response": "Who is Echo",
+"wager": "$4,401",
+"right": false
+}
+],
+"comment": "(Ken: She ceased speaking nearly 1,000 times because this is from the One Thousand and One Nights, The Arabian Nights; this is [*], telling a new story every night, to try to delay her own execution.)",
+"note": "",
+"game_id": 7642,
+"season": 39,
+"ep": 87
+},
+"7579": {
+"show": 8767,
+"aired": "2022-12-20",
+"category": "CLASSIC SONGS",
+"clue": "The shouts of excited children at a 1946 holiday parade are said to have inspired this perennial favorite",
+"answer": "\"Here Comes Santa Claus\"",
+"players": [
+{
+"name": "Jason",
+"response": "What is jingle bells",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Kim",
+"response": "What is Let It Snow, Let It Snow, Let It Snow",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Ray",
+"response": "What is Santa Claus Is Coming To Town",
+"wager": "$9,600",
+"right": false
+}
+],
+"comment": "(Ken: [To Kim] That is something a kid could yell at a parade.) ... (Ken: [To Ray] You're the closest of the three.) (Ray: I know what it is now.) (Ken: What is it?) (Ray: [Singing] [*].) (Ken: The kids were saying [*]...) (Ray: Yep.) (Ken: ...and songwriter Gene Autry was inspired to write the song, that's correct.)",
+"note": "Ray Lalonde game 4.",
+"game_id": 7579,
+"season": 39,
+"ep": 72
 }
 }
