@@ -9242,5 +9242,133 @@
 "game_id": 6985,
 "season": 37,
 "ep": 133
+},
+"6977": {
+"show": 8362,
+"aired": "2021-03-23",
+"category": "THE OLYMPICS",
+"clue": "The \"City of Angels\" hosted the Olympics twice, the second time this many years after the first",
+"answer": "52",
+"players": [
+{
+"name": "Kathryn",
+"response": "What is Los Angeles",
+"wager": "$4,270",
+"right": false
+},
+{
+"name": "Claire",
+"response": "What is 64 years",
+"wager": "$5,999",
+"right": false
+},
+{
+"name": "Amal",
+"response": "What is 28",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Mehmet: [To Kathryn] I was looking for the time between their two Olympic competitions.) (Kathryn: Oh, all right.) ... (Mehmet: [*] years between Los Angeles's first Olympics in 1932 and their second one in 1984. There's another one in 2028, by the way.)",
+"note": "Champion's winnings & consolation amounts matched to HealthCorps.",
+"game_id": 6977,
+"season": 37,
+"ep": 127
+},
+"6969": {
+"show": 8357,
+"aired": "2021-03-16",
+"category": "TRIPLE-\"A\" GEOGRAPHY",
+"clue": "Home to the Piazza Alberica, this Italian city is better known for what it supplied to works by Henry Moore & Michelangelo",
+"answer": "Carrara",
+"players": [
+{
+"name": "Tom",
+"response": "(blank)",
+"wager": "$100",
+"right": false
+},
+{
+"name": "Wendy",
+"response": "What is Alba",
+"wager": "$1,100",
+"right": false
+},
+{
+"name": "Brendan",
+"response": "What is Paintbrush",
+"wager": "$1,200",
+"right": false
+}
+],
+"comment": "(Katie: [To Brendan] Your response? What is...) (Brendan: Uh, Paintbrushia?) [Laughter] ... (Katie: A city known for its fine white marble.)",
+"note": "Champion's winnings & consolation amounts matched to Pancreatic Cancer Dream Team from Stand Up to Cancer.",
+"game_id": 6969,
+"season": 37,
+"ep": 122
+},
+"6967": {
+"show": 8355,
+"aired": "2021-03-12",
+"category": "HISTORIC PLACES",
+"clue": "8 presidents have visited this battle site with an Algonquian name about 50 miles from Washington; for McKinley, it was a return visit",
+"answer": "Antietam",
+"players": [
+{
+"name": "Dave",
+"response": "What is Appo",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Keith",
+"response": "What is Monmouth",
+"wager": "$16,080",
+"right": false
+},
+{
+"name": "Michalle",
+"response": "What is Gettysburg",
+"wager": "$16,700",
+"right": false
+}
+],
+"comment": "(Katie: [To Dave] I think you started writing Appomattox?) ... (Katie: The correct response we were looking for is [*]. Three Civil War sites have Native American names: [*], Chickamauga, and Chattanooga.) [NOTE: Katie mispronounced Chickamauga as \"Chickamonga\".]",
+"note": "Champion's winnings & consolation amounts matched to Pancreatic Cancer Dream Team from Stand Up to Cancer.",
+"game_id": 6967,
+"season": 37,
+"ep": 120
+},
+"6958": {
+"show": 8348,
+"aired": "2021-03-03",
+"category": "EUROPEAN LANDMARKS",
+"clue": "Of the principal architects working on it from the mid-1500s to the 1980s, like Pierre Lescot & Hector Lefuel, none were foreigners",
+"answer": "the Louvre",
+"players": [
+{
+"name": "Melis",
+"response": "What is Arc de Triomphe",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Tim",
+"response": "What is the sacre couer",
+"wager": "$14,200",
+"right": false
+},
+{
+"name": "Jon",
+"response": "What is Notre Dame",
+"wager": "$14,200",
+"right": false
+}
+],
+"comment": "(Mike: I.M. Pei was the first foreign architect when he designed the Glass Pyramid.)",
+"note": "",
+"game_id": 6958,
+"season": 37,
+"ep": 113
 }
 }
