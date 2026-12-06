@@ -9370,5 +9370,229 @@
 "game_id": 6958,
 "season": 37,
 "ep": 113
+},
+"6953": {
+"show": 8345,
+"aired": "2021-02-26",
+"category": "EARLY U.S. HISTORY",
+"clue": "Elbridge Gerry, Charles Pinckney & John Marshall were the diplomats in this 1797 incident that led to a quasi-war with France",
+"answer": "the XYZ Affair",
+"players": [
+{
+"name": "Michael",
+"response": "What is the",
+"wager": "$5,398",
+"right": false
+},
+{
+"name": "Syed",
+"response": "What is the Affair",
+"wager": "$13,500",
+"right": false
+},
+{
+"name": "Ollie",
+"response": "What is the Rum Barrel Fiasco",
+"wager": "$10,001",
+"right": false
+}
+],
+"comment": "(Mike: It was [*]. The French ministers tried to bribe the Americans and they didn't accept it.)",
+"note": "",
+"game_id": 6953,
+"season": 37,
+"ep": 110
+},
+"6951": {
+"show": 8344,
+"aired": "2021-02-25",
+"category": "LANDLOCKED COUNTRIES",
+"clue": "Losing its ocean access in 1993, this African Union member is the most populous landlocked nation, with 110 million people",
+"answer": "Ethiopia",
+"players": [
+{
+"name": "Marisa",
+"response": "What is the democratic Chad",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Michael",
+"response": "What is Nigeria",
+"wager": "$2,399",
+"right": false
+},
+{
+"name": "Aaron",
+"response": "What is Nigeria",
+"wager": "$9,427",
+"right": false
+}
+],
+"comment": "(Mike: A look of consternation on all three players' face as I read the clue.) ... (Mike: It was made landlocked by the independence of Eritrea in 1993.)",
+"note": "",
+"game_id": 6951,
+"season": 37,
+"ep": 109
+},
+"6945": {
+"show": 8339,
+"aired": "2021-02-18",
+"category": "19th CENTURY PRESIDENTIAL CAMPAIGNS",
+"clue": "The first campaign of this man, who at 36 was the youngest major party nominee ever, was supported by the silver mining industry",
+"answer": "William Jennings Bryan",
+"players": [
+{
+"name": "Leah",
+"response": "Who is Johnson",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Andy",
+"response": "Who is William Jennings Bryant",
+"wager": "$8,601",
+"right": false
+},
+{
+"name": "Alan",
+"response": "Who is Garfi",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Ken: If this candidate had won, it would have been very good for the silver industry.) ... (Ken: [To Andy] Who is...) (Andy: William Jennings Bryant?) ... (Ken: We can't accept that because of the extra \"T\" you added to [*]'s name.) ... (Ken: [To Alan] Halfway done writing \"Garfield\".)",
+"note": "",
+"game_id": 6945,
+"season": 37,
+"ep": 104
+},
+"6944": {
+"show": 8338,
+"aired": "2021-02-17",
+"category": "WINTER SPORTS",
+"clue": "The specific skill that gave this sport its name was eliminated from international competition after the 1990 World Championships",
+"answer": "figure skating",
+"players": [
+{
+"name": "Natalie",
+"response": "What is target-",
+"wager": "$8,793",
+"right": false
+},
+{
+"name": "Phil",
+"response": "What is curling",
+"wager": "$12,795",
+"right": false
+},
+{
+"name": "Andy",
+"response": "What is skeleton",
+"wager": "$11,801",
+"right": false
+}
+],
+"comment": "(Ken: Figure skaters no longer have to make the compulsory figure eights and other patterns they used to, not since 1990.)",
+"note": "",
+"game_id": 6944,
+"season": 37,
+"ep": 103
+},
+"6938": {
+"show": 8335,
+"aired": "2021-02-12",
+"category": "ANCIENT GREEK PHILOSOPHERS",
+"clue": "Asked to describe this 4th century B.C. member of the Cynics, Plato called him \"a Socrates gone mad\"",
+"answer": "Diogenes",
+"players": [
+{
+"name": "Alejandra",
+"response": "Who is Zeno",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "John",
+"response": "Who is Pythagoras",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Lance",
+"response": "Who is Aristotle",
+"wager": "$5,200",
+"right": false
+}
+],
+"comment": "",
+"note": "John Focht game 5.",
+"game_id": 6938,
+"season": 37,
+"ep": 100
+},
+"6933": {
+"show": 8331,
+"aired": "2021-02-08",
+"category": "WORLD LITERATURE",
+"clue": "In a classic novel from 1866, the murders of 2 women take place in this city",
+"answer": "St. Petersburg",
+"players": [
+{
+"name": "Leah",
+"response": "What is London",
+"wager": "$6,200",
+"right": false
+},
+{
+"name": "Michael",
+"response": "What is London Moscow",
+"wager": "$201",
+"right": false
+},
+{
+"name": "John",
+"response": "What is Paris",
+"wager": "$7,600",
+"right": false
+}
+],
+"comment": "(Ken: You were getting warmer, Michael.) ... (Ken: These murders are the title crime in Dostoevsky's Crime and Punishment, which takes place, unfortunately for Michael, not in Moscow, but in [*].)",
+"note": "John Focht game 1.",
+"game_id": 6933,
+"season": 37,
+"ep": 96
+},
+"6932": {
+"show": 8330,
+"aired": "2021-02-05",
+"category": "POPES & HISTORY",
+"clue": "Late 16th century Pope Sixtus V regarded this invasion force as a crusade & promised indulgences to all who participated",
+"answer": "the Spanish Armada",
+"players": [
+{
+"name": "Stuart",
+"response": "What",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Rob",
+"response": "What are The Ottomans",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Leah",
+"response": "What are the Knights Templar",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: As you might imagine, we're looking for a Catholic invasion of a Protestant country.)",
+"note": "",
+"game_id": 6932,
+"season": 37,
+"ep": 95
 }
 }
