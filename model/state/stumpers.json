@@ -9594,5 +9594,165 @@
 "game_id": 6932,
 "season": 37,
 "ep": 95
+},
+"6924": {
+"show": 8325,
+"aired": "2021-01-29",
+"category": "BRITISH ARMY HISTORY",
+"clue": "The Army's longest continuous campaign, 1969-2007, began in this Northern Ireland city known by either of 2 different names",
+"answer": "Londonderry/Derry",
+"players": [
+{
+"name": "Bo",
+"response": "What is Belfast",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Kristen",
+"response": "What is Belfast",
+"wager": "$1,900",
+"right": false
+},
+{
+"name": "Zach",
+"response": "What is Belfast",
+"wager": "$2,999",
+"right": false
+}
+],
+"comment": "(Ken: No, the northern Irish city is [*], also called [**], depending on which side of that you fall.)",
+"note": "Zach Newkirk game 6.",
+"game_id": 6924,
+"season": 37,
+"ep": 90
+},
+"6922": {
+"show": 8323,
+"aired": "2021-01-27",
+"category": "THE WILD WEST",
+"clue": "These 2 legends both known for buckskin clothes & long, flowing hair met violent ends 38 days apart, in Montana & South Dakota",
+"answer": "(George Armstrong) Custer & (Wild Bill) Hickok",
+"players": [
+{
+"name": "Erica",
+"response": "Who are Wild Bill + Sitting Bul",
+"wager": "$6,950",
+"right": false
+},
+{
+"name": "Alex",
+"response": "Who was Custard and Sitting Bull",
+"wager": "$15,000",
+"right": false
+},
+{
+"name": "Brian",
+"response": "Who are Hickock & Crockett",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Ken: One of these deaths happened at the poker table; the other in battle.) ... (Ken: The other one, as Alex knew, was [*]. Just a month earlier.)",
+"note": "Brian Chang game 7.",
+"game_id": 6922,
+"season": 37,
+"ep": 88
+},
+"6898": {
+"show": 8308,
+"aired": "2021-01-06",
+"category": "BLOCKBUSTER MOVIES",
+"clue": "Released in 2017, this movie is the highest-grossing film in the U.S. that's set during World War I",
+"answer": "Wonder Woman",
+"players": [
+{
+"name": "Jared",
+"response": "What is 1917",
+"wager": "$5,601",
+"right": false
+},
+{
+"name": "Manisha",
+"response": "What is Dunkirk",
+"wager": "$13,400",
+"right": false
+},
+{
+"name": "Yoshie",
+"response": "What is 1917",
+"wager": "$7,000",
+"right": false
+}
+],
+"comment": "(Alex: [Prior to revealing the clue] A little bit of advice for our contestants as they deal with BLOCKBUSTER MOVIES: pay close attention to every part of this clue.) ... (Alex: The correct response--\"What was [*]?\") [Alex holds up his arm in a wrist-deflecting motion])",
+"note": "Originally slated to air 2020-12-23.",
+"game_id": 6898,
+"season": 37,
+"ep": 73
+},
+"6897": {
+"show": 8307,
+"aired": "2021-01-05",
+"category": "STATE NAME ORIGINS",
+"clue": "The names of these 2 states honor a king & his father, who was executed in 1649",
+"answer": "North & South Carolina",
+"players": [
+{
+"name": "Molly",
+"response": "What are Georgia and",
+"wager": "$3,799",
+"right": false
+},
+{
+"name": "Brayden",
+"response": "What are Georgia and _____",
+"wager": "$3,601",
+"right": false
+},
+{
+"name": "Manisha",
+"response": "What are Georgia + Alaba",
+"wager": "$2,900",
+"right": false
+}
+],
+"comment": "(Alex: Charles I and so [*] are the two states.)",
+"note": "Brayden Smith game 6. Originally slated to air 2020-12-22.",
+"game_id": 6897,
+"season": 37,
+"ep": 72
+},
+"6896": {
+"show": 8306,
+"aired": "2021-01-04",
+"category": "LITERARY CHARACTERS OF THE 1600s",
+"clue": "When the title character tells him that a great adventure may win him an island he can govern, he leaves his family",
+"answer": "Sancho Panza",
+"players": [
+{
+"name": "Teal",
+"response": "Who is Robinson Crusoe",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "David",
+"response": "Who is Robinson Crusoe",
+"wager": "$14,800",
+"right": false
+},
+{
+"name": "Brayden",
+"response": "Who is Gulliver",
+"wager": "$5,801",
+"right": false
+}
+],
+"comment": "(Alex: The title character was Don Quixote de la Mancha...) (Brayden: Jeez, I almost said that.) (Alex: ...and he told [*], \"Hey, you're gonna wind up being the leader\".)",
+"note": "Brayden Smith game 5. Originally slated to air 2020-12-21. Preceded by two weeks of \"Around the World with Alex\" reruns: #4624, #4972, #5299, #5327, #5609, #5796, #5808, #6243, #6246, #7461.",
+"game_id": 6896,
+"season": 37,
+"ep": 71
 }
 }
