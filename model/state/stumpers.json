@@ -9978,5 +9978,165 @@
 "game_id": 6853,
 "season": 37,
 "ep": 32
+},
+"6845": {
+"show": 8259,
+"aired": "2020-10-15",
+"category": "PSYCHOLOGICAL TERMS",
+"clue": "Physician \"Cannonball Mike\" Friedman defined this behavioral type & admitted the term applied to himself",
+"answer": "Type A personality",
+"players": [
+{
+"name": "Kevin",
+"response": "What is obsessive-compulsive",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Kristin",
+"response": "What risk-taker",
+"wager": "$8,700",
+"right": false
+},
+{
+"name": "Daniel",
+"response": "What is Borderline Pers",
+"wager": "$10,801",
+"right": false
+}
+],
+"comment": "(Alex: What is Borderline...) (Daniel: Personality.)",
+"note": "Kevin Walsh game 6.",
+"game_id": 6845,
+"season": 37,
+"ep": 24
+},
+"6842": {
+"show": 8256,
+"aired": "2020-10-12",
+"category": "WORLD LICENSE PLATES",
+"clue": "Around 2010 the state license plate for Michoacan, Mexico featured these insects",
+"answer": "monarch butterflies",
+"players": [
+{
+"name": "Barbara",
+"response": "What are grasshoppers",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "Michael",
+"response": "What are the cricket and the ant",
+"wager": "$1,711",
+"right": false
+},
+{
+"name": "Kevin",
+"response": "What are cockroaches",
+"wager": "$2,600",
+"right": false
+}
+],
+"comment": "(Alex: And it featured these insects because they winter there.) ... (Alex: [To Michael] It will cost you something. $1711.) (Michael: My kids' birthdays.)",
+"note": "Kevin Walsh game 3.",
+"game_id": 6842,
+"season": 37,
+"ep": 21
+},
+"6839": {
+"show": 8253,
+"aired": "2020-10-07",
+"category": "WHO SAID IT IN THE BIBLE?",
+"clue": "He tells his son not to worry about the lamb for the burnt offering--God will provide it",
+"answer": "Abraham",
+"players": [
+{
+"name": "Sheldon",
+"response": "Who is Jacob",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Holly",
+"response": "Who is This was so much fun! Thank you",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Garrett",
+"response": "Who is Job",
+"wager": "$1,500",
+"right": false
+}
+],
+"comment": "(Alex: He took his son up into the hills.)",
+"note": "",
+"game_id": 6839,
+"season": 37,
+"ep": 18
+},
+"6832": {
+"show": 8247,
+"aired": "2020-09-29",
+"category": "THE GREAT LAKES",
+"clue": "An 1855 poem gives us this Native American name for the 1 Great Lake not known to us today by a Native American word or a tribe's name",
+"answer": "Gitche Gumee",
+"players": [
+{
+"name": "Eric",
+"response": "What is Lake Superior",
+"wager": "$201",
+"right": false
+},
+{
+"name": "Molly",
+"response": "What is Michigan",
+"wager": "$5,500",
+"right": false
+},
+{
+"name": "Mason",
+"response": "What is Lake Hiawatha",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Mason] You weren't anywhere near.)",
+"note": "",
+"game_id": 6832,
+"season": 37,
+"ep": 12
+},
+"6831": {
+"show": 8246,
+"aired": "2020-09-28",
+"category": "ON THE OLD MAP",
+"clue": "On the U.N. website's map of the world in 1945, these 2 initials of a member state appear 13 times on continental Africa",
+"answer": "U.K.",
+"players": [
+{
+"name": "Paula",
+"response": "What is G.B",
+"wager": "$9,597",
+"right": false
+},
+{
+"name": "Sameer",
+"response": "What is C.W",
+"wager": "$11,000",
+"right": false
+},
+{
+"name": "Eric",
+"response": "What is NL",
+"wager": "$2,801",
+"right": false
+}
+],
+"comment": "(Alex: [To Paula] You're on the right track; but the wrong initials.) ... (Alex: C.W. What would that be?) (Sameer: Commonwealth.) ... (Alex: What is NL? For?) (Eric: Netherlands.) ... (Alex: The United Kingdom because so much of Africa was under the realm of the British Empire.)",
+"note": "",
+"game_id": 6831,
+"season": 37,
+"ep": 11
 }
 }
