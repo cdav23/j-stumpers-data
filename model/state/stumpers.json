@@ -10462,5 +10462,133 @@
 "game_id": 6603,
 "season": 36,
 "ep": 158
+},
+"6591": {
+"show": 8193,
+"aired": "2020-04-01",
+"category": "CANADIAN GEOGRAPHY",
+"clue": "Canada's Four Corners monument marks the junction of the Northwest Territories, Nunavut & these 2 Prairie provinces",
+"answer": "Saskatchewan & Manitoba",
+"players": [
+{
+"name": "Kami",
+"response": "What are Alberta and Saskatchewan",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Hemant",
+"response": "What are Newfoundland and Labrador",
+"wager": "$201",
+"right": false
+},
+{
+"name": "Leanne",
+"response": "What are Alberta & Saskatchewan",
+"wager": "$14,300",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6591,
+"season": 36,
+"ep": 148
+},
+"6588": {
+"show": 8190,
+"aired": "2020-03-27",
+"category": "PRESIDENTIAL HISTORY",
+"clue": "He was the first president to deliver the State of the Union Address on television",
+"answer": "Harry Truman",
+"players": [
+{
+"name": "Susan",
+"response": "Who was Eisenhower",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who is Eisenhower",
+"wager": "$5,600",
+"right": false
+},
+{
+"name": "Khalilah",
+"response": "Who is Truman FDR",
+"wager": "$4,401",
+"right": false
+}
+],
+"comment": "[Khalilah shimmies in celebration as Alex goes to her.] [Laughter] (Alex: I bet you she didn't write Eisenhower.)",
+"note": "",
+"game_id": 6588,
+"season": 36,
+"ep": 145
+},
+"6587": {
+"show": 8189,
+"aired": "2020-03-26",
+"category": "WESTERN HEMISPHERE GEOGRAPHY",
+"clue": "The Yucatan Peninsula is shared by these 3 countries",
+"answer": "Mexico, Guatemala & Belize",
+"players": [
+{
+"name": "Evan",
+"response": "What are Mexico, Guatemala & Ecuador",
+"wager": "$599",
+"right": false
+},
+{
+"name": "Adam",
+"response": "What are Mexico, El Salvador, & Panama",
+"wager": "$10,400",
+"right": false
+},
+{
+"name": "Susan",
+"response": "What are Mexico, Guatemala, Honduras",
+"wager": "$5,001",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6587,
+"season": 36,
+"ep": 144
+},
+"6583": {
+"show": 8185,
+"aired": "2020-03-20",
+"category": "WOMEN AUTHORS",
+"clue": "2 events figure prominently in her 2003 memoir: a coup in Chile on September 11, 1973 & the terrorist attacks of September 11, 2001",
+"answer": "Isabel Allende",
+"players": [
+{
+"name": "Abhijit",
+"response": "Who is Hillary Clinton",
+"wager": "$4,300",
+"right": false
+},
+{
+"name": "Katy",
+"response": "Who is Albright",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "Michonne",
+"response": "(blank)",
+"wager": "$7,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6583,
+"season": 36,
+"ep": 140
 }
 }
