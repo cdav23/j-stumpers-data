@@ -8986,5 +8986,69 @@
 "game_id": 7058,
 "season": 37,
 "ep": 195
+},
+"7045": {
+"show": 8421,
+"aired": "2021-06-14",
+"category": "19th CENTURY AMERICA",
+"clue": "2-word term for the statement saying U.S. policy is \"to leave the parties to themselves, in the hope... other powers will (do) the same\"",
+"answer": "the Monroe Doctrine",
+"players": [
+{
+"name": "Katie",
+"response": "What is Global isolationism",
+"wager": "$901",
+"right": false
+},
+{
+"name": "Caitlin",
+"response": "What is Laissez Faire",
+"wager": "$9,601",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "What is hands off",
+"wager": "$9,601",
+"right": false
+}
+],
+"comment": "(Savannah: President Monroe thought the U.S. should not interfere in Europe and vice versa.)",
+"note": "First game with Savannah Guthrie as guest host. Champion's winnings & consolation amounts matched to The Bowery Mission.",
+"game_id": 7045,
+"season": 37,
+"ep": 186
+},
+"7038": {
+"show": 8415,
+"aired": "2021-06-04",
+"category": "17th CENTURY WRITING",
+"clue": "This 17th century work quotes the Book of Job, \"Behold the giants groan under water, and they that dwell with them\"",
+"answer": "Leviathan",
+"players": [
+{
+"name": "Whitney",
+"response": "What is The Tempest",
+"wager": "$3,333",
+"right": false
+},
+{
+"name": "Susie",
+"response": "What is Gulliver's Travels",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Julia",
+"response": "What is The Decameron",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "",
+"note": "Champion's winnings & consolation amounts matched to National Alliance on Mental Illness.",
+"game_id": 7038,
+"season": 37,
+"ep": 180
 }
 }
