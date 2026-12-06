@@ -10814,5 +10814,165 @@
 "game_id": 6504,
 "season": 36,
 "ep": 77
+},
+"6483": {
+"show": 8107,
+"aired": "2019-12-03",
+"category": "LITERARY NEW YORK CITY",
+"clue": "An insider described the scene there: \"Just...loudmouths showing off, saving their gags for days, waiting to spring them\"",
+"answer": "Algonquin Round Table",
+"players": [
+{
+"name": "Theodore",
+"response": "What the Apollo The",
+"wager": "$5,300",
+"right": false
+},
+{
+"name": "Alex",
+"response": "What is a Gatsby party",
+"wager": "$6,412",
+"right": false
+},
+{
+"name": "Stephanie",
+"response": "What is Saturday Night Live",
+"wager": "$2,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6483,
+"season": 36,
+"ep": 62
+},
+"6481": {
+"show": 8105,
+"aired": "2019-11-29",
+"category": "CLASSIC BRITISH NOVELS",
+"clue": "The title character of this novel says of his home, \"The wind breathes cold through the broken battlements and casements\"",
+"answer": "Dracula",
+"players": [
+{
+"name": "Emma",
+"response": "What is the Hunchback of Notre Dame",
+"wager": "$6,700",
+"right": false
+},
+{
+"name": "Gabrielle",
+"response": "(blank)",
+"wager": "$6,001",
+"right": false
+},
+{
+"name": "Alex",
+"response": "What is Tristram Shandy",
+"wager": "$901",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6481,
+"season": 36,
+"ep": 60
+},
+"6479": {
+"show": 8103,
+"aired": "2019-11-27",
+"category": "MOVIE QUOTES",
+"clue": "The 2 single-word quotes on AFI's list of the top 100 movie quotes; 1 is from 1941, the other from 1967",
+"answer": "\"Rosebud\" and \"Plastics\"",
+"players": [
+{
+"name": "Ben",
+"response": "What are nuts and",
+"wager": "$302",
+"right": false
+},
+{
+"name": "Beth",
+"response": "What are \"Stella\" and",
+"wager": "$4,801",
+"right": false
+},
+{
+"name": "Ellen",
+"response": "What is Rosebud and",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Alex: \"[*]\" from Citizen Kane and from The Graduate in 1967, \"I got one word for you, [**].\")",
+"note": "",
+"game_id": 6479,
+"season": 36,
+"ep": 58
+},
+"6478": {
+"show": 8102,
+"aired": "2019-11-26",
+"category": "POLITICAL PHRASES",
+"clue": "Speechwriter Samuel Rosenman said FDR \"attached no importance to\" this phrase, \"two monosyllables\" in a 1932 speech",
+"answer": "New Deal",
+"players": [
+{
+"name": "Ian",
+"response": "What is OK",
+"wager": "$6,100",
+"right": false
+},
+{
+"name": "Julie",
+"response": "What is Fear Itself",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Beth",
+"response": "What is itself",
+"wager": "$2,800",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6478,
+"season": 36,
+"ep": 57
+},
+"6472": {
+"show": 8099,
+"aired": "2019-11-21",
+"category": "AMERICAN HISTORY",
+"clue": "One a Civil War hero & one a U.S. Senator, brothers with this last name were both considered for the 1884 Republican presidential nomination",
+"answer": "Sherman",
+"players": [
+{
+"name": "Darrin",
+"response": "What is Benton",
+"wager": "$2,200",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What is McKinley",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Elise",
+"response": "What is Arthur",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6472,
+"season": 36,
+"ep": 54
 }
 }
