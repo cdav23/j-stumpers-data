@@ -9914,5 +9914,69 @@
 "game_id": 6883,
 "season": 37,
 "ep": 58
+},
+"6861": {
+"show": 8275,
+"aired": "2020-11-06",
+"category": "FAIRY TALE CHARACTERS",
+"clue": "In French, this fairy tale character is La Petite Poucette, in Spanish, Pulgarcita & in English, this",
+"answer": "Thumbelina",
+"players": [
+{
+"name": "Burt :)",
+"response": "Who is the little duck",
+"wager": "$9,800",
+"right": false
+},
+{
+"name": "Steven",
+"response": "Who is Puss in Boots",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "Who is The Little Mermaid",
+"wager": "$2,999",
+"right": false
+}
+],
+"comment": "(Alex: The French word for \"thumb\" is pouce.)",
+"note": "Last show aired before Alex Trebek's death at age 80 from pancreatic cancer.",
+"game_id": 6861,
+"season": 37,
+"ep": 40
+},
+"6853": {
+"show": 8267,
+"aired": "2020-10-27",
+"category": "THE 13 COLONIES",
+"clue": "Pride in the document under which this future state was governed from 1639 to 1662 led to its official state nickname",
+"answer": "Connecticut",
+"players": [
+{
+"name": "Casey",
+"response": "What is Kentucky",
+"wager": "$1,201",
+"right": false
+},
+{
+"name": "Christa",
+"response": "What is Virginia",
+"wager": "$4,801",
+"right": false
+},
+{
+"name": "Brian",
+"response": "What is Pennsyivania",
+"wager": "$5,900",
+"right": false
+}
+],
+"comment": "(Alex: [Going to Brian] We're looking for the Constitution State.) [NOTE: Brian clearly had a dot above the the first letter \"I\" in his response.]",
+"note": "",
+"game_id": 6853,
+"season": 37,
+"ep": 32
 }
 }
