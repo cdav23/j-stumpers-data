@@ -9754,5 +9754,165 @@
 "game_id": 6896,
 "season": 37,
 "ep": 71
+},
+"6894": {
+"show": 8304,
+"aired": "2020-12-17",
+"category": "PLAY CHARACTERS",
+"clue": "This title character says, \"Who find my visage's center ornament a thing to jest at--it is my wont... to let him taste my steel\"",
+"answer": "Cyrano de Bergerac",
+"players": [
+{
+"name": "Pamela",
+"response": "Who is Zorro",
+"wager": "$2,195",
+"right": false
+},
+{
+"name": "Teja",
+"response": "Who is Laertes",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Brayden",
+"response": "Who is the Man of La Mancha",
+"wager": "$8,600",
+"right": false
+}
+],
+"comment": "(Alex: We're talking about my visages's center [Touches nose] ornament.) ... (Alex: [*]. You make fun of my nose, you taste my [Mimes swordfighting] steel.)",
+"note": "Brayden Smith game 3.",
+"game_id": 6894,
+"season": 37,
+"ep": 69
+},
+"6890": {
+"show": 8300,
+"aired": "2020-12-11",
+"category": "BROADWAY REVIVALS",
+"clue": "Ads for the 2020 revival of this musical said, \"Something's coming. Something good\"; a new movie version is also coming",
+"answer": "West Side Story",
+"players": [
+{
+"name": "Nizar",
+"response": "What is Wicked",
+"wager": "$1,785",
+"right": false
+},
+{
+"name": "Kendra",
+"response": "What is Sweet Charity",
+"wager": "$5,500",
+"right": false
+},
+{
+"name": "Kate",
+"response": "What is Wicked",
+"wager": "$6,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6890,
+"season": 37,
+"ep": 65
+},
+"6889": {
+"show": 8299,
+"aired": "2020-12-10",
+"category": "EUROPEAN GEOGRAPHY",
+"clue": "Once a residence of rulers of Austria, this city on the Danube less than 20 miles from Vienna became a national capital in 1993",
+"answer": "Bratislava",
+"players": [
+{
+"name": "Gabriel",
+"response": "What is Salzburg",
+"wager": "$1,785",
+"right": false
+},
+{
+"name": "Becca",
+"response": "What is Salzburg",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Kendra",
+"response": "What is Sarajevo",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(Alex: Czechoslovakia broke up, Prague remains the capital of the Czech Republic, but [*] is the capital of Slovakia.)",
+"note": "",
+"game_id": 6889,
+"season": 37,
+"ep": 64
+},
+"6886": {
+"show": 8296,
+"aired": "2020-12-07",
+"category": "FANTASTIC BEASTS",
+"clue": "Symbols of strength in the Bible include behemoth & this horned creature, perhaps an extinct wild ox, which the King James Version mentions 9 times",
+"answer": "a unicorn",
+"players": [
+{
+"name": "Amy",
+"response": "What is a manticore",
+"wager": "$9,700",
+"right": false
+},
+{
+"name": "Katherine",
+"response": "What is a Gorgon",
+"wager": "$16,400",
+"right": false
+},
+{
+"name": "John",
+"response": "What is the Jus beast",
+"wager": "$10,801",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6886,
+"season": 37,
+"ep": 61
+},
+"6883": {
+"show": 8293,
+"aired": "2020-12-02",
+"category": "NOVEL CHARACTERS",
+"clue": "This character from an 1851 novel \"was intent on an audacious, immitigable, and supernatural revenge\"",
+"answer": "Captain Ahab",
+"players": [
+{
+"name": "Leslie",
+"response": "Who is Mr. l l",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Michael",
+"response": "Who is Frankenstein",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "T.J.!",
+"response": "Who is the Count of Monte Cristo",
+"wager": "$12,000",
+"right": false
+}
+],
+"comment": "[It seems Leslie was going for \"Mr. Hyde\".] (Alex: [Before revealing the responses] He didn't get the revenge and it ended quite badly for him.) ... (Alex: The chase for the great white whale, [*].)",
+"note": "",
+"game_id": 6883,
+"season": 37,
+"ep": 58
 }
 }
