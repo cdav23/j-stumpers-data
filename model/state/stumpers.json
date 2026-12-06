@@ -10718,5 +10718,69 @@
 "game_id": 6547,
 "season": 36,
 "ep": 111
+},
+"6538": {
+"show": 8148,
+"aired": "2020-01-29",
+"category": "21st CENTURY OSCAR WINNERS",
+"clue": "This man won Best Supporting Actor twice, both for films that won Best Picture",
+"answer": "Mahershala Ali",
+"players": [
+{
+"name": "Ryan",
+"response": "Who is Colin Moore",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "Who is Gosling",
+"wager": "$6,801",
+"right": false
+},
+{
+"name": "Joshua",
+"response": "Who is Hanks",
+"wager": "$11,000",
+"right": false
+}
+],
+"comment": "(Ryan: Colin Moore... it's my husband. It's not him.) [Laughter] (Alex: Frankly, I'm surprised it's not your husband.)",
+"note": "",
+"game_id": 6538,
+"season": 36,
+"ep": 103
+},
+"6535": {
+"show": 8145,
+"aired": "2020-01-24",
+"category": "BESTSELLING AUTHORS",
+"clue": "Now in her 70s, this author splits her time between Paris & San Francisco, often writing 20 to 22 hours a day on an old typewriter",
+"answer": "Danielle Steel",
+"players": [
+{
+"name": "Ashwin",
+"response": "Who is Marie",
+"wager": "$1",
+"right": false
+},
+{
+"name": "Heather",
+"response": "Who is Mary Higgins Clark",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "John",
+"response": "Who is Ephron",
+"wager": "$7,801",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6535,
+"season": 36,
+"ep": 100
 }
 }
