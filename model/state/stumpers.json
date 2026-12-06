@@ -10974,5 +10974,165 @@
 "game_id": 6472,
 "season": 36,
 "ep": 54
+},
+"6465": {
+"show": 8092,
+"aired": "2019-11-12",
+"category": "U.S. DEMOGRAPHICS",
+"clue": "In 2018 Forbes said this \"Belt's Demographic Delight is\" this other \"Belt's Demographic Dilemma\"",
+"answer": "the Sun Belt & the Rust Belt",
+"players": [
+{
+"name": "Rachel",
+"response": "What is are the Green & Rust Belts",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Steven",
+"response": "What is Thanks for having me back",
+"wager": "$0",
+"right": false
+},
+{
+"name": "James",
+"response": "What are Sun Bible & Rust",
+"wager": "$310",
+"right": false
+}
+],
+"comment": "[As Alex reads Steven's response, James gives a thumbs-up to Steven.] [Laughter] (Alex: [To Steven] Hey, you're a champion. You deserve to be here.)",
+"note": "2019 Tournament of Champions semifinal game 2.",
+"game_id": 6465,
+"season": 36,
+"ep": 47
+},
+"6456": {
+"show": 8085,
+"aired": "2019-11-01",
+"category": "RELIGION",
+"clue": "This denomination takes its name from the day, as told in the New Testament, when the Holy Spirit descended on the Apostles",
+"answer": "Pentecostalism",
+"players": [
+{
+"name": "Jennifer",
+"response": "What are the 7th Day Adventists",
+"wager": "$10,200",
+"right": false
+},
+{
+"name": "Christine",
+"response": "What is 7th Day Adventist",
+"wager": "$11,600",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is Seventh-Day Adventism",
+"wager": "$8,201",
+"right": false
+}
+],
+"comment": "(Alex: [To Andrew] Wouldn't it be wild if we wound up with three zeros and three new players coming back after the Tournament of Champions?) ... (Alex: [To Andrew] And you get to rest for two weeks, and we'll come back to start that Tournament of Champions on Monday. Join us then, won't you?)",
+"note": "",
+"game_id": 6456,
+"season": 36,
+"ep": 40
+},
+"6450": {
+"show": 8079,
+"aired": "2019-10-24",
+"category": "THE HISTORY OF FRANCE",
+"clue": "This modern regime that lasted 4 years changed the national motto to \"Travail, Famille, Patrie\"--\"Work, Family, Fatherland\"",
+"answer": "Vichy France",
+"players": [
+{
+"name": "Allyson",
+"response": "What is the",
+"wager": "$4,800",
+"right": false
+},
+{
+"name": "Jamie",
+"response": "What is the patriarchy",
+"wager": "$7,201",
+"right": false
+},
+{
+"name": "Mushtaq",
+"response": "What is the third regime",
+"wager": "$12,714",
+"right": false
+}
+],
+"comment": "(Alex: [To Mushtaq] That's why I said \"fatherland\"--tied to Germany.)",
+"note": "",
+"game_id": 6450,
+"season": 36,
+"ep": 34
+},
+"6449": {
+"show": 8078,
+"aired": "2019-10-23",
+"category": "1930s NOVEL CHARACTERS",
+"clue": "Prior to a murder in a 1934 book, he says he hasn't been a detective since 1927 & that his wife inherited a lumber mill",
+"answer": "Nick Charles",
+"players": [
+{
+"name": "Martha",
+"response": "Who is Dick Tracy",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Nick",
+"response": "Who is Sam Spade",
+"wager": "$7,801",
+"right": false
+},
+{
+"name": "Allyson",
+"response": "(blank)",
+"wager": "$5,200",
+"right": false
+}
+],
+"comment": "(Alex: [To Allyson] She was unable to come up with [*]; [*] and Nora Charles. All right, it's The Thin Man series.)",
+"note": "",
+"game_id": 6449,
+"season": 36,
+"ep": 33
+},
+"6447": {
+"show": 8076,
+"aired": "2019-10-21",
+"category": "U.S. CITIES",
+"clue": "Named for the ore once mined there, this city at an altitude of 10,152 feet is home to the National Mining Hall of Fame & Museum",
+"answer": "Leadville",
+"players": [
+{
+"name": "Mononita",
+"response": "What is Red Rocks",
+"wager": "$7,001",
+"right": false
+},
+{
+"name": "Daryn",
+"response": "What is Golden, CO",
+"wager": "$4,801",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What is Golden",
+"wager": "$5,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Daryn] No; good for beer, not for this particular ore.) ... (Alex: [To Ryan] No, we're talking about [*]; [*]--they mined lead.)",
+"note": "",
+"game_id": 6447,
+"season": 36,
+"ep": 31
 }
 }
