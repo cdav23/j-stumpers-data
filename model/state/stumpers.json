@@ -8666,5 +8666,197 @@
 "game_id": 7159,
 "season": 38,
 "ep": 18
+},
+"7119": {
+"show": 8463,
+"aired": "2021-08-11",
+"category": "WORLD FLAGS",
+"clue": "The use of red, yellow & green as Pan-African colors began with the flag of this nation, the continent's oldest independent country",
+"answer": "Ethiopia",
+"players": [
+{
+"name": "Max",
+"response": "What is Zimbabwe",
+"wager": "$5,400",
+"right": false
+},
+{
+"name": "Brianna",
+"response": "What is Liberia",
+"wager": "$2,001",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is Egypt Ethiopia",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Joe: [To Matt] You crossed out the correct response. The Federal Democratic Republic of [*].)",
+"note": "Matt Amodio game 16. Champion's winnings & consolation amounts matched to KidSmart.",
+"game_id": 7119,
+"season": 37,
+"ep": 228
+},
+"7116": {
+"show": 8461,
+"aired": "2021-08-09",
+"category": "BEASTLY EPONYMS",
+"clue": "A penguin species found in southern South America is named for this 16th century man whose crew were the first from Europe to see them",
+"answer": "(Ferdinand) Magellan",
+"players": [
+{
+"name": "Kristen",
+"response": "Who is Empire",
+"wager": "$1,799",
+"right": false
+},
+{
+"name": "Brian",
+"response": "Who is Amundsen",
+"wager": "$1,399",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who is Drake Magellan",
+"wager": "$34,000",
+"right": false
+}
+],
+"comment": "(Joe: [To Matt] You crossed out the wrong word; it was [*]. The penguin was sighted in the 1520-1521 circumnavigation of the world... And your 14-day total: $440,600, [Applause] fourth-most all time during regular season play.)",
+"note": "Matt Amodio game 14. First game with Joe Buck as guest host. Champion's winnings & consolation amounts matched to KidSmart.",
+"game_id": 7116,
+"season": 37,
+"ep": 226
+},
+"7112": {
+"show": 8458,
+"aired": "2021-08-04",
+"category": "THE DECLARATION OF INDEPENDENCE",
+"clue": "The first published announcement of the Declaration was by a Philadelphia paper that reported it in this foreign language",
+"answer": "German",
+"players": [
+{
+"name": "Nicole",
+"response": "What is German",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Kevin",
+"response": "What is Dutch",
+"wager": "$201",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is French",
+"wager": "$37,000",
+"right": false
+}
+],
+"comment": "(David: [*] speakers, in fact, then made up about a third of Philadelphia's people, and there is, of course, still that Germantown area in Pennsylvania.)",
+"note": "Matt Amodio game 11. Champion's winnings & consolation amounts matched to the Robin Hood Foundation.",
+"game_id": 7112,
+"season": 37,
+"ep": 223
+},
+"7110": {
+"show": 8456,
+"aired": "2021-08-02",
+"category": "HISTORIC BUSINESSMEN",
+"clue": "Born in the village of Waldorf, Germany in 1763, he arrived in the U.S. in 1784",
+"answer": "(John Jacob) Astor",
+"players": [
+{
+"name": "Anna",
+"response": "Who is Bayer",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Kent",
+"response": "(blank)",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who is Morris",
+"wager": "$15,000",
+"right": false
+}
+],
+"comment": "(David: The correct response was [*]. And in the clue you may have heard \"Waldorf\", which was the key part, because Waldorf-[*]ia. [*], of course, became a fur magnate, and his family did build the Waldorf-[*]ia Hotel.)",
+"note": "Matt Amodio game 9. First game with David Faber as guest host. Champion's winnings & consolation amounts matched to the Robin Hood Foundation.",
+"game_id": 7110,
+"season": 37,
+"ep": 221
+},
+"7108": {
+"show": 8455,
+"aired": "2021-07-30",
+"category": "COMEDY & SPORTS",
+"clue": "These are the 2 of a reporter's 5 W's that are not on the baseball team in Abbott & Costello's \"Who's on First?\"",
+"answer": "Where & When",
+"players": [
+{
+"name": "Rachel",
+"response": "What are where and why",
+"wager": "$1,700",
+"right": false
+},
+{
+"name": "Andrew!",
+"response": "What is Who and W What",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is where, why",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(LeVar: What's on second. Why plays left field.)",
+"note": "Matt Amodio game 8. Last game with LeVar Burton as guest host. Champion's winnings & consolation amounts matched to Reading is Fundamental.",
+"game_id": 7108,
+"season": 37,
+"ep": 220
+},
+"7102": {
+"show": 8450,
+"aired": "2021-07-23",
+"category": "LITERARY CHARACTERS",
+"clue": "This owner of a large estate in Derbyshire is described as \"proud\" at least half a dozen times",
+"answer": "(Mr. Fitzwilliam) Darcy",
+"players": [
+{
+"name": "Rachel",
+"response": "Who is Mr. Bennett",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "John",
+"response": "Who is Prudence",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who is Rochester",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Robin: Who is [*] in Pride and Prejudice?)",
+"note": "Matt Amodio game 3. Last game with Robin Roberts as guest host. Champion's winnings & consolation amounts matched to Be The Match.",
+"game_id": 7102,
+"season": 37,
+"ep": 215
 }
 }
