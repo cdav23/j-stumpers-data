@@ -10782,5 +10782,37 @@
 "game_id": 6535,
 "season": 36,
 "ep": 100
+},
+"6504": {
+"show": 8122,
+"aired": "2019-12-24",
+"category": "HISTORIC AMERICAN CITIES",
+"clue": "Damage from Hurricane Matthew in this city in 2016 revealed a plot of colonist graves from perhaps as long as 430 years ago",
+"answer": "St. Augustine, Florida",
+"players": [
+{
+"name": "Drew",
+"response": "What is Houston",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Barbara",
+"response": "What is Richmond",
+"wager": "$4,500",
+"right": false
+},
+{
+"name": "Robin",
+"response": "What is Tampa",
+"wager": "$3,801",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6504,
+"season": 36,
+"ep": 77
 }
 }
