@@ -9082,5 +9082,165 @@
 "game_id": 7027,
 "season": 37,
 "ep": 169
+},
+"7003": {
+"show": 8382,
+"aired": "2021-04-20",
+"category": "EUROPEAN TOURIST ATTRACTIONS",
+"clue": "Opened in 1843, it was frequented by Hans Christian Andersen & Walt Disney, who both found inspiration there",
+"answer": "Tivoli (Gardens)",
+"players": [
+{
+"name": "Nina",
+"response": "What is the Briti",
+"wager": "$8,600",
+"right": false
+},
+{
+"name": "Mike",
+"response": "What is Nausvenstein Castle",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Logan",
+"response": "What is Copenhagen Aquari",
+"wager": "$12,701",
+"right": false
+}
+],
+"comment": "",
+"note": "Champion's winnings & consolation amounts matched to Hospital Albert Schweitzer in Haiti.",
+"game_id": 7003,
+"season": 37,
+"ep": 147
+},
+"6999": {
+"show": 8380,
+"aired": "2021-04-16",
+"category": "AMERICAN NAMES",
+"clue": "One of the luminaries who drove in the \"Golden Spike\" in Utah in 1869 was this man who later founded a university",
+"answer": "(Leland) Stanford",
+"players": [
+{
+"name": "Dakota",
+"response": "Who is B. Young",
+"wager": "$7,800",
+"right": false
+},
+{
+"name": "Danielle",
+"response": "Who is Brigham Young",
+"wager": "$7,001",
+"right": false
+},
+{
+"name": "Patrick",
+"response": "Who is Brigham Young",
+"wager": "$3,601",
+"right": false
+}
+],
+"comment": "(Aaron: The correct response was actually [*] who was the president of the Central Pacific Railroad and later founded this school in the Bay Area that gets beat by Cal all the time.) [Laughter]",
+"note": "Last game with Aaron Rodgers as guest host. Champion's winnings & consolation amounts matched to the North Valley Community Foundation.",
+"game_id": 6999,
+"season": 37,
+"ep": 145
+},
+"6992": {
+"show": 8374,
+"aired": "2021-04-08",
+"category": "SOUTH AMERICA",
+"clue": "2 of the 3 national capitals on the continent whose metro areas have more than 10 million people",
+"answer": "(2 of) Buenos Aires, Bogotá, or Lima",
+"players": [
+{
+"name": "Abbey",
+"response": "What are Buenas Ares + Montevideo",
+"wager": "$10,500",
+"right": false
+},
+{
+"name": "Brandon",
+"response": "What are Buenos Aires and Santiago",
+"wager": "$13,198",
+"right": false
+},
+{
+"name": "Pasquale",
+"response": "What are Rio & Buenos Aires",
+"wager": "$7,401",
+"right": false
+}
+],
+"comment": "",
+"note": "Champion's winnings & consolation amounts matched to the North Valley Community Foundation.",
+"game_id": 6992,
+"season": 37,
+"ep": 139
+},
+"6986": {
+"show": 8369,
+"aired": "2021-04-01",
+"category": "ANTIDIS-ESTABLISHMENT-ARIANISM",
+"clue": "A real-life antidisestablishmentarian, William Bridgeman opposed the 1920 disestablishment of this in Wales",
+"answer": "church",
+"players": [
+{
+"name": "KT",
+"response": "What is the United Kingdom",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is Fed Ex",
+"wager": "$11,997",
+"right": false
+},
+{
+"name": "Scott",
+"response": "What is Cru",
+"wager": "$3,401",
+"right": false
+}
+],
+"comment": "(Mehmet: [To Emily] Not right today; wasn't right for you yesterday, either. And it wasn't right for Ken Jennings.) [Laughter] (Emily: Eventually.) ... (Mehmet: [To Emily] You can borrow some money from KT and FedEx something now.) ... (Mehmet: Disestablishment is moving a [*] away from being the official [*] of a country.)",
+"note": "Champion's winnings & consolation amounts matched to HealthCorps.",
+"game_id": 6986,
+"season": 37,
+"ep": 134
+},
+"6985": {
+"show": 8368,
+"aired": "2021-03-31",
+"category": "LOGOS",
+"clue": "After 9/11, designer Milton Glaser modified this iconic logo of his, adding a bruise & the words \"More Than Ever\"",
+"answer": "I Heart New York (I Love New York)",
+"players": [
+{
+"name": "Emily",
+"response": "What is Fed Ex",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "Kevin",
+"response": "What is [symbol is drawn] the Peace Symbol",
+"wager": "$9,201",
+"right": false
+},
+{
+"name": "Bryce",
+"response": "What is Johnson and Johnson",
+"wager": "$16,000",
+"right": false
+}
+],
+"comment": "(Mehmet: It was originally designed in the back of a taxi cab in 1977 but modified very powerfully to say \"More than ever\" after 9/11.)",
+"note": "Champion's winnings & consolation amounts matched to HealthCorps.",
+"game_id": 6985,
+"season": 37,
+"ep": 133
 }
 }
