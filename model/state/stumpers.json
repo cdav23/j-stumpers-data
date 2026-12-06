@@ -10138,5 +10138,105 @@
 "game_id": 6831,
 "season": 37,
 "ep": 11
+},
+"6830": {
+"show": 8245,
+"aired": "2020-09-25",
+"category": "HIGHEST-PAID ATHLETES",
+"clue": "On Forbes' 2020 list of the 100 Highest-Paid Athletes, at age 50 this active individual sportsman is the oldest",
+"answer": "Phil Mickelson",
+"players": [
+{
+"name": "Alyssa",
+"response": "Who is Jagr",
+"wager": "$4,700",
+"right": false
+},
+{
+"name": "Julissa",
+"response": "Who is Phil n",
+"wager": "$13,199",
+"right": false
+},
+{
+"name": "Sameer",
+"response": "Who is Mr. Magoo",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6830,
+"season": 37,
+"ep": 10
+},
+"6827": {
+"show": 8242,
+"aired": "2020-09-22",
+"category": "DIPLOMACY",
+"clue": "The book \"The Eagle & the Elephant\" is about the relationship between the U.S. & this Asian country beginning in 1833",
+"answer": "Thailand (Siam)",
+"players": [
+{
+"name": "Reshima",
+"response": "What is Th",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Tyler!",
+"response": "What is India",
+"wager": "$11,195",
+"right": false
+},
+{
+"name": "Dana",
+"response": "What is Korea",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Reshima: I started to write [*].) ... (Alex: We thought one of you at least would go for India, but that too is incorrect.) ... (Alex: The elephant has a very important place in the history of [*], or [**].)",
+"note": "",
+"game_id": 6827,
+"season": 37,
+"ep": 7
+},
+"6822": {
+"show": 8237,
+"aired": "2020-09-15",
+"category": "THE MUSIC BIZ",
+"clue": "In 2019, at a 60th anniversary event in Detroit, this producer announced his retirement saying he had \"come full circle\"",
+"answer": "Berry Gordy",
+"players": [
+{
+"name": "Betsy!",
+"response": "Who is Berry Gordy",
+"wager": "$800",
+"right": false,
+"fixed": [
+"Barry",
+"Berry"
+]
+},
+{
+"name": "Ted",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Cory",
+"response": "Who is No idea :(",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: [To Betsy!] And that is incorrect; his first name is Berry. B-E-R-R...) (Betsy!: [Audible reaction]) (Alex: I love your reaction when you miss something.) (Betsy!: I debated amongst my head voices.) [Laughter]",
+"note": "",
+"game_id": 6822,
+"season": 37,
+"ep": 2
 }
 }
