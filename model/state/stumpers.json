@@ -8858,5 +8858,133 @@
 "game_id": 7102,
 "season": 37,
 "ep": 215
+},
+"7089": {
+"show": 8444,
+"aired": "2021-07-15",
+"category": "BOOK CHARACTERS",
+"clue": "Trying to emulate the title character, he fails & is told \"You lack a set of spinnerets, & you lack know-how\"",
+"answer": "Wilbur",
+"players": [
+{
+"name": "Andre",
+"response": "(blank)",
+"wager": "$97",
+"right": false
+},
+{
+"name": "Judith",
+"response": "Who is Pancho Villa",
+"wager": "$10,800",
+"right": false
+},
+{
+"name": "Tyler",
+"response": "Who is Oliver Twist",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(George: Who is [*]? The pig is trying to spin a web like the title spider in Charlotte's Web--of course from the children's story.)",
+"note": "Champion's winnings & consolation amounts matched to Share Our Strength's No Kid Hungry campaign.",
+"game_id": 7089,
+"season": 37,
+"ep": 209
+},
+"7068": {
+"show": 8435,
+"aired": "2021-07-02",
+"category": "HIT SONGS",
+"clue": "Written in 1930, this song was a No. 1 hit in 1960 & was covered by The Band to support a 1976 presidential candidate",
+"answer": "\"Georgia On My Mind\"",
+"players": [
+{
+"name": "Courtney",
+"response": "What is Happy Days are here Again",
+"wager": "$1,400",
+"right": false
+},
+{
+"name": "McKenzie",
+"response": "What is Barry",
+"wager": "$6,001",
+"right": false
+},
+{
+"name": "Nanci",
+"response": "What is H",
+"wager": "$10,300",
+"right": false
+}
+],
+"comment": "(Sanjay: It was a hit for Ray Charles, also used to promote the presidential run by Georgia native Jimmy Carter.)",
+"note": "Courtney Shah game 5. Champion's winnings & consolation amounts matched to Odyssey Atlanta.",
+"game_id": 7068,
+"season": 37,
+"ep": 200
+},
+"7066": {
+"show": 8434,
+"aired": "2021-07-01",
+"category": "RIVERS",
+"clue": "In \"Notes on the State of Virginia\", Thomas Jefferson said the most beautiful river on Earth is this one no longer in Virginia",
+"answer": "the Ohio",
+"players": [
+{
+"name": "Leanne",
+"response": "What is the Manongahela",
+"wager": "$4,599",
+"right": false
+},
+{
+"name": "Marciano",
+"response": "What is the Potomac",
+"wager": "$4,401",
+"right": false
+},
+{
+"name": "Courtney",
+"response": "What is the Shenandoah",
+"wager": "$42",
+"right": false
+}
+],
+"comment": "(Sanjay: 250 of [*]'s roughly 1,000 miles are now in West Virginia.)",
+"note": "Courtney Shah game 4. Champion's winnings & consolation amounts matched to Odyssey Atlanta.",
+"game_id": 7066,
+"season": 37,
+"ep": 199
+},
+"7058": {
+"show": 8430,
+"aired": "2021-06-25",
+"category": "NEW YORK CITY",
+"clue": "Bright new lighting installed in 1880 on a street that crosses Manhattan diagonally led to this 3-word nickname",
+"answer": "the Great White Way",
+"players": [
+{
+"name": "Arman",
+"response": "What is Times Square Crossing",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Austin",
+"response": "What is Broadway",
+"wager": "$700",
+"right": false
+},
+{
+"name": "Nikkee",
+"response": "What The Miracle Mile",
+"wager": "$7,800",
+"right": false
+}
+],
+"comment": "(Savannah: Nearly a mile was lit, making Broadway one of the first electrically lit streets in the nation.)",
+"note": "Last game with Savannah Guthrie as guest host. Champion's winnings & consolation amounts matched to The Bowery Mission.",
+"game_id": 7058,
+"season": 37,
+"ep": 195
 }
 }
