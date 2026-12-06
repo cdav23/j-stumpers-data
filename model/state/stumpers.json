@@ -10238,5 +10238,133 @@
 "game_id": 6822,
 "season": 37,
 "ep": 2
+},
+"6697": {
+"show": 8234,
+"aired": "2020-06-11",
+"category": "MEDICAL HISTORY",
+"clue": "One of the first recorded autopsies was performed on this man & revealed 23 puncture marks",
+"answer": "Julius Caesar",
+"players": [
+{
+"name": "Iman",
+"response": "(blank)",
+"wager": "$1,100",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "(blank)",
+"wager": "$7,800",
+"right": false
+},
+{
+"name": "Zach",
+"response": "Who is Bram Stoker",
+"wager": "$726",
+"right": false
+}
+],
+"comment": "",
+"note": "Zach Newkirk game 3.",
+"game_id": 6697,
+"season": 36,
+"ep": 189
+},
+"6684": {
+"show": 8229,
+"aired": "2020-06-04",
+"category": "NOTABLE BRITS",
+"clue": "On this man's death in a 1935 motorcycle accident, Churchill said, his \"pace of life was faster & more intense than the ordinary\"",
+"answer": "Lawrence of Arabia",
+"players": [
+{
+"name": "Will",
+"response": "Who is Chamberlain",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Meggie",
+"response": "Who was Astin-Martin",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Ben",
+"response": "Who was Davidson",
+"wager": "$7,500",
+"right": false
+}
+],
+"comment": "(Alex: Don't tell me we caught you guys with this one.) ... (Alex: [To Ben] What did it cost Ben? [Chuckles] $7,500, leaving him in second place.) [Ben throws up his arms.] (Alex: Leaving Meggie in the lead. Remember, this is a two-day total-point affair. So it's coming down to tomorrow. You gotta be with us then. See ya.)",
+"note": "2020 Teachers Tournament final game 1.",
+"game_id": 6684,
+"season": 36,
+"ep": 184
+},
+"6672": {
+"show": 8225,
+"aired": "2020-05-29",
+"category": "PRESIDENTIAL LIBRARIES & MUSEUMS",
+"clue": "Of the 15 U.S. presidential libraries or museums, 3 are in this state, more than any other",
+"answer": "Texas",
+"players": [
+{
+"name": "Allison",
+"response": "What is Virginia",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Anne",
+"response": "What is Virginia",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Jong Ho",
+"response": "What is Ohio",
+"wager": "$2,142",
+"right": false
+}
+],
+"comment": "(Alex: [To Jong Ho] You have both Presidents Bush and Lyndon Johnson. And remember that museums and libraries didn't come into being until more recent times. And so you will lose something--$2,142. Doesn't really matter. You win the game. You're a semifinalist. Come on over here. Congratulations to you.) (Jong Ho: Thank you, thank you very much.) (Alex: And now, the other winners of our quarterfinal games so far this week...) (Amanda: Amanda Baltimore, Cocoa Beach, Florida.) (Meggie: Meggie Kwait, New York, New York.) (Will: Will Satterwhite, Roanoke, Virginia.) (Ben: Ben Henri, St. Clair Shores, Michigan.) (Alex: And the four wild card spots...) (Katie: Katie Labarge, Cambridge, Massachusetts.) (Jenna: Jenna Hall, Seaside, California.) (Sam: Sam Matson, Cookeville, Tennessee.) (Lauren: Lauren Schneider Lipton, Seattle, Washington.) (Alex: Those nine players will be with us next week. We'll see you then, we hope.)",
+"note": "2020 Teachers Tournament quarterfinal game 5.",
+"game_id": 6672,
+"season": 36,
+"ep": 180
+},
+"6653": {
+"show": 8217,
+"aired": "2020-05-19",
+"category": "ADVENTURE NOVELS",
+"clue": "In this novel the surname of a pastor, his wife & 4 sons is not given in the text; the title was meant to evoke a 1719 novel",
+"answer": "The Swiss Family Robinson",
+"players": [
+{
+"name": "Tiffany",
+"response": "What is Gulliver's Travels",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "Jackie",
+"response": "What is 20,000 leagues under the s",
+"wager": "$2,601",
+"right": false
+},
+{
+"name": "Ben",
+"response": "(blank)",
+"wager": "$1,042",
+"right": false
+}
+],
+"comment": "(Alex: If you don't come up with that 1719 novel, you're gonna struggle with this Final today.)",
+"note": "",
+"game_id": 6653,
+"season": 36,
+"ep": 172
 }
 }
