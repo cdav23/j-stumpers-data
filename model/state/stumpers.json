@@ -10590,5 +10590,133 @@
 "game_id": 6583,
 "season": 36,
 "ep": 140
+},
+"6570": {
+"show": 8174,
+"aired": "2020-03-05",
+"category": "BRITISH NOVELS",
+"clue": "A laboratory known as the House of Pain is on Noble's Isle, the title setting of this novel",
+"answer": "The Island of Doctor Moreau",
+"players": [
+{
+"name": "Zahkia",
+"response": "What is Frankenstein",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Wes",
+"response": "(blank)",
+"wager": "$8,601",
+"right": false
+},
+{
+"name": "Paul",
+"response": "What is Shutter Island",
+"wager": "$3,001",
+"right": false
+}
+],
+"comment": "",
+"note": "Paul Trifiletti game 2.",
+"game_id": 6570,
+"season": 36,
+"ep": 129
+},
+"6567": {
+"show": 8171,
+"aired": "2020-03-02",
+"category": "FROM THE DESK OF THE POPE",
+"clue": "A 1919 letter quotes Jesus, \"Go into the whole world and preach the gospel\" & notes the vigilance, energy & hardships of these workers",
+"answer": "missionaries",
+"players": [
+{
+"name": "Aaron",
+"response": "What are disciples",
+"wager": "$6,200",
+"right": false
+},
+{
+"name": "Mandy",
+"response": "What is Thank you",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Bruce",
+"response": "What are soldiers",
+"wager": "$5,555",
+"right": false
+}
+],
+"comment": "[Mandy's response was revealed first.]",
+"note": "",
+"game_id": 6567,
+"season": 36,
+"ep": 126
+},
+"6553": {
+"show": 8162,
+"aired": "2020-02-18",
+"category": "AFRICAN GEOGRAPHY",
+"clue": "This West African country of 12 million doesn't border the 1,200-mile-wide gulf of the same name",
+"answer": "Guinea",
+"players": [
+{
+"name": "Rex",
+"response": "What is Chad",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "Caitlin",
+"response": "What is Senegal",
+"wager": "$2,601",
+"right": false
+},
+{
+"name": "MacKenzie",
+"response": "What is Gambia",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "",
+"note": "MacKenzie Jones game 2.",
+"game_id": 6553,
+"season": 36,
+"ep": 117
+},
+"6547": {
+"show": 8156,
+"aired": "2020-02-10",
+"category": "SPORTS TERMS",
+"clue": "A member of the British Amateur Athletic Club wrote this 1867 set of 12 regulations whose name honors nobleman John Sholto Douglas",
+"answer": "the 12 rules of Queensberry",
+"players": [
+{
+"name": "Vinny",
+"response": "What are the rug",
+"wager": "$2,801",
+"right": false
+},
+{
+"name": "Gauravi",
+"response": "What are the Doug Rules",
+"wager": "$9,801",
+"right": false
+},
+{
+"name": "Natalie",
+"response": "What are Douglas'",
+"wager": "$12,000",
+"right": false
+}
+],
+"comment": "(Alex: John Sholto Douglas is better known as the Marquess of Queensberry. The sport in this case is boxing. The [*].)",
+"note": "",
+"game_id": 6547,
+"season": 36,
+"ep": 111
 }
 }
