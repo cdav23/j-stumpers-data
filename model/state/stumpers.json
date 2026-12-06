@@ -11134,5 +11134,101 @@
 "game_id": 6447,
 "season": 36,
 "ep": 31
+},
+"6446": {
+"show": 8075,
+"aired": "2019-10-18",
+"category": "THE POSTCOLONIAL WORLD",
+"clue": "This African nation left the British Commonwealth in 2003 over sanctions on its undemocratic government; in 2018 it applied to rejoin",
+"answer": "Zimbabwe",
+"players": [
+{
+"name": "Amanda",
+"response": "What is eSwatini",
+"wager": "$9,998",
+"right": false
+},
+{
+"name": "Brian",
+"response": "What is Congo",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Daryn",
+"response": "What is South Africa",
+"wager": "$10,601",
+"right": false
+}
+],
+"comment": "[Amanda's response was slightly illegible and she read it to Alex.] (Alex: [To Brian] Not the British Commonwealth.)",
+"note": "",
+"game_id": 6446,
+"season": 36,
+"ep": 30
+},
+"6441": {
+"show": 8070,
+"aired": "2019-10-11",
+"category": "AMERICAN PLAYWRIGHTS",
+"clue": "In 1963 the Pulitzer Advisory Board vetoed his controversial play & gave no award; he would go on to win 3 Pulitzers",
+"answer": "Edward Albee",
+"players": [
+{
+"name": "Geoff",
+"response": "Who is Arthur Miller",
+"wager": "$3,400",
+"right": false
+},
+{
+"name": "Susan",
+"response": "Who is Tennessee Williams",
+"wager": "$4,100",
+"right": false
+},
+{
+"name": "Lindsey",
+"response": "Who is Williams",
+"wager": "$9,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6441,
+"season": 36,
+"ep": 25
+},
+"6424": {
+"show": 8058,
+"aired": "2019-09-25",
+"category": "NATURAL GEOGRAPHIC FEATURES",
+"clue": "Timely for 2018, in 1866 Mark Twain wrote of this landmark's \"sputtering jets of fire\" & \"heat from Pele's furnaces\"",
+"answer": "Mount Kīlauea",
+"players": [
+{
+"name": "Gairen",
+"response": "What is Old Faithful",
+"wager": "$11,799",
+"right": false
+},
+{
+"name": "Ted",
+"response": "What is Mt. Vesuvius",
+"wager": "$10,401",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What is Old Faithful",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: It would help immensely if you knew of Mark Twain's travels.) ... (Alex: [To Gairen] No, that will not do it for 1866.) ... (Alex: [To Ted] Mount Vesuvius in Italy; no.) ... (Alex: [To Jason] We're talking about Hawaii, the Big Island--[*], the eruptions last year.)",
+"note": "Jason Zuffranieri game 19.",
+"game_id": 6424,
+"season": 36,
+"ep": 13
 }
 }
