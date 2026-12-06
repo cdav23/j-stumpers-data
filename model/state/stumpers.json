@@ -10366,5 +10366,101 @@
 "game_id": 6653,
 "season": 36,
 "ep": 172
+},
+"6616": {
+"show": 8211,
+"aired": "2020-04-27",
+"category": "CIVIL WAR PEOPLE",
+"clue": "Before they were photographed together in 1862, Lincoln wryly noted this general \"should have no problem\" sitting still for it",
+"answer": "George McClellan",
+"players": [
+{
+"name": "Lauren",
+"response": "Who is Sherman",
+"wager": "$5,701",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who is... She",
+"wager": "$9,798",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "Who is Grant",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(Alex: No, it wouldn't be Sherman; he was a mover and a shaker.) ... (Alex: [Reacting to Sarah's response] No, he was a mover...) (Sarah: [*], maybe?) (Alex: Yes. ) (Sarah: I wasn't sure. I second-guessed myself on that one a lot. Sorry, I shouldn't be talking now.) [Laughter] (Alex: No, that's fine. You can talk now. There are people who are watching who are saying, \"Why didn't she put down \"[*]\"? And you just explained it was your second choice.) (Sarah: I was afraid that, you know, Grant seemed safer, you know what I mean? And I thought--well, anyway, I'm sorry.) [Laughter] (Alex: Ladies and gentlemen, you have just witnessed something that never happens on our program--an explanation of why the contestant wrote down what they did.) [Laughter]",
+"note": "Sarah Jett Rayburn game 2.",
+"game_id": 6616,
+"season": 36,
+"ep": 166
+},
+"6604": {
+"show": 8204,
+"aired": "2020-04-16",
+"category": "SHAKESPEARE'S PLAYS",
+"clue": "An account of a deposed Duke of Genoa in a 1549 \"History of Italy\" is a presumed source for this play",
+"answer": "The Tempest",
+"players": [
+{
+"name": "Tyler",
+"response": "What is Coriolanus",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Xiaoke",
+"response": "What is Ot Othello",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Nibir",
+"response": "What is Twelfth Night",
+"wager": "$3,005",
+"right": false
+}
+],
+"comment": "(Alex: Fear this was tougher than we anticipated.) ... (Alex: [To Nibir] No, it's [*]; [*]--Prospero. It's going to cost you something. $3,005 only, leaving you with $22,195. Is that an insurmountable lead, ladies and gentlemen? Remember, this is a two-game total-point affair. We'll find out tomorrow, won't we? We'll see you then.)",
+"note": "2020 College Championship final game 1.",
+"game_id": 6604,
+"season": 36,
+"ep": 159
+},
+"6603": {
+"show": 8203,
+"aired": "2020-04-15",
+"category": "PRESIDENTIAL GEOGRAPHY",
+"clue": "This Midwest city is the burial place of one 19th century president & was named for a relative of another",
+"answer": "Cleveland, Ohio",
+"players": [
+{
+"name": "Xiaoke",
+"response": "What is Lincoln",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Nathaniel",
+"response": "What is Lincoln",
+"wager": "$10,800",
+"right": false
+},
+{
+"name": "Marshall",
+"response": "What is Lincoln, Nebraska",
+"wager": "$11,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Marshall] The correct response--the Midwest city is [*]. Garfield is buried there. Let's see what it cost you. $11,401, dropping you to $799. Xiaoke, congratulations, young lady. Come on over here. You're gonna be a finalist. You're gonna play for $100,000 against these two guys...) (Tyler: Tyler Combs, Indiana University.) (Nibir: Nibir Sarma, University of Minnesota.) (Alex: The finals get underway tomorrow. Join us then.)",
+"note": "2020 College Championship semifinal game 3.",
+"game_id": 6603,
+"season": 36,
+"ep": 158
 }
 }
