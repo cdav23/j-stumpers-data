@@ -11230,5 +11230,101 @@
 "game_id": 6424,
 "season": 36,
 "ep": 13
+},
+"6420": {
+"show": 8055,
+"aired": "2019-09-20",
+"category": "U.S. CURRENCY",
+"clue": "In 1929 Alexander Hamilton became the new face of the $10 bill, replacing this foe of his legacy, who got moved to another denomination",
+"answer": "Andrew Jackson",
+"players": [
+{
+"name": "John!",
+"response": "Who is Jefferson",
+"wager": "$401",
+"right": false
+},
+{
+"name": "Heather",
+"response": "Who is Thomas Jefferson",
+"wager": "$2,850",
+"right": false
+},
+{
+"name": "Jason",
+"response": "Who is Jefferson",
+"wager": "$52",
+"right": false
+}
+],
+"comment": "",
+"note": "Jason Zuffranieri game 16.",
+"game_id": 6420,
+"season": 36,
+"ep": 10
+},
+"6417": {
+"show": 8052,
+"aired": "2019-09-17",
+"category": "NATIONAL ANTHEMS",
+"clue": "With lyrics by Sir Adolphe-Basile Routhier, it debuted on June 24, 1880, at a celebration of St. Jean Baptiste Day",
+"answer": "\"O Canada\"",
+"players": [
+{
+"name": "Helen",
+"response": "What is the Marseillaise",
+"wager": "$5,400",
+"right": false
+},
+{
+"name": "Colin",
+"response": "What is La Marseillaise",
+"wager": "$20,199",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What is La Marseillaise",
+"wager": "$17,700",
+"right": false
+}
+],
+"comment": "",
+"note": "Jason Zuffranieri game 13.",
+"game_id": 6417,
+"season": 36,
+"ep": 7
+},
+"6410": {
+"show": 8046,
+"aired": "2019-09-09",
+"category": "BIBLICAL ARCHAEOLOGY",
+"clue": "A site excavated since 1899, Tell es-Safi has been identified as this Philistine city, home to a giant warrior",
+"answer": "Gath",
+"players": [
+{
+"name": "Victor",
+"response": "What is Baghdad",
+"wager": "$399",
+"right": false
+},
+{
+"name": "Holly",
+"response": "What is Goliathtown",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What is Goliath",
+"wager": "$400",
+"right": false
+}
+],
+"comment": "[The audience laughs when Holly's response is revealed.] (Alex: \"What is Goliathtown?\" [Looking into the camera] I want to move there! Don't you?) ... (Alex: [To Jason] No, it's Goliath of [*]; [*].)",
+"note": "Jason Zuffranieri game 7. First game of Season 36. New opening graphics.",
+"game_id": 6410,
+"season": 36,
+"ep": 1
 }
 }
