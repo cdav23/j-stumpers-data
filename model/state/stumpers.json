@@ -9050,5 +9050,37 @@
 "game_id": 7038,
 "season": 37,
 "ep": 180
+},
+"7027": {
+"show": 8404,
+"aired": "2021-05-20",
+"category": "COLONIAL AMERICA",
+"clue": "Milestones along the eastern end of the Mason-Dixon line were marked on either side with the crests of these 2 men",
+"answer": "Lord Baltimore & William Penn",
+"players": [
+{
+"name": "Ben",
+"response": "Who are George III & Cromwel",
+"wager": "$2,800",
+"right": false
+},
+{
+"name": "MacKenzie",
+"response": "Who are Mason & Dixon",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Kevin",
+"response": "Who are Washington & Adams",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Buzzy: Their descendants hired Mason and Dixon to survey the disputed border between Maryland and Pennsylvania.)",
+"note": "2021 Tournament of Champions quarterfinal game 4.",
+"game_id": 7027,
+"season": 37,
+"ep": 169
 }
 }
