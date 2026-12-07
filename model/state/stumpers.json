@@ -13090,5 +13090,37 @@
 "game_id": 5961,
 "season": 34,
 "ep": 159
+},
+"5936": {
+"show": 7720,
+"aired": "2018-03-16",
+"category": "MYTHOLOGICAL BEASTS",
+"clue": "Hesiod said it fawns on all who enter \"with actions of... tail & both ears\", but when people try to exit it \"eats them up\"",
+"answer": "the hound of Hades (or Cerberus)",
+"players": [
+{
+"name": "Peter",
+"response": "Who is the Minotaur",
+"wager": "$3,999",
+"right": false
+},
+{
+"name": "Dan",
+"response": "Who is the minotaur",
+"wager": "$6,200",
+"right": false
+},
+{
+"name": "Rahul",
+"response": "Who is the Sphinx",
+"wager": "$1",
+"right": false
+}
+],
+"comment": "(Alex: It was the guardian of a very famous place in mythology.)",
+"note": "",
+"game_id": 5936,
+"season": 34,
+"ep": 135
 }
 }
