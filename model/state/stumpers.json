@@ -12226,5 +12226,37 @@
 "game_id": 6151,
 "season": 35,
 "ep": 52
+},
+"6134": {
+"show": 7850,
+"aired": "2018-10-26",
+"category": "EUROPEAN HISTORY",
+"clue": "Legend says this, weighing 336 lbs., came from the Holy Land & Kenneth MacAlpin brought it to Perthshire c. 840",
+"answer": "the Stone of Scone",
+"players": [
+{
+"name": "Dhruv",
+"response": "What is Excalibur",
+"wager": "$10,799",
+"right": false
+},
+{
+"name": "Tori",
+"response": "What is the rock on which Kings of England sit on the throne",
+"wager": "$9,602",
+"right": false
+},
+{
+"name": "Todd",
+"response": "What is the Rosetta Stone",
+"wager": "$11,800",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6134,
+"season": 35,
+"ep": 35
 }
 }
