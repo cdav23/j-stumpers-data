@@ -12258,5 +12258,101 @@
 "game_id": 6134,
 "season": 35,
 "ep": 35
+},
+"6116": {
+"show": 7832,
+"aired": "2018-10-02",
+"category": "OSCAR HYPHENATES",
+"clue": "This actor has never been nominated for acting--he won, though, as a writer for 1997 & as a producer for 2012",
+"answer": "Ben Affleck",
+"players": [
+{
+"name": "Kirsten",
+"response": "Who is Day-Lewis",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Cody",
+"response": "(blank)",
+"wager": "$7,999",
+"right": false
+},
+{
+"name": "Doug",
+"response": "Who is backrolls",
+"wager": "$9,001",
+"right": false
+}
+],
+"comment": "[As Doug's response is revealed, Doug turns to the side and then to the front repeatedly.] (Alex: Is that your robots?) (Doug: That's gonna go viral. You just wait.) (Alex: Yeah, okay. Correct response: who is [*]? He wrote--co-wrote Good Will Hunting, that great tender film, and produced Argo.)",
+"note": "",
+"game_id": 6116,
+"season": 35,
+"ep": 17
+},
+"6115": {
+"show": 7831,
+"aired": "2018-10-01",
+"category": "WORLD LITERATURE",
+"clue": "In a recent poll of 125 authors, this long 1870s novel about a woman ranked as the greatest work of fiction of all time",
+"answer": "Anna Karenina",
+"players": [
+{
+"name": "Andrew",
+"response": "What is Jane Eyre",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Carl",
+"response": "What is Emma",
+"wager": "$2,601",
+"right": false
+},
+{
+"name": "Doug",
+"response": "What is The Scarlet Letter",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Doug] Leo Tolstoy's great novel.)",
+"note": "",
+"game_id": 6115,
+"season": 35,
+"ep": 16
+},
+"6110": {
+"show": 7826,
+"aired": "2018-09-24",
+"category": "BRITISH ROYALTY",
+"clue": "In Sept. 2017 Prince Charles became the longest-serving Prince of Wales, passing the man who became this king",
+"answer": "Edward VII",
+"players": [
+{
+"name": "Rob",
+"response": "Who is King George Edward VI",
+"wager": "$6,195",
+"right": false
+},
+{
+"name": "Nancy",
+"response": "Who George IV",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "William",
+"response": "Who is Edward VIII",
+"wager": "$7,601",
+"right": false
+}
+],
+"comment": "(Alex: You had to think about Queen Victoria.) ... (Alex: [To William] It was [*], the son of Queen Victoria.)",
+"note": "",
+"game_id": 6110,
+"season": 35,
+"ep": 11
 }
 }
