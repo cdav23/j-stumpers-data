@@ -11710,5 +11710,197 @@
 "game_id": 6247,
 "season": 35,
 "ep": 140
+},
+"6233": {
+"show": 7943,
+"aired": "2019-03-06",
+"category": "WORD ORIGINS",
+"clue": "This 8-letter word for a reaction against a trend comes from an engineering term for a jolt caused by a gap in machine parts",
+"answer": "backlash",
+"players": [
+{
+"name": "Dana",
+"response": "What is a pullback",
+"wager": "$4,600",
+"right": false
+},
+{
+"name": "Eric",
+"response": "What is kneejerk",
+"wager": "$9,801",
+"right": false
+},
+{
+"name": "Tim",
+"response": "What sparkgap",
+"wager": "$8,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6233,
+"season": 35,
+"ep": 128
+},
+"6230": {
+"show": 7940,
+"aired": "2019-03-01",
+"category": "PRESIDENTIAL ELECTION YEARS",
+"clue": "Prior to 2016 it was the last election year in which the winning candidate had never held public elected office",
+"answer": "1952",
+"players": [
+{
+"name": "Buzzy",
+"response": "What is 1868",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Colby",
+"response": "What was 1956",
+"wager": "$101",
+"right": false
+},
+{
+"name": "Austin",
+"response": "What is 1836",
+"wager": "$8,900",
+"right": false
+}
+],
+"comment": "(Alex: [To Austin] The man was Dwight David Eisenhower, who was elected in [*].)",
+"note": "2019 All-Star Games wildcard match, game 2.",
+"game_id": 6230,
+"season": 35,
+"ep": 125
+},
+"6229": {
+"show": 7939,
+"aired": "2019-02-28",
+"category": "BRITISH LITERATURE",
+"clue": "A chapter of \"The Jungle Book\" has this double-talk title, echoing the opening line of a Brit's poem some 100 years prior",
+"answer": "\"Tiger! Tiger!\"",
+"players": [
+{
+"name": "Leonard",
+"response": "(blank)",
+"wager": "$10,400",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "What is king king",
+"wager": "$17,200",
+"right": false
+},
+{
+"name": "Alan",
+"response": "(blank)",
+"wager": "$12,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Alan] The correct response referred to William Blake's poem \"The Tyger\". And the line--the chapter was [*].)",
+"note": "2019 All-Star Games wildcard match, game 1.",
+"game_id": 6229,
+"season": 35,
+"ep": 124
+},
+"6221": {
+"show": 7931,
+"aired": "2019-02-18",
+"category": "BRITISH AUTHORS",
+"clue": "Born in 1866, he has been called \"the Shakespeare of science fiction\"",
+"answer": "H.G. Wells",
+"players": [
+{
+"name": "Rachel",
+"response": "Who is Asimov",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Doug",
+"response": "Who is Verne",
+"wager": "$7,601",
+"right": false
+},
+{
+"name": "Amanda",
+"response": "Who is Clarke",
+"wager": "$5,001",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6221,
+"season": 35,
+"ep": 116
+},
+"6220": {
+"show": 7930,
+"aired": "2019-02-15",
+"category": "19th CENTURY INVENTORS",
+"clue": "He spent his life improving a plant-based substance he described as a \"vegetable leather\" or \"elastic metal\"",
+"answer": "Charles Goodyear",
+"players": [
+{
+"name": "Mark",
+"response": "Who was G.W. Carver",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Amanda",
+"response": "Who was Dupont",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Eric",
+"response": "Who is Carver",
+"wager": "$14,101",
+"right": false
+}
+],
+"comment": "(Alex: [To Eric] \"Vegetable leather\" or \"elastic metal\" we all know much better as rubber. We're talking about [*].)",
+"note": "Eric R. Backes game 5.",
+"game_id": 6220,
+"season": 35,
+"ep": 115
+},
+"6218": {
+"show": 7928,
+"aired": "2019-02-13",
+"category": "POETS",
+"clue": "He gave his pets names like Wiscus, Pettipaws, George Pushdragon & Jellylorum, the last of which he used in a poem",
+"answer": "T.S. Eliot",
+"players": [
+{
+"name": "Susie",
+"response": "Who was Seuss",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Seth",
+"response": "Who is Seuss",
+"wager": "$16,999",
+"right": false
+},
+{
+"name": "Eric",
+"response": "Who is Nash",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Eric] No, the correct response is [*]. Think of Cats, the musical.)",
+"note": "Eric R. Backes game 3.",
+"game_id": 6218,
+"season": 35,
+"ep": 113
 }
 }
