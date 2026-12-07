@@ -12578,5 +12578,229 @@
 "game_id": 6037,
 "season": 34,
 "ep": 212
+},
+"6035": {
+"show": 7795,
+"aired": "2018-06-29",
+"category": "18th CENTURY NOTABLES",
+"clue": "Researchers in London & Vienna now speculate that his 1791 death was due to a strep infection, not poisoning",
+"answer": "Wolfgang Amadeus Mozart",
+"players": [
+{
+"name": "Nick",
+"response": "Who is Someone who might have answered this question ☺",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Ruth",
+"response": "Who is Rasputin",
+"wager": "$13,400",
+"right": false
+},
+{
+"name": "Scott",
+"response": "(blank)",
+"wager": "$4,201",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6035,
+"season": 34,
+"ep": 210
+},
+"6029": {
+"show": 7792,
+"aired": "2018-06-26",
+"category": "INTERNATIONAL CINEMA",
+"clue": "Getting its nickname from a capital, Dhallywood is the name for the film industry in this Asian country",
+"answer": "Bangladesh",
+"players": [
+{
+"name": "Jeff",
+"response": "What is Laos",
+"wager": "$13,398",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is United Arab Emirates",
+"wager": "$12,801",
+"right": false
+},
+{
+"name": "Kelly",
+"response": "(blank)",
+"wager": "$17,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6029,
+"season": 34,
+"ep": 207
+},
+"6024": {
+"show": 7789,
+"aired": "2018-06-21",
+"category": "WORLD GEOGRAPHY",
+"clue": "Australia's fourth-largest city, it's at the southern end of the road called Indian Ocean Drive",
+"answer": "Perth",
+"players": [
+{
+"name": "Justin",
+"response": "What Adalaide",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Deb",
+"response": "What is Brisbane",
+"wager": "$11,198",
+"right": false
+},
+{
+"name": "Ali",
+"response": "What is Darwin",
+"wager": "$701",
+"right": false
+}
+],
+"comment": "(Alex: I predict that none of you said Sydney. I know for sure.) ... (Alex: [To Ali about his response] That was not a bad guess because it's on the northwest of the country, but [*], Australia, is at the southwest corner.)",
+"note": "",
+"game_id": 6024,
+"season": 34,
+"ep": 204
+},
+"6015": {
+"show": 7785,
+"aired": "2018-06-15",
+"category": "ISLAND NAMES",
+"clue": "A Portuguese explorer gave this name to an island he sighted off Africa's coast 40 days after Easter",
+"answer": "Ascension Island",
+"players": [
+{
+"name": "Jon",
+"response": "What is Madeira",
+"wager": "$5,599",
+"right": false
+},
+{
+"name": "Diana",
+"response": "What are the Sey",
+"wager": "$6,001",
+"right": false
+},
+{
+"name": "Deirdre",
+"response": "What is Madagascar",
+"wager": "$3,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6015,
+"season": 34,
+"ep": 200
+},
+"6014": {
+"show": 7784,
+"aired": "2018-06-14",
+"category": "CONSTELLATIONS",
+"clue": "This Zodiac constellation includes 2 lines (or strings) that terminate in a star called Alrescha, the knot",
+"answer": "Pisces",
+"players": [
+{
+"name": "Adam",
+"response": "What is Libra",
+"wager": "$8,599",
+"right": false
+},
+{
+"name": "Katherine",
+"response": "What is Sagittarius",
+"wager": "$6,401",
+"right": false
+},
+{
+"name": "Diana",
+"response": "What is Libra",
+"wager": "$9,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Diana] Unfortunately, the correct response is [*]. [*], the two fish.)",
+"note": "",
+"game_id": 6014,
+"season": 34,
+"ep": 199
+},
+"5998": {
+"show": 7777,
+"aired": "2018-06-05",
+"category": "FICTIONAL CHARACTERS",
+"clue": "He got a real N.Y. Times obit in 1975; it said he wore \"false mustaches to mask signs of age that offended his vanity\"",
+"answer": "Hercule Poirot",
+"players": [
+{
+"name": "Leslie",
+"response": "Who is Don Corleone",
+"wager": "$2,595",
+"right": false
+},
+{
+"name": "Megan",
+"response": "Who is The Monopoly",
+"wager": "$3,598",
+"right": false
+},
+{
+"name": "Joe",
+"response": "Who was Mark Twain",
+"wager": "$3,216",
+"right": false
+}
+],
+"comment": "(Alex: [To Megan] Who is... I can't make it out. What does it say?) (Megan: The Monopoly Man.) ... (Alex: [To Joe] No, the fictional character who got a real obituary in The New York Times was [*], just after Agatha Christie killed him off in one of her works.)",
+"note": "",
+"game_id": 5998,
+"season": 34,
+"ep": 192
+},
+"6003": {
+"show": 7776,
+"aired": "2018-06-04",
+"category": "AMERICAN QUOTES",
+"clue": "In a 1789 letter, Benjamin Franklin relates the durability of the new Constitution to these 2 things",
+"answer": "death & taxes",
+"players": [
+{
+"name": "Ian",
+"response": "What are the pillars of At",
+"wager": "$11,000",
+"right": false
+},
+{
+"name": "Tommy",
+"response": "What are education and a free press",
+"wager": "$11,999",
+"right": false
+},
+{
+"name": "Leslie",
+"response": "What is a rock and a fortress",
+"wager": "$12,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Ian] \"What are the pillars of...\"?) (Ian: Atlas?) ... (Alex: [To Leslie] But with Ben Franklin, he was talking about [*], the only two things that are certain.)",
+"note": "",
+"game_id": 6003,
+"season": 34,
+"ep": 191
 }
 }
