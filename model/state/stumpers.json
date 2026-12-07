@@ -12354,5 +12354,101 @@
 "game_id": 6110,
 "season": 35,
 "ep": 11
+},
+"6107": {
+"show": 7825,
+"aired": "2018-09-21",
+"category": "COLOR ETYMOLOGY",
+"clue": "This word for a gem & a shade of blue derives from the name of a Eurasian country from which gems came to Western Europe",
+"answer": "turquoise",
+"players": [
+{
+"name": "Dino",
+"response": "What is topaz",
+"wager": "$3,001",
+"right": false
+},
+{
+"name": "Kyle",
+"response": "What is Azure",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Rob",
+"response": "What is sapphire pruss",
+"wager": "$2,200",
+"right": false
+}
+],
+"comment": "(Alex: [To Rob] I can't make it out.) (Rob: I was trying to say Prussian, but that doesn't make sense either.) (Alex: No. The country was Turkey, and the gem and the color was [*].)",
+"note": "Kyle Jones game 8.",
+"game_id": 6107,
+"season": 35,
+"ep": 10
+},
+"6106": {
+"show": 7824,
+"aired": "2018-09-20",
+"category": "FOLKLORE",
+"clue": "In legend, he called all the animals together but only 12 came, including a rat & a dragon",
+"answer": "the Buddha",
+"players": [
+{
+"name": "Bucky",
+"response": "Who is Merlin",
+"wager": "$4,600",
+"right": false
+},
+{
+"name": "Amanda",
+"response": "Who is Confucius",
+"wager": "$401",
+"right": false
+},
+{
+"name": "Kyle",
+"response": "Who is Noah",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "",
+"note": "Kyle Jones game 7. Alex is clean-shaven.",
+"game_id": 6106,
+"season": 35,
+"ep": 9
+},
+"6099": {
+"show": 7819,
+"aired": "2018-09-13",
+"category": "BEFORE THEY WERE PRESIDENT",
+"clue": "On October 4, 1940, for the premiere of what's been called his most famous movie role, Ronald Reagan was in this city",
+"answer": "South Bend, Indiana",
+"players": [
+{
+"name": "Lauren",
+"response": "What is Indianapolis",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "Shawn",
+"response": "What Iwo Jima",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Kyle",
+"response": "What is Dallas",
+"wager": "$7,201",
+"right": false
+}
+],
+"comment": "(Alex: His most famous movie role was as a football player.) ... (Alex: [To Kyle] The role was that of George Gipp, a football player for Notre Dame. The premiere was held in [*], where Notre Dame is located.)",
+"note": "Kyle Jones game 2.",
+"game_id": 6099,
+"season": 35,
+"ep": 4
 }
 }
