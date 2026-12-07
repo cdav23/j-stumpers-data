@@ -13378,5 +13378,101 @@
 "game_id": 5891,
 "season": 34,
 "ep": 97
+},
+"5879": {
+"show": 7673,
+"aired": "2018-01-10",
+"category": "SENATORS",
+"clue": "The last names of these 2 current senators, one from Virginia & one from Massachusetts, are anagrams of each other",
+"answer": "Elizabeth Warren & Mark Warner",
+"players": [
+{
+"name": "Lindsay",
+"response": "Who are Warren and",
+"wager": "$4,399",
+"right": false
+},
+{
+"name": "Flora",
+"response": "Who are [a letter crossed out] Warren V",
+"wager": "$4,300",
+"right": false
+},
+{
+"name": "Gilbert",
+"response": "Who are Kerry Aiken + Kaine",
+"wager": "$2,801",
+"right": false
+}
+],
+"comment": "(Alex: Ah, this is, uh... this is a tough one, I think.) ... (Alex: [To Lindsay] You came up with one of them--[*]. The other one escaped you.)",
+"note": "Gilbert Collins game 1.",
+"game_id": 5879,
+"season": 34,
+"ep": 88
+},
+"5871": {
+"show": 7667,
+"aired": "2018-01-02",
+"category": "NOVELISTS",
+"clue": "A 2015 BBC list of the 25 greatest British novels included 12 by women, 3 of them by this woman who died in 1941",
+"answer": "Virginia Woolf",
+"players": [
+{
+"name": "Olev",
+"response": "Who is Doris Lessing",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Saralee",
+"response": "Who was U",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Nick",
+"response": "Who was Wharton",
+"wager": "$8,601",
+"right": false
+}
+],
+"comment": "(Alex: This was a tough one, but I hope you weren't afraid of dealing with it.) ... (Nick: [To Alex] Your lead-in was a little bit of a clue, I think.) (Alex: Yeah. Who's afraid of [*]?)",
+"note": "",
+"game_id": 5871,
+"season": 34,
+"ep": 82
+},
+"5869": {
+"show": 7665,
+"aired": "2017-12-29",
+"category": "BROADWAY",
+"clue": "Following a show's success in 2011, this group began advertising, \"You've seen the play... now read the book\"",
+"answer": "the Church of Jesus Christ of Latter-day Saints",
+"players": [
+{
+"name": "Gwynedd",
+"response": "Who is the church of Jesus Christ + Latter-Day Saints",
+"wager": "$599",
+"right": false
+},
+{
+"name": "Henry",
+"response": "Who is Queen",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Travis",
+"response": "Who is the Authors [illegible]",
+"wager": "$11,201",
+"right": false
+}
+],
+"comment": "(Alex: [To Travis] What did you put down?) (Travis: What is the Authors Guild?) ... (Alex: The clue referred to The Book of Mormon.)",
+"note": "WE ASKED: Stan Lee.",
+"game_id": 5869,
+"season": 34,
+"ep": 80
 }
 }
