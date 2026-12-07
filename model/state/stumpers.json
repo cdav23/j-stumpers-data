@@ -12962,5 +12962,133 @@
 "game_id": 5973,
 "season": 34,
 "ep": 171
+},
+"5971": {
+"show": 7754,
+"aired": "2018-05-03",
+"category": "FILM & WAR",
+"clue": "The New York premiere of this film was on Thanksgiving, 15 days after the liberation of its title place",
+"answer": "Casablanca",
+"players": [
+{
+"name": "Kurt",
+"response": "What Dunkirk",
+"wager": "$604",
+"right": false
+},
+{
+"name": "Melissa",
+"response": "What is Paris",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Josh",
+"response": "(blank)",
+"wager": "$515",
+"right": false
+}
+],
+"comment": "(Alex: Often considered to be one of the top 20 films of all time.)",
+"note": "Josh Hill game 2.",
+"game_id": 5971,
+"season": 34,
+"ep": 169
+},
+"5970": {
+"show": 7753,
+"aired": "2018-05-02",
+"category": "19th CENTURY AMERICANS",
+"clue": "On July 10, 1804 he wrote a letter of goodbye, just in case, to \"my dearest Theodosia\"; he lived until 1836",
+"answer": "Aaron Burr",
+"players": [
+{
+"name": "Laura",
+"response": "(blank)",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Geoff",
+"response": "Who is Lewis",
+"wager": "$15,000",
+"right": false
+},
+{
+"name": "Josh",
+"response": "Who is Lewis",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Josh] No, the clue referred to that great duel between Alexander Hamilton and the correct response, [*].)",
+"note": "Josh Hill game 1.",
+"game_id": 5970,
+"season": 34,
+"ep": 168
+},
+"5969": {
+"show": 7752,
+"aired": "2018-05-01",
+"category": "FASHION BRANDS",
+"clue": "Translated from Roman numerals, \"55\" appears in luggage & watch product names from a company founded by this man",
+"answer": "Louis Vuitton",
+"players": [
+{
+"name": "Jan",
+"response": "Who is Versace",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Geoff",
+"response": "Who is Versace",
+"wager": "$6,001",
+"right": false
+},
+{
+"name": "Osman",
+"response": "Who is Verscace Versace",
+"wager": "$9,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Osman] [*]. LV. LV for 55.)",
+"note": "",
+"game_id": 5969,
+"season": 34,
+"ep": 167
+},
+"5961": {
+"show": 7744,
+"aired": "2018-04-19",
+"category": "U.S. HISTORIC SITES",
+"clue": "Its official seal includes the year 1864 for when it was established, a folded flag & a scroll inscribed \"our most sacred shrine\"",
+"answer": "Arlington National Cemetery",
+"players": [
+{
+"name": "Hannah",
+"response": "What is the Lincoln Memorial",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "William",
+"response": "What is the Gettysburg memorial",
+"wager": "$16,600",
+"right": false
+},
+{
+"name": "Dhruv",
+"response": "What is Gettysburg",
+"wager": "$9,000",
+"right": false
+}
+],
+"comment": "",
+"note": "2018 College Championship final game 1.",
+"game_id": 5961,
+"season": 34,
+"ep": 159
 }
 }
