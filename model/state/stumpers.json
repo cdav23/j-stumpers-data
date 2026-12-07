@@ -11326,5 +11326,197 @@
 "game_id": 6410,
 "season": 36,
 "ep": 1
+},
+"6389": {
+"show": 8045,
+"aired": "2019-07-26",
+"category": "HISTORIC SHIPS",
+"clue": "215 passengers were rescued when it sank in July 1918, about 500 fewer than it had rescued 6 years earlier",
+"answer": "the Carpathia",
+"players": [
+{
+"name": "Maggie",
+"response": "What is the Doria Gay",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Michael",
+"response": "What is the Lusitania",
+"wager": "$3,198",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What is the Britannia",
+"wager": "$3,200",
+"right": false
+}
+],
+"comment": "(Alex: What big disaster occurred in 1912? The sinking of the Titanic. What was the name of the ship that was the first to help rescue?) [Michael's response was revealed first.] ... (Alex: We go to Maggie now. She was tied with you. What was her response? The Doria Gray. You said Doria Gay, or Goy.) (Maggie: [Shrugs] I was writing fast. It should be--) (Alex: It was--it's a--it's a non-Jewish ship.) [Huge laughter]",
+"note": "Jason Zuffranieri game 6. Last game of Season 35.",
+"game_id": 6389,
+"season": 35,
+"ep": 230
+},
+"6388": {
+"show": 8044,
+"aired": "2019-07-25",
+"category": "1970s ALBUM REVIEWS",
+"clue": "Rolling Stone said this 1976 album had \"the best & worst tendencies of L.A.-situated rock\" & was an \"unflattering portrait of the milieu\"",
+"answer": "Hotel California",
+"players": [
+{
+"name": "Shari",
+"response": "(blank)",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Eric",
+"response": "What is Rumors",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What is Exile on Main Street",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "(Alex: Wake up, wake up and get this.) ... (Alex: [To Jason] No, The Eagles. [*].)",
+"note": "Jason Zuffranieri game 5.",
+"game_id": 6388,
+"season": 35,
+"ep": 229
+},
+"6381": {
+"show": 8041,
+"aired": "2019-07-22",
+"category": "LANDMARKS",
+"clue": "David Livingstone wrote of this discovery of his, \"Scenes so lovely must have been gazed upon by angels in their flight\"",
+"answer": "Victoria Falls",
+"players": [
+{
+"name": "Cristina",
+"response": "What is Timbuktu",
+"wager": "$6,789",
+"right": false
+},
+{
+"name": "James",
+"response": "What is Kilimanjaro",
+"wager": "$17,990",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What is the source of the Nile",
+"wager": "$9,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Jason] He was the first European to see [*].)",
+"note": "Jason Zuffranieri game 2.",
+"game_id": 6381,
+"season": 35,
+"ep": 226
+},
+"6364": {
+"show": 8032,
+"aired": "2019-07-09",
+"category": "ANCIENT TIMES",
+"clue": "In 1955 King Paul of Greece unveiled a statue of this hero near the cliffs where he died in the 5th century B.C.",
+"answer": "Leonidas",
+"players": [
+{
+"name": "Hannah",
+"response": "Who is Agamemmnon",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Kevin",
+"response": "Who was Achilles",
+"wager": "$5,201",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "Who is Achilles",
+"wager": "$7,201",
+"right": false
+}
+],
+"comment": "(Alex: You had to think of the right battle--the famous battle at Thermopylae.)",
+"note": "Ryan Bilger game 4.",
+"game_id": 6364,
+"season": 35,
+"ep": 217
+},
+"6350": {
+"show": 8028,
+"aired": "2019-07-03",
+"category": "MYTHOLOGY",
+"clue": "In Homer there's only one of these, from the Greek for \"terrible\"; later they became 3 scary sisters",
+"answer": "the Gorgons",
+"players": [
+{
+"name": "Cathy",
+"response": "Who are the Muses",
+"wager": "$2,400",
+"right": false
+},
+{
+"name": "Dan",
+"response": "Who were witches",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Charlie",
+"response": "Who are the Furies",
+"wager": "$1,800",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6350,
+"season": 35,
+"ep": 213
+},
+"6347": {
+"show": 8026,
+"aired": "2019-07-01",
+"category": "ON THE MAP",
+"clue": "9-letter name for an area of 10 million square miles--4/5 the size of Africa--but only about 120,000 square miles of it is dry land",
+"answer": "Polynesia",
+"players": [
+{
+"name": "Debbie",
+"response": "What is Patagonia",
+"wager": "$11,800",
+"right": false
+},
+{
+"name": "E.J.",
+"response": "What is Antarctica",
+"wager": "$13,000",
+"right": false
+},
+{
+"name": "Josh",
+"response": "What is GreenLand",
+"wager": "$8,901",
+"right": false
+}
+],
+"comment": "(Alex: [To Josh] No, 10 million square miles. A big expanse, almost all of it water. A little bit of land. And it's called [*].)",
+"note": "",
+"game_id": 6347,
+"season": 35,
+"ep": 211
 }
 }
