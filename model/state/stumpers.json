@@ -11614,5 +11614,101 @@
 "game_id": 6281,
 "season": 35,
 "ep": 173
+},
+"6252": {
+"show": 7960,
+"aired": "2019-03-29",
+"category": "CHILDREN'S BOOKS",
+"clue": "This 1883 classic ends with the words \"A well-behaved little boy!\"",
+"answer": "Pinocchio",
+"players": [
+{
+"name": "Natasha",
+"response": "What is Peter Pan",
+"wager": "$7,400",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is Little Lord Fauntleroy",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "Steven",
+"response": "What is The Velveteen Rabbit",
+"wager": "$10,801",
+"right": false
+}
+],
+"comment": "(Alex: He wasn't always well-behaved. Told a lot of lies.) ... (Alex: [To Steven] No, he told a lot of lies. Made his nose grow. But then at the end, he became a real boy and was happy to be a good boy. [*] is the correct response.)",
+"note": "Steven Grade game 3.",
+"game_id": 6252,
+"season": 35,
+"ep": 145
+},
+"6249": {
+"show": 7957,
+"aired": "2019-03-26",
+"category": "19th CENTURY AMERICANS",
+"clue": "Though he became a Cabinet secretary & chief justice, once he wanted to change his name because of its \"awkward, fishy\" sound",
+"answer": "Salmon Chase",
+"players": [
+{
+"name": "Dave",
+"response": "Who is Mackeral",
+"wager": "$7,600",
+"right": false
+},
+{
+"name": "John",
+"response": "Who is Warren",
+"wager": "$5,100",
+"right": false
+},
+{
+"name": "Emma",
+"response": "Who is Seward",
+"wager": "$1,800",
+"right": false
+}
+],
+"comment": "(Alex: He served in Lincoln's Cabinet.)",
+"note": "",
+"game_id": 6249,
+"season": 35,
+"ep": 142
+},
+"6247": {
+"show": 7955,
+"aired": "2019-03-22",
+"category": "HOLIDAYS & OBSERVANCES",
+"clue": "This day created in the U.S. in 1872 is observed in Florida & Louisiana in January, but Maine & Alaska hold it in May",
+"answer": "Arbor Day",
+"players": [
+{
+"name": "Dave",
+"response": "What is statehood day",
+"wager": "$4,600",
+"right": false
+},
+{
+"name": "Jeff",
+"response": "What is Earth Day",
+"wager": "$9,800",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "(blank)",
+"wager": "$9,800",
+"right": false
+}
+],
+"comment": "(Alex: [To Jonathan] It varies because of the growing season. We're talking about [*].)",
+"note": "",
+"game_id": 6247,
+"season": 35,
+"ep": 140
 }
 }
