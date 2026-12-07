@@ -13122,5 +13122,133 @@
 "game_id": 5936,
 "season": 34,
 "ep": 135
+},
+"5922": {
+"show": 7709,
+"aired": "2018-03-01",
+"category": "EUROPEAN ISLANDS",
+"clue": "Once known as the Norman Isles, per the British government this group is \"not part of the U.K.\" & has \"never been colonies\"",
+"answer": "the Channel Islands",
+"players": [
+{
+"name": "Scott",
+"response": "What are the Canary Islands",
+"wager": "$3,995",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What are the Faroe Islands",
+"wager": "$4,801",
+"right": false
+},
+{
+"name": "Laura",
+"response": "What the Shetland Islands",
+"wager": "$8,201",
+"right": false
+}
+],
+"comment": "(Alex: [To Laura] The correct response is, \"What are [*]?\" Guernsey, Jersey and those.)",
+"note": "First regular-play game to end in a Tiebreaker Round.",
+"game_id": 5922,
+"season": 34,
+"ep": 124
+},
+"5916": {
+"show": 7705,
+"aired": "2018-02-23",
+"category": "MODERN WORDS",
+"clue": "In 1994 Wired magazine described this 4-letter word as an idea leaping \"from mind to mind... as viruses leap from body to body\"",
+"answer": "a meme",
+"players": [
+{
+"name": "Mary",
+"response": "What is I",
+"wager": "$6,101",
+"right": false
+},
+{
+"name": "Kate",
+"response": "What is cool",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Alan",
+"response": "What is yike",
+"wager": "$8,246",
+"right": false
+}
+],
+"comment": "(Alex: And this 4-letter word is very, very much in the news these days.)",
+"note": "",
+"game_id": 5916,
+"season": 34,
+"ep": 120
+},
+"5914": {
+"show": 7704,
+"aired": "2018-02-22",
+"category": "ACTRESSES",
+"clue": "Already an Emmy winner, in 2017 she won an Oscar for the same role that had won her a Tony",
+"answer": "Viola Davis",
+"players": [
+{
+"name": "Rob",
+"response": "Who is Boy this was fun! :-)",
+"wager": "$4,199",
+"right": false
+},
+{
+"name": "Catherine",
+"response": "(blank)",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Alan",
+"response": "Who is my mom",
+"wager": "$999",
+"right": false
+}
+],
+"comment": "(Alex: [To Alan] I bet you you produced this play. The play was Fences.)",
+"note": "Rob Worman game 7.",
+"game_id": 5914,
+"season": 34,
+"ep": 119
+},
+"5918": {
+"show": 7699,
+"aired": "2018-02-15",
+"category": "MEDIEVAL ASIA",
+"clue": "Though it means \"one who serves\", in medieval Japan it was a property holder who received rent from serfs",
+"answer": "samurai",
+"players": [
+{
+"name": "Matt",
+"response": "What is a daimyo",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Shawn",
+"response": "Who is shogun",
+"wager": "$9,500",
+"right": false
+},
+{
+"name": "Rob",
+"response": "Who is a geish",
+"wager": "$11,201",
+"right": false
+}
+],
+"comment": "",
+"note": "Rob Worman game 2.",
+"game_id": 5918,
+"season": 34,
+"ep": 114
 }
 }
