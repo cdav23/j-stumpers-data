@@ -12802,5 +12802,165 @@
 "game_id": 6003,
 "season": 34,
 "ep": 191
+},
+"5994": {
+"show": 7774,
+"aired": "2018-05-31",
+"category": "CURRENCY",
+"clue": "20-euro notes available in 2015 fittingly feature this mythological mother to some of Zeus' kids",
+"answer": "Europa",
+"players": [
+{
+"name": "Maryanne",
+"response": "Who is Gaia Hera",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Jeffrey",
+"response": "Who is Demeter",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "Skyler",
+"response": "Who is Hera",
+"wager": "$10,001",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5994,
+"season": 34,
+"ep": 189
+},
+"5984": {
+"show": 7767,
+"aired": "2018-05-22",
+"category": "FAMOUS RUSSIANS",
+"clue": "In November 1836 this writer got a letter naming him to the Most Serene Order of Cuckolds; in February 1837 he was dead",
+"answer": "Alexander Pushkin",
+"players": [
+{
+"name": "Andrew",
+"response": "Who is Tolstoy",
+"wager": "$11,400",
+"right": false
+},
+{
+"name": "Hermine",
+"response": "Who is Dosteevsky",
+"wager": "$8,201",
+"right": false
+},
+{
+"name": "Josh",
+"response": "Who was Tolstoy",
+"wager": "$7,206",
+"right": false
+}
+],
+"comment": "(Alex: [To Josh] No, the correct response is [*]. Pushkin. He was--he was killed in a duel fighting for his wife's honor.)",
+"note": "Josh Hill game 5.",
+"game_id": 5984,
+"season": 34,
+"ep": 182
+},
+"5982": {
+"show": 7764,
+"aired": "2018-05-17",
+"category": "SCHOOL SUPPLY WORDS",
+"clue": "Adding \"P\" to a word for a chronic back condition gets you this synonym for graphite or pencil lead",
+"answer": "plumbago",
+"players": [
+{
+"name": "Steve",
+"response": "What is Pache",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Claire",
+"response": "What pscoliosis",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Larry",
+"response": "What is pain",
+"wager": "$6,601",
+"right": false
+}
+],
+"comment": "(Alex: [To Larry] I suffered from this many years ago--lumbago. And if you add the \"P\" to it, you come up with [*].)",
+"note": "2018 Teachers Tournament final game 1.",
+"game_id": 5982,
+"season": 34,
+"ep": 179
+},
+"5978": {
+"show": 7761,
+"aired": "2018-05-14",
+"category": "CITIES IN LITERATURE",
+"clue": "In \"Gone With the Wind\", Rhett Butler says this city named for a monarch \"is the South, only intensified\"",
+"answer": "Charleston",
+"players": [
+{
+"name": "Scott",
+"response": "What is Charlottesville",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Erika",
+"response": "What is Atlanta Savanna",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Steve",
+"response": "What is Atlanta Charlotte",
+"wager": "$10,301",
+"right": false
+}
+],
+"comment": "",
+"note": "2018 Teachers Tournament semifinal game 1.",
+"game_id": 5978,
+"season": 34,
+"ep": 176
+},
+"5973": {
+"show": 7756,
+"aired": "2018-05-07",
+"category": "U.S. CITIES",
+"clue": "This city, also the title of a film that won 2 Oscars, was named for a businessman known for 19th c. transportation",
+"answer": "Fargo",
+"players": [
+{
+"name": "Lee",
+"response": "What is San Francisco",
+"wager": "$5,200",
+"right": false
+},
+{
+"name": "Claire",
+"response": "What is San Antonio",
+"wager": "$600",
+"right": false
+},
+{
+"name": "Larry",
+"response": "What is KC",
+"wager": "$2,500",
+"right": false
+}
+],
+"comment": "(Alex: [To Larry] No, [*]. Wells. If I had given you Henry Wells' name, you'd have gotten [*], I'm sure.)",
+"note": "2018 Teachers Tournament quarterfinal game 1.",
+"game_id": 5973,
+"season": 34,
+"ep": 171
 }
 }
