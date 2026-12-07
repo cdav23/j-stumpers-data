@@ -13474,5 +13474,101 @@
 "game_id": 5869,
 "season": 34,
 "ep": 80
+},
+"5854": {
+"show": 7652,
+"aired": "2017-12-12",
+"category": "FRENCH CITIES",
+"clue": "The name of this city in the Département du Nord comes from the Flemish for \"church of the dunes\"",
+"answer": "Dunkirk",
+"players": [
+{
+"name": "Sarah",
+"response": "What is [illegible]",
+"wager": "$1,999",
+"right": false
+},
+{
+"name": "Ian",
+"response": "What is Bordeaux",
+"wager": "$7,599",
+"right": false
+},
+{
+"name": "LaKedra",
+"response": "What is Normandy",
+"wager": "$7,601",
+"right": false
+}
+],
+"comment": "(Alex: [To LaKedra] Comes from the Flemish for \"church\". The Flemish for church is kerk.)",
+"note": "",
+"game_id": 5854,
+"season": 34,
+"ep": 67
+},
+"5849": {
+"show": 7647,
+"aired": "2017-12-05",
+"category": "19th CENTURY EUROPE",
+"clue": "This 1814-1815 gathering of leaders prompted Beethoven to compose the cantata \"The Glorious Moment\"",
+"answer": "the Congress of Vienna",
+"players": [
+{
+"name": "Kimberly",
+"response": "What is the coronation",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Matthias",
+"response": "What is the Council of N",
+"wager": "$5,800",
+"right": false
+},
+{
+"name": "Kyle",
+"response": "What is the College of Cardinals",
+"wager": "$201",
+"right": false
+}
+],
+"comment": "(Alex: [To Matthias] Going for the council of what?) (Matthias: Nicaea.) ... (Alex: [To Kyle] Remember, 1814, 1815, just after the defeat of Napoleon. Napoleon's off to Elba. This was [*].)",
+"note": "",
+"game_id": 5849,
+"season": 34,
+"ep": 62
+},
+"5844": {
+"show": 7643,
+"aired": "2017-11-29",
+"category": "FAMILIAR PHRASES",
+"clue": "In the 1870s this phrase meant a hairdo, using a British word for bangs; now it's an extreme group on the edge of a cause",
+"answer": "a lunatic fringe",
+"players": [
+{
+"name": "Shawn",
+"response": "What is a radical",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Missy",
+"response": "What is a fringe element",
+"wager": "$5,801",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is end of your rope",
+"wager": "$5,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5844,
+"season": 34,
+"ep": 58
 }
 }
