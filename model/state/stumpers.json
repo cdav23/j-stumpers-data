@@ -11550,5 +11550,69 @@
 "game_id": 6338,
 "season": 35,
 "ep": 207
+},
+"6284": {
+"show": 7991,
+"aired": "2019-05-13",
+"category": "AMERICANA",
+"clue": "John & Priscilla Alden lie in the USA's oldest maintained cemetery, which like a poem about the couple, is named for this person",
+"answer": "Myles Standish",
+"players": [
+{
+"name": "Joe",
+"response": "Who is Poe",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "Trevor",
+"response": "Who is Arlington",
+"wager": "$10,500",
+"right": false
+},
+{
+"name": "Sara",
+"response": "Who is Mary",
+"wager": "$6,801",
+"right": false
+}
+],
+"comment": "(Alex: [To Sara] The poem is \"The Courtship of [*]\".)",
+"note": "2019 Teachers Tournament semifinal game 1.",
+"game_id": 6284,
+"season": 35,
+"ep": 176
+},
+"6281": {
+"show": 7988,
+"aired": "2019-05-08",
+"category": "WORDS FROM THE COMICS",
+"clue": "Used to describe secrecy during WWII, this 2-word term had its psychological meaning popularized by Charles Schulz",
+"answer": "security blanket",
+"players": [
+{
+"name": "Vicki",
+"response": "What is brain wash",
+"wager": "$3,800",
+"right": false
+},
+{
+"name": "Alexandra",
+"response": "What is secret agent",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Francois",
+"response": "What is warm puppy",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: [After reading the clue] Alexa, play the Jeopardy! think music.) (Alexa: Okay.) ... (Alex: [To Francois] What does Linus have?) (Francois: [*].)",
+"note": "2019 Teachers Tournament quarterfinal game 3.",
+"game_id": 6281,
+"season": 35,
+"ep": 173
 }
 }
