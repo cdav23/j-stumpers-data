@@ -12450,5 +12450,133 @@
 "game_id": 6099,
 "season": 35,
 "ep": 4
+},
+"6079": {
+"show": 7815,
+"aired": "2018-07-27",
+"category": "AMERICAN HISTORY",
+"clue": "The last survivor of this battle that started a war died in 1854 & more men marched at his funeral than fought with him",
+"answer": "the Battle of Lexington",
+"players": [
+{
+"name": "Karla",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Rick",
+"response": "What is Bunker Hill",
+"wager": "$801",
+"right": false
+},
+{
+"name": "Jerry",
+"response": "What is Fort Sumter",
+"wager": "$16,801",
+"right": false
+}
+],
+"comment": "",
+"note": "Last game of Season 34.",
+"game_id": 6079,
+"season": 34,
+"ep": 230
+},
+"6046": {
+"show": 7802,
+"aired": "2018-07-10",
+"category": "AGRICULTURE",
+"clue": "Turkey is the world's largest producer of these fruits; its town of Cerasus was famous for them",
+"answer": "cherries",
+"players": [
+{
+"name": "Doug",
+"response": "What are dates",
+"wager": "$3,800",
+"right": false
+},
+{
+"name": "Wes",
+"response": "What are figs",
+"wager": "$805",
+"right": false
+},
+{
+"name": "Becky",
+"response": "What are dates",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Becky] Cerasus. Cerise.)",
+"note": "",
+"game_id": 6046,
+"season": 34,
+"ep": 217
+},
+"6044": {
+"show": 7801,
+"aired": "2018-07-09",
+"category": "PRESIDENTS",
+"clue": "Of the presidents who served more than 4 years, but less than 2 full terms, he served the longest: 7 years, 9 months, 8 days",
+"answer": "Harry Truman",
+"players": [
+{
+"name": "Ray",
+"response": "Who was James Garfield",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Wes",
+"response": "Who is teddy Roosevelt",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Lauren",
+"response": "Who is Nixon",
+"wager": "$13,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Lauren] Shortly into his fourth term, FDR died. And [*] is the one who served the longest without two full terms.)",
+"note": "",
+"game_id": 6044,
+"season": 34,
+"ep": 216
+},
+"6037": {
+"show": 7797,
+"aired": "2018-07-03",
+"category": "THE EUROPEAN UNION",
+"clue": "Like UNESCO, the EU has heritage sites; 2 of the first 4, a WWII internment camp & a Peace Palace, were in this occupied country",
+"answer": "the Netherlands",
+"players": [
+{
+"name": "Dave",
+"response": "What is Austria",
+"wager": "$1,993",
+"right": false
+},
+{
+"name": "Suzanne",
+"response": "What is France",
+"wager": "$4,001",
+"right": false
+},
+{
+"name": "Jim",
+"response": "What is Poland Switzerland",
+"wager": "$10,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Jim] The Peace Palace at The Hague.)",
+"note": "",
+"game_id": 6037,
+"season": 34,
+"ep": 212
 }
 }
