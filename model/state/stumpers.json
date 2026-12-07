@@ -11902,5 +11902,69 @@
 "game_id": 6218,
 "season": 35,
 "ep": 113
+},
+"6211": {
+"show": 7922,
+"aired": "2019-02-05",
+"category": "THE 19th CENTURY",
+"clue": "In his autobiography, Buffalo Bill Cody remembered this venture as \"a relay race against time\"",
+"answer": "the Pony Express",
+"players": [
+{
+"name": "Jade",
+"response": "What is gunfight at OK Corral",
+"wager": "$4,599",
+"right": false
+},
+{
+"name": "John",
+"response": "What is the Ideterod",
+"wager": "$12,600",
+"right": false
+},
+{
+"name": "Will",
+"response": "What is the transcontinental railroad",
+"wager": "$5,801",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6211,
+"season": 35,
+"ep": 107
+},
+"6196": {
+"show": 7910,
+"aired": "2019-01-18",
+"category": "TV PERSONALITIES",
+"clue": "In 2000 this man was the host of a No. 1 rated network show & a No. 2 rated syndicated talk show",
+"answer": "Regis Philbin",
+"players": [
+{
+"name": "Megan",
+"response": "Who is Gera Dr. Phil",
+"wager": "$5,700",
+"right": false
+},
+{
+"name": "David",
+"response": "Who is Larry King",
+"wager": "$3,401",
+"right": false
+},
+{
+"name": "John",
+"response": "Who is Ryan Seacrest",
+"wager": "$600",
+"right": false
+}
+],
+"comment": "(Alex: A lot of possibilities for this Final, but this TV personality was a guest on Celebrity Jeopardy! on a few occasions.) ... (Alex: And of course, the two programs--Who Wants To Be a Millionaire on the network and Live! with Regis in syndication.)",
+"note": "",
+"game_id": 6196,
+"season": 35,
+"ep": 95
 }
 }
