@@ -13250,5 +13250,133 @@
 "game_id": 5918,
 "season": 34,
 "ep": 114
+},
+"5902": {
+"show": 7692,
+"aired": "2018-02-06",
+"category": "PHILOSOPHY",
+"clue": "Despite the title, in this Plato work, Socrates says, \"I shall never alter my ways, not even if I have to die many times\"",
+"answer": "the Apologia or Apology",
+"players": [
+{
+"name": "Nabila",
+"response": "What is Republic",
+"wager": "$7,001",
+"right": false
+},
+{
+"name": "Quin",
+"response": "(blank)",
+"wager": "$5,401",
+"right": false
+},
+{
+"name": "Sean",
+"response": "What is the cave",
+"wager": "$5,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5902,
+"season": 34,
+"ep": 107
+},
+"5901": {
+"show": 7691,
+"aired": "2018-02-05",
+"category": "CABLE TV HISTORY",
+"clue": "\"You need us... for everything you do\" was a slogan used by this channel, one of the first to customize content by location",
+"answer": "The Weather Channel",
+"players": [
+{
+"name": "Jenny",
+"response": "What is Univisio",
+"wager": "$111",
+"right": false
+},
+{
+"name": "Lorie",
+"response": "What is the History",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Sean",
+"response": "What is QVC",
+"wager": "$2,400",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5901,
+"season": 34,
+"ep": 106
+},
+"5893": {
+"show": 7684,
+"aired": "2018-01-25",
+"category": "19th CENTURY EUROPEANS",
+"clue": "In an 1889 letter to his brother, he wrote, “I wouldn’t exactly have chosen madness if there had been a choice”",
+"answer": "Vincent van Gogh",
+"players": [
+{
+"name": "Jeff",
+"response": "Who",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Rachel",
+"response": "Who is Dostoevsky",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Rosie",
+"response": "Who is Nietzsche",
+"wager": "$7,801",
+"right": false
+}
+],
+"comment": "",
+"note": "Rachel Lindgren game 5.",
+"game_id": 5893,
+"season": 34,
+"ep": 99
+},
+"5891": {
+"show": 7682,
+"aired": "2018-01-23",
+"category": "LITERARY BROTHERS",
+"clue": "This character first appeared in \"The Adventure of the Greek Interpreter\", an 1893 story in London's Strand Magazine",
+"answer": "Mycroft Holmes",
+"players": [
+{
+"name": "Alex",
+"response": "Who is Karumoz",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Katie",
+"response": "Who is Sherlock Holmes",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Rachel",
+"response": "Who is Luigi",
+"wager": "$1,601",
+"right": false
+}
+],
+"comment": "(Alex Trebek: [To Katie] You're on the right track.) ... (Alex Trebek: [To Rachel] The character that was introduced was Sherlock's brother, [*].)",
+"note": "Rachel Lindgren game 3.",
+"game_id": 5891,
+"season": 34,
+"ep": 97
 }
 }
