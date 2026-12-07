@@ -13730,5 +13730,37 @@
 "game_id": 5809,
 "season": 34,
 "ep": 32
+},
+"5802": {
+"show": 7612,
+"aired": "2017-10-17",
+"category": "ASIAN GEOGRAPHY",
+"clue": "It's the only country that borders both the Caspian Sea & the Persian Gulf",
+"answer": "Iran",
+"players": [
+{
+"name": "Manny!!",
+"response": "What is Iraq",
+"wager": "$999",
+"right": false
+},
+{
+"name": "Carlos",
+"response": "What is Azerbaijan",
+"wager": "$12,300",
+"right": false
+},
+{
+"name": "Fran",
+"response": "What is Tibet",
+"wager": "$12,300",
+"right": false
+}
+],
+"comment": "(Alex: And Manny, congratulations! You win the game with a dollar. The smallest win in many, many, many years, and you now have a 3-day total of $42,799.) (Manny: [As Alex announces his total winnings] Whoops!) (Alex: Whoops, indeed.)",
+"note": "Manny Abell wins with $1.",
+"game_id": 5802,
+"season": 34,
+"ep": 27
 }
 }
