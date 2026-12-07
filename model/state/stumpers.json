@@ -11518,5 +11518,37 @@
 "game_id": 6347,
 "season": 35,
 "ep": 211
+},
+"6338": {
+"show": 8022,
+"aired": "2019-06-25",
+"category": "OTHER NATIONS' PRESIDENTS",
+"clue": "This nation's 1st 8 presidents were all born in the U.S.; the 1st local-born president came in 1884, 37 years after independence",
+"answer": "Liberia",
+"players": [
+{
+"name": "Eesha",
+"response": "What is Canada",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Shriya",
+"response": "What is Canada",
+"wager": "$10,400",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What is Mexico",
+"wager": "$9,601",
+"right": false
+}
+],
+"comment": "(Alex: [To Ryan] No, the correct response--\"What is [*]?\" In Africa, founded by former slaves.)",
+"note": "2019 Teen Tournament semifinal game 2.",
+"game_id": 6338,
+"season": 35,
+"ep": 207
 }
 }
