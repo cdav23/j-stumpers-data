@@ -12098,5 +12098,133 @@
 "game_id": 6175,
 "season": 35,
 "ep": 74
+},
+"6161": {
+"show": 7875,
+"aired": "2018-11-30",
+"category": "THE OLD WEST",
+"clue": "On October 27, 1881 this town's local newspaper reported on \"a day when blood flowed as water\"",
+"answer": "Tombstone, Arizona",
+"players": [
+{
+"name": "Adriana",
+"response": "(blank)",
+"wager": "$3,201",
+"right": false
+},
+{
+"name": "Ben",
+"response": "What is Dodge City",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Elizabeth",
+"response": "What is Dodge City",
+"wager": "$9,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Elizabeth] The battle at the O.K. Corral in [*].)",
+"note": "",
+"game_id": 6161,
+"season": 35,
+"ep": 60
+},
+"6160": {
+"show": 7874,
+"aired": "2018-11-29",
+"category": "CATHOLICISM",
+"clue": "A liturgical year begins on the first Sunday of Advent, which is the Sunday closest to the feast day of this \"first apostle\"",
+"answer": "St. Andrew",
+"players": [
+{
+"name": "Chris",
+"response": "Who is Paul",
+"wager": "$11,198",
+"right": false
+},
+{
+"name": "Adriana",
+"response": "Who is Peter",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Phil",
+"response": "Who is Peter",
+"wager": "$10,401",
+"right": false
+}
+],
+"comment": "(Alex: His feast day is tomorrow, and Advent begins Sunday.)",
+"note": "",
+"game_id": 6160,
+"season": 35,
+"ep": 59
+},
+"6158": {
+"show": 7872,
+"aired": "2018-11-27",
+"category": "ACTRESSES",
+"clue": "In 1997 she became the first to win an Oscar for a film directed by her husband; her brother-in-law produced the film",
+"answer": "Frances McDormand",
+"players": [
+{
+"name": "Myra",
+"response": "Who is Julia Roberts",
+"wager": "$2,800",
+"right": false
+},
+{
+"name": "Carol",
+"response": "Who is Angelina Jolie",
+"wager": "$3,500",
+"right": false
+},
+{
+"name": "Dylan",
+"response": "Who Coppola",
+"wager": "$1,201",
+"right": false
+}
+],
+"comment": "(Alex: The film, by the way, was called Fargo.) ... (Alex: [To Dylan] The film was produced by the Coen brothers.)",
+"note": "",
+"game_id": 6158,
+"season": 35,
+"ep": 57
+},
+"6151": {
+"show": 7867,
+"aired": "2018-11-20",
+"category": "AMERICANA",
+"clue": "It's the official fruit of the District of Columbia",
+"answer": "cherry",
+"players": [
+{
+"name": "Emma",
+"response": "What is... That was fun",
+"wager": "$6,800",
+"right": false
+},
+{
+"name": "Maya",
+"response": "What is an apple",
+"wager": "$7,800",
+"right": false
+},
+{
+"name": "Claire",
+"response": "What is the apple",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: [To Claire] Think of George Washington and the [*] tree, or the annual [*] blossom festival.",
+"note": "2018 Teen Tournament final game 2.",
+"game_id": 6151,
+"season": 35,
+"ep": 52
 }
 }
