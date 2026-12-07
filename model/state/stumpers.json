@@ -13762,5 +13762,69 @@
 "game_id": 5802,
 "season": 34,
 "ep": 27
+},
+"5781": {
+"show": 7591,
+"aired": "2017-09-18",
+"category": "THE OLD TESTAMENT",
+"clue": "Consisting of 21 verses, the book of this minor prophet, whose name means \"servant of God\", is the shortest",
+"answer": "Obadiah",
+"players": [
+{
+"name": "Andy",
+"response": "Who is Esau",
+"wager": "$1,738",
+"right": false
+},
+{
+"name": "Ellen",
+"response": "Who is Malachi",
+"wager": "$7,800",
+"right": false
+},
+{
+"name": "Angela",
+"response": "Who is Joel",
+"wager": "$2,100",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5781,
+"season": 34,
+"ep": 6
+},
+"5776": {
+"show": 7586,
+"aired": "2017-09-11",
+"category": "ARTISTS & AUTHORS",
+"clue": "In 1929 Georgia O'Keeffe painted the tree in New Mexico under which this British-born author used to write",
+"answer": "D.H. Lawrence",
+"players": [
+{
+"name": "Shadi",
+"response": "Who is Lewis",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "Who",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Laura",
+"response": "Who is Stein",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Alex: The tree is still there, and you can go visit it at his old home in Taos, New Mexico.) ... (Alex: [To Laura] It's known as the Lawrence Tree.)",
+"note": "First game of Season 34. New title graphics.",
+"game_id": 5776,
+"season": 34,
+"ep": 1
 }
 }
