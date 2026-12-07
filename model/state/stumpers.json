@@ -11966,5 +11966,137 @@
 "game_id": 6196,
 "season": 35,
 "ep": 95
+},
+"6191": {
+"show": 7905,
+"aired": "2019-01-11",
+"category": "FAMOUS DOCTORS",
+"clue": "Not an artist himself, he inspired the Surrealists but thought them \"absolute cranks\" until he met Dali in London in 1938",
+"answer": "Sigmund Freud",
+"players": [
+{
+"name": "Sarah",
+"response": "Who is [drawing of a \"sad kitty\"']",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Jocelyn",
+"response": "Who is Dr",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Anneke",
+"response": "Who is Dr. Dali",
+"wager": "$9,300",
+"right": false
+}
+],
+"comment": "(Alex: [To Sarah] Who is that? Is that your cat?) (Sarah: Sad kitty.) ... (Alex: [To Anneke] The Surrealists had chosen him as their patron saint, and Dali made an interesting drawing of him.)",
+"note": "Anneke Garcia game 2.",
+"game_id": 6191,
+"season": 35,
+"ep": 90
+},
+"6187": {
+"show": 7901,
+"aired": "2019-01-07",
+"category": "19th CENTURY NOTABLES",
+"clue": "When he died in Samoa in 1894 his obituary said, \"He loved Samoa better than any other place, except Scotland\"",
+"answer": "Robert Louis Stevenson",
+"players": [
+{
+"name": "Meredith",
+"response": "Who is Gauguin",
+"wager": "$2,198",
+"right": false,
+"fixed": [
+"Gaugin",
+"Gauguin"
+]
+},
+{
+"name": "Zorn",
+"response": "Who Gaugain",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "Who is Cook",
+"wager": "$10,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Meredith] Gauguin is associated with Tahiti, not Samoa.)",
+"note": "",
+"game_id": 6187,
+"season": 35,
+"ep": 86
+},
+"6183": {
+"show": 7897,
+"aired": "2019-01-01",
+"category": "U.S. NAVY SHIPS",
+"clue": "\"Peace through strength\" is the motto of the U.S. aircraft carrier named for this man who professed the same policy",
+"answer": "Ronald Reagan",
+"players": [
+{
+"name": "Kevin",
+"response": "Who is MLK",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Maggie",
+"response": "Who is JFK",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "Who is Wilson",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 6183,
+"season": 35,
+"ep": 82
+},
+"6175": {
+"show": 7889,
+"aired": "2018-12-20",
+"category": "THE WORKS OF MOZART",
+"clue": "Composed in 1791, the year he died, & last in the Kochel catalog of all his works, K. 626 is this work",
+"answer": "Requiem",
+"players": [
+{
+"name": "Jackie",
+"response": "What is the Jupiter Symphony",
+"wager": "$8,600",
+"right": false
+},
+{
+"name": "Carrie",
+"response": "What is The Magic Flute",
+"wager": "$9,199",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is the Marriage of Figaro",
+"wager": "$4,200",
+"right": false
+}
+],
+"comment": "(Alex: [To Andrew] No, if you remember Amadeus, the [*]. He was dying.)",
+"note": "",
+"game_id": 6175,
+"season": 35,
+"ep": 74
 }
 }
