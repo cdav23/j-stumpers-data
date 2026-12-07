@@ -13570,5 +13570,165 @@
 "game_id": 5844,
 "season": 34,
 "ep": 58
+},
+"5835": {
+"show": 7635,
+"aired": "2017-11-17",
+"category": "STATE CAPITALS",
+"clue": "A state capital since 1805, its name begins with the last 4 letters of the state's name",
+"answer": "Montpelier",
+"players": [
+{
+"name": "Alan",
+"response": "(blank)",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Austin",
+"response": "What is Indianapolis",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Buzzy",
+"response": "What is Love You",
+"wager": "$1,301",
+"right": false
+}
+],
+"comment": "[Buzzy looks to the audience as his response is read.] (Alex: [To Buzzy] Are you referring to me?) [Buzzy smiles and nods disingenuously.] (Alex: Thank you. The correct response is [*], the capital of Vermont.) [Devoted screams from the audience for Buzzy's win]",
+"note": "2017 Tournament of Champions final game 2.",
+"game_id": 5835,
+"season": 34,
+"ep": 50
+},
+"5834": {
+"show": 7634,
+"aired": "2017-11-16",
+"category": "INVENTIONS",
+"clue": "When Time magazine named it Invention of the Year in 2007, it was described as too slow, too big, pretty & touchy-feely",
+"answer": "the iPhone",
+"players": [
+{
+"name": "Buzzy",
+"response": "What the tesla model S",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "Austin",
+"response": "What is the iPhone",
+"wager": "$3,500",
+"right": false
+},
+{
+"name": "Alan",
+"response": "What is the iPad",
+"wager": "$5,600",
+"right": false
+}
+],
+"comment": "(Alex: Austin, you should've stuck with your original thinking.) (Austin: No way!)",
+"note": "2017 Tournament of Champions final game 1.",
+"game_id": 5834,
+"season": 34,
+"ep": 49
+},
+"5824": {
+"show": 7625,
+"aired": "2017-11-03",
+"category": "WORLD CAPITALS",
+"clue": "The world's highest international airport, at an elevation of over 13,000', serves this South American capital city",
+"answer": "La Paz, Bolivia",
+"players": [
+{
+"name": "Monica",
+"response": "What is Caraca Santiago",
+"wager": "$7,001",
+"right": false
+},
+{
+"name": "Nicole",
+"response": "What is Quito",
+"wager": "$4,900",
+"right": false
+},
+{
+"name": "Kara",
+"response": "What is Santiago",
+"wager": "$3,401",
+"right": false
+}
+],
+"comment": "(Alex: Enjoy the next two weeks, and we will see you after the Tournament of Champions. But we will see you, we hope, on Monday for that start of that tournament. So long, everybody.)",
+"note": "",
+"game_id": 5824,
+"season": 34,
+"ep": 40
+},
+"5813": {
+"show": 7620,
+"aired": "2017-10-27",
+"category": "THE WESTERN HEMISPHERE",
+"clue": "The Mopan River flows about 20 miles from the capital of this country",
+"answer": "Belize",
+"players": [
+{
+"name": "Ashley",
+"response": "What is Panama",
+"wager": "$3,199",
+"right": false
+},
+{
+"name": "Anand",
+"response": "What is Brazil",
+"wager": "$1,299",
+"right": false
+},
+{
+"name": "Erica",
+"response": "What is Panama",
+"wager": "$6,301",
+"right": false
+}
+],
+"comment": "(Alex: [To Erica] The capital of the country is Belmopan. The country is [*].)",
+"note": "",
+"game_id": 5813,
+"season": 34,
+"ep": 35
+},
+"5809": {
+"show": 7617,
+"aired": "2017-10-24",
+"category": "ETYMOLOGY",
+"clue": "This 8-letter word meaning \"cultured\" or \"intellectual\" originated with a phrenology concept",
+"answer": "highbrow",
+"players": [
+{
+"name": "Kristina",
+"response": "What is cerebral",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Nan",
+"response": "What is eggheaded",
+"wager": "$6,601",
+"right": false
+},
+{
+"name": "Rod",
+"response": "What is Adroit",
+"wager": "$11,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Rod] It had to do with people who have a [*]. If you had a [*], you were deemed to be more intelligent. That's why I keep telling the barber to cut back my hair, more and more.) [Laughter]",
+"note": "",
+"game_id": 5809,
+"season": 34,
+"ep": 32
 }
 }
