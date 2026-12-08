@@ -13826,5 +13826,165 @@
 "game_id": 5776,
 "season": 34,
 "ep": 1
+},
+"5757": {
+"show": 7585,
+"aired": "2017-07-28",
+"category": "21st CENTURY THOUGHT",
+"clue": "The title subject of a 2007 bestseller, it was discovered in Australia where today it's a state emblem",
+"answer": "the black swan",
+"players": [
+{
+"name": "Dan",
+"response": "What is Poisonwood",
+"wager": "$1,201",
+"right": false
+},
+{
+"name": "Shadi",
+"response": "What is The Tipping Point",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Mary",
+"response": "What is Australopithicus",
+"wager": "$11,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Mary] We're talking about [*], the highly improbable.)",
+"note": "Last game of Season 33.",
+"game_id": 5757,
+"season": 33,
+"ep": 230
+},
+"5755": {
+"show": 7584,
+"aired": "2017-07-27",
+"category": "THE OSCARS",
+"clue": "This Brit is the only actor to get Oscar nominations for playing 2 real-life U.S. presidents, both for 1990s films",
+"answer": "Anthony Hopkins",
+"players": [
+{
+"name": "Shadi",
+"response": "Who is Daniel Day Lewis",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Justin",
+"response": "Who is Daniel Day-Lewis",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "Who Day Lewis",
+"wager": "$9,601",
+"right": false
+}
+],
+"comment": "(Alex: [To Shadi] He played Lincoln, but not another president.) ... (Alex: [To Ryan] Played Nixon and John Quincy Adams in the film Amistad.)",
+"note": "Justin Vossler game 6.",
+"game_id": 5755,
+"season": 33,
+"ep": 229
+},
+"5753": {
+"show": 7583,
+"aired": "2017-07-26",
+"category": "NOVELS",
+"clue": "\"A man can be destroyed but not defeated\" is a line from this 1952 book, later a Spencer Tracy film",
+"answer": "The Old Man and the Sea",
+"players": [
+{
+"name": "Kellie",
+"response": "What is The Talented Mr. Ripley",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Seth",
+"response": "What is Man in the Grey Flannel Suit",
+"wager": "$13,000",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What is Bridges on the of Toko-Ri",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Justin] The novel was about Santiago, the fisherman. [*]. Hemingway's novel.)",
+"note": "Justin Vossler game 5.",
+"game_id": 5753,
+"season": 33,
+"ep": 228
+},
+"5751": {
+"show": 7582,
+"aired": "2017-07-25",
+"category": "EUROPE",
+"clue": "Once a feudal state, it has the highest capital city in Europe at an elevation of about 3,300 feet",
+"answer": "Andorra",
+"players": [
+{
+"name": "Mackenzie",
+"response": "What is Austria",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Catherine",
+"response": "What is Germany",
+"wager": "$12,800",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What is Liechtenstein",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "",
+"note": "Justin Vossler game 4.",
+"game_id": 5751,
+"season": 33,
+"ep": 227
+},
+"5715": {
+"show": 7567,
+"aired": "2017-07-04",
+"category": "CLASSIC CHILDREN'S LITERATURE",
+"clue": "A 2016 biography of a children's author is titled \"In the Great Green Room\", a line from this classic book",
+"answer": "Goodnight Moon",
+"players": [
+{
+"name": "Jacob",
+"response": "What is Eloise at the Plaza",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Robert",
+"response": "What is the Velveteen Rabbit",
+"wager": "$801",
+"right": false
+},
+{
+"name": "Jon",
+"response": "What is :)",
+"wager": "$400",
+"right": false
+}
+],
+"comment": "(Alex: [To Jon] Margaret Wise Brown's most famous book was called [*].)",
+"note": "Jon Eisenman game 3.",
+"game_id": 5715,
+"season": 33,
+"ep": 212
 }
 }
