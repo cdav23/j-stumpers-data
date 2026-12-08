@@ -15590,5 +15590,133 @@
 "game_id": 5283,
 "season": 32,
 "ep": 175
+},
+"5273": {
+"show": 7293,
+"aired": "2016-05-04",
+"category": "THE SOLAR SYSTEM",
+"clue": "Its surface features include ones named for Margaret Mead, Josephine Baker & Cleopatra",
+"answer": "Venus",
+"players": [
+{
+"name": "Hannah",
+"response": "What is Mars",
+"wager": "$6,199",
+"right": false
+},
+{
+"name": "Ian",
+"response": "What is PluI",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Jill",
+"response": "What is ganymede",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: [To Jill] No. The planet that we tend to associate with women?) (Jill: [*].) (Alex: [*]. Yes. Isn't it easier after we get the response out there?)",
+"note": "2016 Teachers Tournament quarterfinal game 3.",
+"game_id": 5273,
+"season": 32,
+"ep": 168
+},
+"5270": {
+"show": 7292,
+"aired": "2016-05-03",
+"category": "U.S. MEMORIALS",
+"clue": "Symbolic bookends, these 2 neighboring memorials mark the beginning & end of U.S. involvement in World War II",
+"answer": "the Arizona & the Missouri",
+"players": [
+{
+"name": "Greg",
+"response": "What are the USS Arizona &",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Nicole",
+"response": "What are the FDR + D Day mem",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What are the Pearl Harbor memorial and Ariz",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Alex: It's [*], and that was the beginning, Pearl Harbor. And then [**], where the Japanese surrender was signed.)",
+"note": "2016 Teachers Tournament quarterfinal game 2.",
+"game_id": 5270,
+"season": 32,
+"ep": 167
+},
+"5257": {
+"show": 7284,
+"aired": "2016-04-21",
+"category": "CITY NAME ORIGINS",
+"clue": "This city that's home to an NFL team is named for an 18th century British prime minister",
+"answer": "Pittsburgh",
+"players": [
+{
+"name": "Jonpaul",
+"response": "(blank)",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Beth",
+"response": "What is Cleveland",
+"wager": "$14,100",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is Abbotsford",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Alex: No, the city of champions--[*], for William Pitt the Elder.) (Andrew: I was thinking in Canada for some reason.) (Alex: No, NFL, the National Football League.)",
+"note": "Andrew Pau game 5. WE ASKED: Designer Cynthia Rowley.",
+"game_id": 5257,
+"season": 32,
+"ep": 159
+},
+"5247": {
+"show": 7278,
+"aired": "2016-04-13",
+"category": "FAMOUS HOTELS",
+"clue": "The painting seen here, \"A Vicious Circle\", hangs in this hotel in the room that's portrayed in the painting",
+"answer": "the Algonquin Hotel",
+"players": [
+{
+"name": "Christian",
+"response": "What is the Chelsea",
+"wager": "$7,599",
+"right": false
+},
+{
+"name": "Carter",
+"response": "What is the Bellagio",
+"wager": "$5,001",
+"right": false
+},
+{
+"name": "Pamela",
+"response": "What is the Savoy",
+"wager": "$8,401",
+"right": false
+}
+],
+"comment": "(Alex: The hotel was the site of the famous Roundtable Lunches where some famous people would, uh, exercise their brilliant wits.) ... (Alex: We're talking about the famous [*], and the Roundtable Lunches with Benchley and Dorothy Parker.)",
+"note": "",
+"game_id": 5247,
+"season": 32,
+"ep": 153
 }
 }
