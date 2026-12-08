@@ -14114,5 +14114,133 @@
 "game_id": 5673,
 "season": 33,
 "ep": 196
+},
+"5621": {
+"show": 7517,
+"aired": "2017-04-25",
+"category": "NUMERIC GROUPS",
+"clue": "This numeric group was the subject of an April 20, 1959 Time magazine article titled \"Rendezvous with Destiny\"",
+"answer": "the Mercury Seven",
+"players": [
+{
+"name": "Alan",
+"response": "Who are the Seven Samurai",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Meike",
+"response": "Who is the Apollo 11 crew",
+"wager": "$15,001",
+"right": false
+},
+{
+"name": "Dan",
+"response": "Who are Apollo I",
+"wager": "$15,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Dan] 1959--[*]. The first group of American astronauts.)",
+"note": "Alan Lin game 2.",
+"game_id": 5621,
+"season": 33,
+"ep": 162
+},
+"5618": {
+"show": 7515,
+"aired": "2017-04-21",
+"category": "19th CENTURY EUROPE",
+"clue": "Published in L'Aurore on January 13, 1898, it caused its author to be convicted of libel",
+"answer": "J'accuse",
+"players": [
+{
+"name": "Meghan",
+"response": "What is Dangerous Liasons",
+"wager": "$5,001",
+"right": false
+},
+{
+"name": "David",
+"response": "What is Madame Bovary",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Nilanka",
+"response": "What is the Dreyfus Affair",
+"wager": "$8,301",
+"right": false
+}
+],
+"comment": "(Alex: It had to do with the infamous Dreyfus Affair in France.) ... (Alex: [To Nilanka] Émile Zola was the one who was convicted of libel because he wrote [*], I accuse the government.)",
+"note": "",
+"game_id": 5618,
+"season": 33,
+"ep": 160
+},
+"5616": {
+"show": 7514,
+"aired": "2017-04-20",
+"category": "ACTRESSES",
+"clue": "Forbes says Jennifer Lawrence was the highest-paid actress in 2016; this alliterative woman was second",
+"answer": "Melissa McCarthy",
+"players": [
+{
+"name": "Joanne",
+"response": "(blank)",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Nilanka",
+"response": "Who is Amy Adams",
+"wager": "$6,799",
+"right": false
+},
+{
+"name": "Emmett",
+"response": "Who S [illegible]",
+"wager": "$11,301",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5616,
+"season": 33,
+"ep": 159
+},
+"5609": {
+"show": 7510,
+"aired": "2017-04-14",
+"category": "COUNTRIES OF THE WORLD",
+"clue": "A 2010 study of this country is subtitled \"Inside the Land of Milk and Money\"",
+"answer": "Switzerland",
+"players": [
+{
+"name": "Deborah",
+"response": "What is Israel",
+"wager": "$3,100",
+"right": false
+},
+{
+"name": "Elspeth",
+"response": "What is UAL",
+"wager": "$11,201",
+"right": false
+},
+{
+"name": "Jim",
+"response": "What is Israel",
+"wager": "$11,201",
+"right": false
+}
+],
+"comment": "(Alex: There's a trap here, and you had to be very, very careful.) ... (Alex: [To Deborah] Because you think of the land of milk and honey.) ... (Alex: [To Elspeth] What were you going for?) (Elspeth: UAE.) ... (Alex: [To Jim] The correct response, by the way, is the land of cheese, milk chocolate, and banking.)",
+"note": "",
+"game_id": 5609,
+"season": 33,
+"ep": 155
 }
 }
