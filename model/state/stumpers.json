@@ -15974,5 +15974,165 @@
 "game_id": 5195,
 "season": 32,
 "ep": 111
+},
+"5180": {
+"show": 7226,
+"aired": "2016-02-01",
+"category": "U.S. NATURAL WONDERS",
+"clue": "Teddy Roosevelt called it \"the one great sight which every American should see\"",
+"answer": "the Grand Canyon",
+"players": [
+{
+"name": "Carissa",
+"response": "What is Yellowstone National Park",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Adam",
+"response": "What is old Faithful",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is Yosemite",
+"wager": "$1,901",
+"right": false
+}
+],
+"comment": "",
+"note": "2016 College Championship quarterfinal game 1.",
+"game_id": 5180,
+"season": 32,
+"ep": 101
+},
+"5178": {
+"show": 7225,
+"aired": "2016-01-29",
+"category": "THE AMERICAN REVOLUTION",
+"clue": "He wrote, \"As life and fortune are risked by serving his majesty, it is necessary that the latter shall be secured\"",
+"answer": "Benedict Arnold",
+"players": [
+{
+"name": "Sandy",
+"response": "Who was Hamilton",
+"wager": "$9,799",
+"right": false
+},
+{
+"name": "Mara",
+"response": "(blank)",
+"wager": "$9,201",
+"right": false
+},
+{
+"name": "Chris",
+"response": "Who was Cornwallis",
+"wager": "$3,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Chris] \"Fortune\" very important to [*]. \"If I'm be--going to be a traitor to my country, I wanna get paid.\")",
+"note": "",
+"game_id": 5178,
+"season": 32,
+"ep": 100
+},
+"5175": {
+"show": 7222,
+"aired": "2016-01-26",
+"category": "20th CENTURY AMERICA",
+"clue": "The 1970 follow-up line \"We've had a main B bus undervolt\" was addressed to a listener in this city",
+"answer": "Houston",
+"players": [
+{
+"name": "Gerry",
+"response": "(blank)",
+"wager": "$8,598",
+"right": false
+},
+{
+"name": "Sonam",
+"response": "What is Philadelphia",
+"wager": "$12,201",
+"right": false
+},
+{
+"name": "Fred",
+"response": "What is Los Angeles",
+"wager": "$7,500",
+"right": false
+}
+],
+"comment": "(Alex: [To Fred] The first part was \"[*], we've had a problem.\")",
+"note": "",
+"game_id": 5175,
+"season": 32,
+"ep": 97
+},
+"5168": {
+"show": 7217,
+"aired": "2016-01-19",
+"category": "U.S. STATES",
+"clue": "In 1721 explorer Charlevoix called a point at the border of these 2 states \"the finest confluence in the world\"",
+"answer": "Missouri & Illinois",
+"players": [
+{
+"name": "Hans",
+"response": "What is New York and New Jersey",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What are New York + New Jersey",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Kyle",
+"response": "What are Louisiana + Texas",
+"wager": "$7,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Kyle] No, it's where the Missouri and the Mississippi meet, just north of St. Louis, and the two states are [*].)",
+"note": "WE ASKED: News anchor John Berman.",
+"game_id": 5168,
+"season": 32,
+"ep": 92
+},
+"5167": {
+"show": 7216,
+"aired": "2016-01-18",
+"category": "STATE CAPITALS",
+"clue": "A 1957 event led to the creation of a National Historic Site in this city, signed into law by a president whose library is now there too",
+"answer": "Little Rock, Arkansas",
+"players": [
+{
+"name": "Randi",
+"response": "What is Springf",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Claudia",
+"response": "What is Austin",
+"wager": "$13,800",
+"right": false
+},
+{
+"name": "Mike",
+"response": "What is Atlanta",
+"wager": "$13,800",
+"right": false
+}
+],
+"comment": "[Claudia's response was revealed before Mike's.] ... (Alex: [To Mike] The president in question in the clue is Bill Clinton. The correct response is [*]. Let's see what Mike lost. $13,800. We have three players finishing with no money. And what that means, ladies and gentlemen, is that tomorrow we will have no returning champion. We will introduce three new players to Jeopardy! So, sorry, folks. See you tomorrow.)",
+"note": "4th regular play game that didn't have a winner.",
+"game_id": 5167,
+"season": 32,
+"ep": 91
 }
 }
