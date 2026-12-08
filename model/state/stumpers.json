@@ -13986,5 +13986,133 @@
 "game_id": 5715,
 "season": 33,
 "ep": 212
+},
+"5714": {
+"show": 7560,
+"aired": "2017-06-23",
+"category": "BOOKS OF THE 1960s",
+"clue": "\"Wherever I sat...I would be sitting under the same glass\" this, the title of the author's only novel",
+"answer": "The Bell Jar",
+"players": [
+{
+"name": "Brittany",
+"response": "What is the Glass Cage",
+"wager": "$8,800",
+"right": false
+},
+{
+"name": "Pat",
+"response": "What is I've been sucking",
+"wager": "$5,001",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "What is To Kill A Mockingbird",
+"wager": "$11,910",
+"right": false
+}
+],
+"comment": "(Alex: [To Pat] What is it?) (Pat: \"Sucking\" in my stomach during the show.) ... (Alex: [To Lisa] The author in this case was Sylvia Plath, who committed suicide shortly after writing The Glass Jar--[*], [*].)",
+"note": "",
+"game_id": 5714,
+"season": 33,
+"ep": 205
+},
+"5685": {
+"show": 7554,
+"aired": "2017-06-15",
+"category": "RECENT OSCAR WINNERS",
+"clue": "For his portrayal of a famous man born in the 1940s, he was the first actor born in the '80s to win the Best Actor Oscar",
+"answer": "Eddie Redmayne",
+"players": [
+{
+"name": "Jacob",
+"response": "Who is Dicaprio",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Phil",
+"response": "Who is Russell Crowe",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Debb",
+"response": "Who is Leonardo diCaprio",
+"wager": "$5,900",
+"right": false
+}
+],
+"comment": "(Alex: [To Jacob] Leo, I believe, was born in the '70s, not the '80s.) ... (Alex: [To Debb] The famous person portrayed was Stephen Hawking.)",
+"note": "",
+"game_id": 5685,
+"season": 33,
+"ep": 199
+},
+"5676": {
+"show": 7552,
+"aired": "2017-06-13",
+"category": "16th CENTURY NAMES",
+"clue": "In his 1557 almanac this French doctor predicted, \"Immortal I shall be in life, and in death even more so\"",
+"answer": "Nostradamus",
+"players": [
+{
+"name": "Stan",
+"response": "Who was Pasteur",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Dylan",
+"response": "Who is Descartes",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Tucker",
+"response": "Who was Pasteur",
+"wager": "$201",
+"right": false
+}
+],
+"comment": "(Alex: [To Tucker] The important word in the clue was \"predicted\". We're talking about [*]. Lot of people didn't know he was a doctor.) (Tucker: I didn't know he was French.)",
+"note": "",
+"game_id": 5676,
+"season": 33,
+"ep": 197
+},
+"5673": {
+"show": 7551,
+"aired": "2017-06-12",
+"category": "GEOGRAPHY",
+"clue": "Cross the Strait of Bonifacio & you go between the 2nd- & 4th-largest Mediterranean islands & between these 2 countries",
+"answer": "Italy & France",
+"players": [
+{
+"name": "Janna",
+"response": "What are Italy & Greece",
+"wager": "$6,198",
+"right": false
+},
+{
+"name": "Tucker",
+"response": "What are Corsica + Sardinia",
+"wager": "$4,201",
+"right": false
+},
+{
+"name": "Liz",
+"response": "What are Italy & Greece",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Tucker] We said \"between these 2 countries\". You got the islands right. Corsica and Sardinia.)",
+"note": "",
+"game_id": 5673,
+"season": 33,
+"ep": 196
 }
 }
