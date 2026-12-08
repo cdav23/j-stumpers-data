@@ -15814,5 +15814,165 @@
 "game_id": 5222,
 "season": 32,
 "ep": 138
+},
+"5212": {
+"show": 7253,
+"aired": "2016-03-09",
+"category": "LITERARY GEOGRAPHY",
+"clue": "Shelley subtitled a poem named for this famous geographic feature \"Lines Written in the Vale of Chamouni\"",
+"answer": "Mont Blanc",
+"players": [
+{
+"name": "Bill",
+"response": "What is the Rock of Gibraltar",
+"wager": "$5,200",
+"right": false
+},
+{
+"name": "Annie",
+"response": "What is the Matterhorn",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Katrina",
+"response": "What is Shallott",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Katrina] You have to think Chamouni. That's France. That's [*].)",
+"note": "",
+"game_id": 5212,
+"season": 32,
+"ep": 128
+},
+"5209": {
+"show": 7250,
+"aired": "2016-03-04",
+"category": "POP MUSIC MILESTONES",
+"clue": "In 1972 this anthemic song became the first Billboard chart-topper by an Australian-born artist",
+"answer": "\"I Am Woman\"",
+"players": [
+{
+"name": "Rachel",
+"response": "What is Back in Black",
+"wager": "$3,799",
+"right": false
+},
+{
+"name": "Therese",
+"response": "What is Jack & Diane",
+"wager": "$5,400",
+"right": false
+},
+{
+"name": "Natasha",
+"response": "What is Kan",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Natasha] I said you'd get to roar. [*], hear me roar.) (Natasha: Oh, Helen Reddy.)",
+"note": "",
+"game_id": 5209,
+"season": 32,
+"ep": 125
+},
+"5206": {
+"show": 7247,
+"aired": "2016-03-01",
+"category": "20th CENTURY POETS",
+"clue": "It was said \"his accent which started out as pure American Middle West\" became \"quite British U\"",
+"answer": "T.S. Eliot",
+"players": [
+{
+"name": "David",
+"response": "Who is Carl Sandburg",
+"wager": "$8,200",
+"right": false
+},
+{
+"name": "Rachel",
+"response": "Who is Carl Sandburg",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Titi",
+"response": "(blank)",
+"wager": "$9,001",
+"right": false
+}
+],
+"comment": "(Alex: [Finishing reading the clue] ...for \"upper class\".) ... (Alex: [Revealing correct response] Born in St. Louis, became a British subject.)",
+"note": "",
+"game_id": 5206,
+"season": 32,
+"ep": 122
+},
+"5198": {
+"show": 7239,
+"aired": "2016-02-18",
+"category": "PEN NAMES",
+"clue": "This children's author considered using the anagrams Edgar Cuthwellis & Edgar U.C. Westhill for his pen name",
+"answer": "Charles Lutwidge Dodgson (Lewis Carroll)",
+"players": [
+{
+"name": "Brian",
+"response": "Who is Dr. Seuss",
+"wager": "$5,499",
+"right": false
+},
+{
+"name": "Shana",
+"response": "Who is Lemony Snicket",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Tim",
+"response": "Who",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5198,
+"season": 32,
+"ep": 114
+},
+"5195": {
+"show": 7236,
+"aired": "2016-02-15",
+"category": "FAMOUS PHRASES",
+"clue": "In one version of a 19th century quote, \"There is room and health... away from the crowds\" so you're urged to do these 2 words",
+"answer": "Go West",
+"players": [
+{
+"name": "Ramona",
+"response": "What is move out",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Chris",
+"response": "What is rest & relax",
+"wager": "$601",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What is live wild",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Sarah] No; famous quote--[*]; \"[*] and grow up with the country.\")",
+"note": "WE ASKED: Stephan James. 9 clues left unrevealed in Double Jeopardy!",
+"game_id": 5195,
+"season": 32,
+"ep": 111
 }
 }
