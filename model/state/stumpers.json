@@ -14562,5 +14562,197 @@
 "game_id": 5506,
 "season": 33,
 "ep": 93
+},
+"5503": {
+"show": 7445,
+"aired": "2017-01-13",
+"category": "EUROPEAN COUNTRIES",
+"clue": "Once the center of an empire, it didn't exist as an independent nation from 1938 to 1955",
+"answer": "Austria",
+"players": [
+{
+"name": "Tanner",
+"response": "What is Hungary",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Eli",
+"response": "What is Macedonia",
+"wager": "$3,173",
+"right": false
+},
+{
+"name": "Cheryl",
+"response": "What is Poland",
+"wager": "$7,500",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5503,
+"season": 33,
+"ep": 90
+},
+"5500": {
+"show": 7443,
+"aired": "2017-01-11",
+"category": "SHAKESPEARE",
+"clue": "With a backdrop of war, the 1609 play titled \"The History of\" this pair takes place earlier than any Shakespeare history play",
+"answer": "Troilus and Cressida",
+"players": [
+{
+"name": "Alain",
+"response": "Who are Anthony and Cleopatra",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Zoey",
+"response": "Who are Antony and Cleopatra",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Colby",
+"response": "Who are Tristen + Isolde",
+"wager": "$9,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Colby] That's not a Shakespeare play, but [*] is.)",
+"note": "",
+"game_id": 5500,
+"season": 33,
+"ep": 88
+},
+"5495": {
+"show": 7438,
+"aired": "2017-01-04",
+"category": "CLASSIC MOVIE ROLES",
+"clue": "A letter to the director that said, \"Dear sir, I am fat & wear spectacles\" got a young actor a role in this 1963 film",
+"answer": "Lord of the Flies",
+"players": [
+{
+"name": "Rich",
+"response": "What is Hey Benny",
+"wager": "$800",
+"right": false
+},
+{
+"name": "Megan",
+"response": "(blank)",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Amanda",
+"response": "What is West Side Story",
+"wager": "$4,001",
+"right": false
+}
+],
+"comment": "(Alex: He was 11 years old and got the role of Piggy.)",
+"note": "",
+"game_id": 5495,
+"season": 33,
+"ep": 83
+},
+"5494": {
+"show": 7437,
+"aired": "2017-01-03",
+"category": "WORLD CITIES",
+"clue": "Named for a saint & built in 1348, Vaclavske Namesti is the main square & center of cultural life in this capital city",
+"answer": "Prague",
+"players": [
+{
+"name": "Gavin",
+"response": "What is St Petersburg",
+"wager": "$4,598",
+"right": false
+},
+{
+"name": "Rebecca =)",
+"response": "What is Moscow",
+"wager": "$4,500",
+"right": false
+},
+{
+"name": "Amanda",
+"response": "What is Budapest",
+"wager": "$1,801",
+"right": false
+}
+],
+"comment": "(Alex: You know Václavské better as Wenceslas.)",
+"note": "J!Buzz: Jeopardy Team Lego Minifigures.",
+"game_id": 5494,
+"season": 33,
+"ep": 82
+},
+"5492": {
+"show": 7435,
+"aired": "2016-12-30",
+"category": "OSCAR-WINNING TITLE SUBJECTS",
+"clue": "The only Nobel Prize winner to be the title subject of a Best Picture Oscar winner is this man",
+"answer": "John Nash",
+"players": [
+{
+"name": "Kate",
+"response": "Who is Roosevelt",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "Who is Stephen Hawking",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Mukund",
+"response": "Who is Oppenheimer",
+"wager": "$4,401",
+"right": false
+}
+],
+"comment": "(Alex: If you were able to recall that he was the 1994 co-recipient of the Nobel Prize in Economics, you were home free.) ... (Alex: [To Mukund] The movie was A Beautiful Mind, the story of [*].)",
+"note": "Clip of this game shown on the 2019-04-04 episode of Better Things.",
+"game_id": 5492,
+"season": 33,
+"ep": 80
+},
+"5489": {
+"show": 7432,
+"aired": "2016-12-27",
+"category": "THE CIVIL WAR",
+"clue": "Made from a boiler at a Mobile, Alabama machine shop, it was deemed a success though it went down off Charleston 3 times",
+"answer": "the Hunley",
+"players": [
+{
+"name": "Colin",
+"response": "What is the Monitor",
+"wager": "$6,598",
+"right": false
+},
+{
+"name": "Hallie",
+"response": "What is the cotton gin",
+"wager": "$1,601",
+"right": false
+},
+{
+"name": "Stephanie",
+"response": "What is Merrimack",
+"wager": "$4,199",
+"right": false
+}
+],
+"comment": "(Alex: There are two famous names that would come to mind, and if you went for one of those, you'd be wrong, unfortunately.) ... (Alex: [To Colin] That's one of the two. The other one is the Merrimack. Neither one is correct.) ... (Alex: [To Stephanie] No, we're going for the Confederate submarine--[*].)",
+"note": "",
+"game_id": 5489,
+"season": 33,
+"ep": 77
 }
 }
