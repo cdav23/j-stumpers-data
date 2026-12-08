@@ -16166,5 +16166,37 @@
 "game_id": 5165,
 "season": 32,
 "ep": 89
+},
+"5132": {
+"show": 7194,
+"aired": "2015-12-17",
+"category": "LANDMARKS",
+"clue": "Jacques-Germain Soufflot, who designed this Paris landmark, was interred there 49 years after dying",
+"answer": "the Panthéon",
+"players": [
+{
+"name": "Tiombi",
+"response": "What is the Louvre",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Claudia",
+"response": "What is Notre Dame",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What is Notre Dame",
+"wager": "$9,800",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5132,
+"season": 32,
+"ep": 69
 }
 }
