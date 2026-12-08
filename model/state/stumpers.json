@@ -14402,5 +14402,165 @@
 "game_id": 5530,
 "season": 33,
 "ep": 117
+},
+"5518": {
+"show": 7461,
+"aired": "2017-02-06",
+"category": "MYTHOLOGICAL NAMES",
+"clue": "With depths of up to 30,000 feet, ocean trenches make up a zone named for this brother of Poseidon & his domain",
+"answer": "Hades",
+"players": [
+{
+"name": "Matt",
+"response": "Who is Marianas",
+"wager": "$9,800",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "Who is Pelagus",
+"wager": "$13,000",
+"right": false
+},
+{
+"name": "Jill",
+"response": "Who is Tantalus",
+"wager": "$399",
+"right": false
+}
+],
+"comment": "",
+"note": "Lisa Schlitt game 7.",
+"game_id": 5518,
+"season": 33,
+"ep": 106
+},
+"5515": {
+"show": 7459,
+"aired": "2017-02-02",
+"category": "THE U.S.A.",
+"clue": "The Empire State Building says that on a clear day you can see 5 states from the top: New York, New Jersey, Connecticut & these 2",
+"answer": "Pennsylvania & Massachusetts",
+"players": [
+{
+"name": "Warren",
+"response": "What are Pennsylvania and Delaware",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Sean",
+"response": "What are Rhode Island and Delaware",
+"wager": "$13,600",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "What are Pennsylvania & Massachuset",
+"wager": "$200",
+"right": false
+}
+],
+"comment": "(Alex: [To Lisa] She wrote down \"Pennsylvania\", in its entirety, and then \"Massa-chu-chu-chu\"--) [Lisa laughs.] (Alex: Will we a--no, we're not going to accept that--) (Lisa: No.) (Alex: --because--although Massachusetts is right.)",
+"note": "Lisa Schlitt game 5.",
+"game_id": 5515,
+"season": 33,
+"ep": 104
+},
+"5510": {
+"show": 7452,
+"aired": "2017-01-24",
+"category": "MEDALS & DECORATIONS",
+"clue": "Her husband won in 1927; in 1934 she was the 1st woman to win the National Geographic Society's Hubbard Medal for exploration",
+"answer": "Anne Morrow Lindbergh",
+"players": [
+{
+"name": "Sean",
+"response": "Who is Amelia Earhardt",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Derek",
+"response": "Who was Leakey",
+"wager": "$1,800",
+"right": false
+},
+{
+"name": "Loren",
+"response": "Who is Earhart",
+"wager": "$301",
+"right": false
+}
+],
+"comment": "(Alex: You had to zoom in on 1927.) ... (Alex: [To Loren] Lindy won it in '27.)",
+"note": "",
+"game_id": 5510,
+"season": 33,
+"ep": 97
+},
+"5509": {
+"show": 7451,
+"aired": "2017-01-23",
+"category": "ANIMAL SONGS",
+"clue": "The title of this hit from a 1933 Disney \"Silly Symphony\" inspired a Tony-winning 1962 drama & an Oscar-nominated 1966 film",
+"answer": "\"Who's Afraid Of The Big Bad Wolf?\"",
+"players": [
+{
+"name": "Vidya",
+"response": "What is Jumb",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Neil",
+"response": "What is 101 Dalmatians",
+"wager": "$4,601",
+"right": false
+},
+{
+"name": "Sean",
+"response": "What is Bluebird",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: No, the song was [*]. And the play and the film--Who's Afraid of Virginia Woolf?)",
+"note": "",
+"game_id": 5509,
+"season": 33,
+"ep": 96
+},
+"5506": {
+"show": 7448,
+"aired": "2017-01-18",
+"category": "U.S. HISTORY",
+"clue": "On Dec. 7, 1787 30 delegates at Battell's Tavern gathered & made history in what's now this state capital",
+"answer": "Dover",
+"players": [
+{
+"name": "Sherri",
+"response": "What is Massachuset",
+"wager": "$501",
+"right": false
+},
+{
+"name": "Aaron",
+"response": "What is Albany New York",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "John",
+"response": "What is Annapolis",
+"wager": "$12,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Aaron] And we were going for a state capital. The city, not the state.) ... (Alex: [To John] December 7, 1787. History made because Delaware became the first state to sign the U.S. Constitution. And the capital of Delaware is [*].)",
+"note": "",
+"game_id": 5506,
+"season": 33,
+"ep": 93
 }
 }
