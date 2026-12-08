@@ -15334,5 +15334,69 @@
 "game_id": 5343,
 "season": 32,
 "ep": 212
+},
+"5319": {
+"show": 7326,
+"aired": "2016-06-20",
+"category": "EUROPEAN LITERATURE",
+"clue": "\"Episodes\" in this 1922 work include the Lotus Eaters & Ithaca",
+"answer": "Ulysses (by James Joyce)",
+"players": [
+{
+"name": "Liz",
+"response": "What is the Golden Bough",
+"wager": "$5,394",
+"right": false
+},
+{
+"name": "Sally",
+"response": "What are the Salanic Vers",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Joe",
+"response": "What is Dubliners",
+"wager": "$13,201",
+"right": false
+}
+],
+"comment": "(Alex: [To Joe] No, you're closer, in a way. Ithaca was the home of [*]. Remember the Odyssey.)",
+"note": "",
+"game_id": 5319,
+"season": 32,
+"ep": 201
+},
+"5307": {
+"show": 7319,
+"aired": "2016-06-09",
+"category": "19th CENTURY NONFICTION",
+"clue": "A 2014 bestseller, in 1853 it was called \"more extraordinary\" than \"Uncle Tom's Cabin\" because \"it is only a simply unvarnished tale\"",
+"answer": "Twelve Years a Slave",
+"players": [
+{
+"name": "Peggy",
+"response": "(blank)",
+"wager": "$2,200",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What is Tom Sawyer",
+"wager": "$42",
+"right": false
+},
+{
+"name": "Hunter",
+"response": "What is Quincy Winston",
+"wager": "$200",
+"right": false
+}
+],
+"comment": "(Alex: It was made into a very impressive motion picture.)",
+"note": "Hunter Appler game 2.",
+"game_id": 5307,
+"season": 32,
+"ep": 194
 }
 }
