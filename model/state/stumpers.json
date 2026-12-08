@@ -15398,5 +15398,197 @@
 "game_id": 5307,
 "season": 32,
 "ep": 194
+},
+"5301": {
+"show": 7314,
+"aired": "2016-06-02",
+"category": "20th CENTURY NOTABLES",
+"clue": "Despite protests in 2009 some of his personal effects as seen here were sold at auction",
+"answer": "Mohandas Gandhi",
+"players": [
+{
+"name": "Ariel",
+"response": "Who was Osama bin Laden",
+"wager": "$1,400",
+"right": false
+},
+{
+"name": "Ed",
+"response": "Who is Gacy",
+"wager": "$6,999",
+"right": false
+},
+{
+"name": "Kelly",
+"response": "Who is Hemingway",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: [To Ariel] I think you're a little early for 2009.)",
+"note": "",
+"game_id": 5301,
+"season": 32,
+"ep": 189
+},
+"5300": {
+"show": 7313,
+"aired": "2016-06-01",
+"category": "COLLEGE TEAM SPORTS",
+"clue": "The USA's first intercollegiate athletic event was in 1852 in this, which as a sport goes back to at least the Middle Ages",
+"answer": "rowing",
+"players": [
+{
+"name": "Tim",
+"response": "What is javelin",
+"wager": "$2,601",
+"right": false
+},
+{
+"name": "Liz",
+"response": "What is fencing",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Kelly",
+"response": "What is javelin",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: [To Tim] Let's take a look at your response to this team sport. You said, \"What is javelin?\" I see. I throw, you catch. No, that's wrong.)",
+"note": "",
+"game_id": 5300,
+"season": 32,
+"ep": 188
+},
+"5295": {
+"show": 7309,
+"aired": "2016-05-26",
+"category": "ART HISTORY",
+"clue": "\"Escalier\" is in the original title of a work by this artist that scandalized New York City's International Exhibition of Modern Art in 1913",
+"answer": "Marcel Duchamp",
+"players": [
+{
+"name": "Riley",
+"response": "Who is MC Escher",
+"wager": "$2,199",
+"right": false
+},
+{
+"name": "Dan",
+"response": "Who is Gustave Klimt",
+"wager": "$2,400",
+"right": false
+},
+{
+"name": "Buzzy",
+"response": "Who is once more Trebek... once more",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: The painting was Nude Descending a Staircase by [*].)",
+"note": "Buzzy Cohen game 9.",
+"game_id": 5295,
+"season": 32,
+"ep": 184
+},
+"5292": {
+"show": 7306,
+"aired": "2016-05-23",
+"category": "U.S. GEOGRAPHY",
+"clue": "Of the 8 states that touch the Great Lakes, it's the smallest in area",
+"answer": "Indiana",
+"players": [
+{
+"name": "John",
+"response": "What is Ohio",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Heidi",
+"response": "What is New York",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Buzzy",
+"response": "What is See you tomorrow Trebek",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "",
+"note": "Buzzy Cohen game 6.",
+"game_id": 5292,
+"season": 32,
+"ep": 181
+},
+"5284": {
+"show": 7301,
+"aired": "2016-05-16",
+"category": "POLITICAL TERMS",
+"clue": "Officials called tribunes sat at Rome's Senate door & if they didn't like what was going on, shouted this Latin word",
+"answer": "veto",
+"players": [
+{
+"name": "Chuck",
+"response": "What is nay",
+"wager": "$12,200",
+"right": false
+},
+{
+"name": "S.E.",
+"response": "What is cloture",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Jon",
+"response": "What is non",
+"wager": "$13,201",
+"right": false
+}
+],
+"comment": "",
+"note": "2016 Power Players Week game 1. From DAR Constitution Hall in Washington, D.C.",
+"game_id": 5284,
+"season": 32,
+"ep": 176
+},
+"5283": {
+"show": 7300,
+"aired": "2016-05-13",
+"category": "20th CENTURY PRESIDENTIAL CANDIDATES",
+"clue": "He was awarded a DFC in WWII for a combat mission as pilot of the B-24 bomber he named the \"Dakota Queen\"",
+"answer": "George McGovern",
+"players": [
+{
+"name": "Jill",
+"response": "Who is Bob Dole",
+"wager": "$1,600",
+"right": false
+},
+{
+"name": "Kaberi",
+"response": "Who is Bob Dole",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Jason",
+"response": "Who is Charles who Fixed My Tie",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: [To Jill] And that, unfortunately, is wrong.) (Jill: He's from Kansas.) ... (Jason: Lifesaver.) (Alex: Lifesaver?) (Jason: Yeah, he fixed my tie.) ... (Alex: We've had a great time here at Constitution Hall. We're back here on Monday to start our Power Players Week. Be sure to tune in for that one. So long, everybody.)",
+"note": "2016 Teachers Tournament final game 2. From DAR Constitution Hall in Washington, D.C.",
+"game_id": 5283,
+"season": 32,
+"ep": 175
 }
 }
