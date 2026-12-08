@@ -14754,5 +14754,133 @@
 "game_id": 5489,
 "season": 33,
 "ep": 77
+},
+"5471": {
+"show": 7423,
+"aired": "2016-12-14",
+"category": "AMERICAN AUTHORS",
+"clue": "Nominated 8 previous times, he finally won a Nobel Prize for Literature in 1962, 6 years before his death",
+"answer": "John Steinbeck",
+"players": [
+{
+"name": "Susanna",
+"response": "Who is Hemingway",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Edward",
+"response": "Who is Faulkner",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Cindy!",
+"response": "Who is Hemingway",
+"wager": "$5,301",
+"right": false
+}
+],
+"comment": "(Alex: When I first read this clue, there were only two names that came to my mind. Let's see if you thought the same.) ... (Alex: [To Edward] Oh, you picked somebody I did not think of.) ... (Alex: Hemingway and [*] are the two names that occurred to me. [*] is the correct response.)",
+"note": "Cindy Stowell game 2.",
+"game_id": 5471,
+"season": 33,
+"ep": 68
+},
+"5486": {
+"show": 7421,
+"aired": "2016-12-12",
+"category": "SCIENTISTS",
+"clue": "In a 1694 Royal Society lecture, he suggested an astronomical cause for the biblical flood in Genesis",
+"answer": "Edmond Halley",
+"players": [
+{
+"name": "Tim",
+"response": "Who was Newton",
+"wager": "$2,200",
+"right": false
+},
+{
+"name": "Bridget",
+"response": "Who is Galileo",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Amy",
+"response": "Who Newton",
+"wager": "$5,500",
+"right": false
+}
+],
+"comment": "",
+"note": "Tim Aten game 7.",
+"game_id": 5486,
+"season": 33,
+"ep": 66
+},
+"5484": {
+"show": 7419,
+"aired": "2016-12-08",
+"category": "PRINTING",
+"clue": "The 3 major Western typefaces are Gothic, Roman & this one first used in an entire book in 1501 for a work by Virgil",
+"answer": "italics",
+"players": [
+{
+"name": "Stephanie",
+"response": "What is Helvetica",
+"wager": "$2,400",
+"right": false
+},
+{
+"name": "Anton",
+"response": "What is Times New Roman",
+"wager": "$2,999",
+"right": false
+},
+{
+"name": "Tim",
+"response": "What is Ionian",
+"wager": "$5,001",
+"right": false
+}
+],
+"comment": "(Alex: Important part of the clue: \"...a work by Virgil\".) ... (Alex: [To Tim] Named for Italy. Introduced in Venice. [*].)",
+"note": "Tim Aten game 5.",
+"game_id": 5484,
+"season": 33,
+"ep": 64
+},
+"5478": {
+"show": 7411,
+"aired": "2016-11-28",
+"category": "WORLD FLAGS",
+"clue": "Peter the Great designed Russia's flag based on the tricolor flag of this nation where he'd gone to learn shipbuilding",
+"answer": "the Netherlands",
+"players": [
+{
+"name": "Allison",
+"response": "What is Fra Italy",
+"wager": "$12,800",
+"right": false
+},
+{
+"name": "Hobie",
+"response": "What is England",
+"wager": "$16,000",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What is France",
+"wager": "$15,801",
+"right": false
+}
+],
+"comment": "",
+"note": "WE ASKED: Michael Steele.",
+"game_id": 5478,
+"season": 33,
+"ep": 56
 }
 }
