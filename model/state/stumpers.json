@@ -15010,5 +15010,101 @@
 "game_id": 5446,
 "season": 33,
 "ep": 35
+},
+"5430": {
+"show": 7378,
+"aired": "2016-10-12",
+"category": "STATE SONGS",
+"clue": "The first line of its state song, \"Eight stars of gold on a field of blue\", refers to the star group on its flag",
+"answer": "Alaska",
+"players": [
+{
+"name": "Russ",
+"response": "What is The Big Dipper",
+"wager": "$4,001",
+"right": false
+},
+{
+"name": "Pidge",
+"response": "What is Texas",
+"wager": "$2,300",
+"right": false
+},
+{
+"name": "Susan",
+"response": "What is California",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Pidge] She wrote down Texas, that's the Lone Star State, so it's not a grouping.) ... (Alex: [To Susan] The seven stars of the Big Dipper and the North Star...)",
+"note": "",
+"game_id": 5430,
+"season": 33,
+"ep": 23
+},
+"5429": {
+"show": 7377,
+"aired": "2016-10-11",
+"category": "GEOGRAPHY & LANGUAGE",
+"clue": "The world's busiest container port, its name is also an English verb with criminal overtones",
+"answer": "Shanghai",
+"players": [
+{
+"name": "Alice",
+"response": "What is Steal port",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Pidge",
+"response": "What is Alcatraz",
+"wager": "$1,800",
+"right": false
+},
+{
+"name": "Kalen",
+"response": "What is Lift",
+"wager": "$15,600",
+"right": false
+}
+],
+"comment": "",
+"note": "WE ASKED: Meet the Press host Chuck Todd.",
+"game_id": 5429,
+"season": 33,
+"ep": 22
+},
+"5421": {
+"show": 7370,
+"aired": "2016-09-30",
+"category": "CORPORATE LOGOS",
+"clue": "Created in 1971, this company's logo has been likened to a wing & was supposed to connote motion",
+"answer": "Nike",
+"players": [
+{
+"name": "Erica",
+"response": "What apple",
+"wager": "$2,399",
+"right": false
+},
+{
+"name": "Walt",
+"response": "What is Boeing",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Seth",
+"response": "What is Delta",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "(Alex: Seth, you are about to become the fifth winningest Jeopardy! player, but with how much money?) ... (Alex: That symbol is now called the Swoosh.)",
+"note": "Seth Wilson game 10.",
+"game_id": 5421,
+"season": 33,
+"ep": 15
 }
 }
