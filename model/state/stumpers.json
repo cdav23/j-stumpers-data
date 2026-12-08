@@ -16134,5 +16134,37 @@
 "game_id": 5167,
 "season": 32,
 "ep": 91
+},
+"5165": {
+"show": 7214,
+"aired": "2016-01-14",
+"category": "ADVENTURE LITERATURE",
+"clue": "In Verne's \"Journey to the Center of the Earth\", explorers enter an Icelandic volcano & emerge on this island off Sicily",
+"answer": "Stromboli",
+"players": [
+{
+"name": "Ellen",
+"response": "What is I have no clue",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Ben",
+"response": "What is Corsica",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Amelia",
+"response": "What is Corsica",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5165,
+"season": 32,
+"ep": 89
 }
 }
