@@ -15718,5 +15718,101 @@
 "game_id": 5247,
 "season": 32,
 "ep": 153
+},
+"5240": {
+"show": 7274,
+"aired": "2016-04-07",
+"category": "BRITISH HISTORY",
+"clue": "On January 1, 1801, George III relinquished this royal title claimed by English monarchs since the Hundred Years' War",
+"answer": "King of France",
+"players": [
+{
+"name": "Courtney",
+"response": "What is King of England",
+"wager": "$3,900",
+"right": false
+},
+{
+"name": "Jeff",
+"response": "What is Defender of the Faith",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Ken",
+"response": "What is Duke of York",
+"wager": "$7,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5240,
+"season": 32,
+"ep": 149
+},
+"5233": {
+"show": 7272,
+"aired": "2016-04-05",
+"category": "FOOD & DRINK",
+"clue": "This cereal brand that's been with us since the 1920s teamed up with a brewer in 2015 to create a Hefeweizen",
+"answer": "Wheaties",
+"players": [
+{
+"name": "Toni",
+"response": "What is General Mills",
+"wager": "$7,700",
+"right": false
+},
+{
+"name": "Jeff",
+"response": "What is Grape Nuts",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Udit",
+"response": "What is Kellogg's",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Toni] You went for the company, instead of the product.) ... (Alex: Hefeweizen is also known as a wheat beer, and the cereal is [*].)",
+"note": "",
+"game_id": 5233,
+"season": 32,
+"ep": 147
+},
+"5222": {
+"show": 7263,
+"aired": "2016-03-23",
+"category": "21st CENTURY NEWS",
+"clue": "Russia took out $200 million in insurance, anticipating any damage that might be caused by this in 2001",
+"answer": "the crash of the Mir space platform",
+"players": [
+{
+"name": "Jessica",
+"response": "What is asteroid",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Claudia",
+"response": "What is the Chernobyl disaster",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Jen",
+"response": "What is the Olympics",
+"wager": "$7,201",
+"right": false
+}
+],
+"comment": "(Alex: This was a tough one; there's an obvious response that is incorrect, and we'll see if one of you came up with that.)",
+"note": "",
+"game_id": 5222,
+"season": 32,
+"ep": 138
 }
 }
