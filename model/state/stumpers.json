@@ -16198,5 +16198,165 @@
 "game_id": 5132,
 "season": 32,
 "ep": 69
+},
+"5103": {
+"show": 7174,
+"aired": "2015-11-19",
+"category": "FRENCH NOVEL TITLE HEROES",
+"clue": "He \"looked as if he had been shut up for a long time in a tomb and... been unable to recover the... complexion of the living\"",
+"answer": "the Count of Monte Cristo",
+"players": [
+{
+"name": "Kerry",
+"response": "Who is The Man in the Iron Mask",
+"wager": "$4,800",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who is The Man in the Iron Mask",
+"wager": "$11,600",
+"right": false
+},
+{
+"name": "Alex",
+"response": "Who is good game guys",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex Trebek: [To Alex Jacob] He wrote down, \"Who is good game guys\".) (Alex Jacob: Let's do it again tomorrow.) (Alex Trebek: Ah, do it again tomorrow, yes, indeed.)",
+"note": "2015 Tournament of Champions final game 1.",
+"game_id": 5103,
+"season": 32,
+"ep": 49
+},
+"5100": {
+"show": 7172,
+"aired": "2015-11-17",
+"category": "AFRICAN COUNTRIES",
+"clue": "These 2 6-letter rhyming countries both derive their names from rivers & were both once controlled by Great Britain",
+"answer": "Zambia & Gambia",
+"players": [
+{
+"name": "Vaughn",
+"response": "What are Rwanda and Uganda",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Brennan",
+"response": "What are Uganda & Rwanda",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Alex",
+"response": "What is Aleve",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex Trebek: [To Vaughn] Well, they kind of rhyme, but it's not the right response. They're not named for rivers or share the name of a river.) ... [Audience laughter when Alex Jacob's response is revealed] (Alex Trebek: Does he need Aleve? No. He played so beautifully. The two countries are [*].)",
+"note": "2015 Tournament of Champions semifinal game 2.",
+"game_id": 5100,
+"season": 32,
+"ep": 47
+},
+"5098": {
+"show": 7170,
+"aired": "2015-11-13",
+"category": "GREEK MYTHOLOGY",
+"clue": "Famous mother of Pyrrha, who survived the Great Flood & with her husband repopulated the Earth",
+"answer": "Pandora",
+"players": [
+{
+"name": "Michael",
+"response": "Who is Thisbe",
+"wager": "$8,400",
+"right": false
+},
+{
+"name": "Scott",
+"response": "Who is Demeter",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Alex",
+"response": "Who is Gaea",
+"wager": "$143",
+"right": false
+}
+],
+"comment": "(Alex Trebek: Ah, this was a tough one. She was the first woman created to punish man.) ... (Alex Trebek: [To Alex Jacob] You're coming back next week to play for a quarter-million dollars against these other semifinalists...) (Catherine: Catherine Hardee, Kinston, North Carolina.) (Brennan: Brennan Bushee, Malden, Massachusetts.) (Matt: Matt Jackson, Washington, D.C.) (Kerry: Kerry Greene, Manchester, New Hampshire.) (Alex Trebek: And, of course, added to all of those people, we have these four high scorers among the non-winners...) (Andrew: Andrew Haringer, Squamish, British Columbia.) (Vaughn: Vaughn Winchell, Columbia, Maryland.) (John: John Schultz, Ann Arbor, Michigan.) (Dan: Dan Feitel, Gillette, New Jersey.)",
+"note": "2015 Tournament of Champions quarterfinal game 5.",
+"game_id": 5098,
+"season": 32,
+"ep": 45
+},
+"5095": {
+"show": 7168,
+"aired": "2015-11-11",
+"category": "ABBREVIATIONS",
+"clue": "Its meaning as an individual product dates to 1977; its meaning as conforming to orthodox opinion dates to 1986",
+"answer": "PC",
+"players": [
+{
+"name": "Jennifer",
+"response": "What is idem",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "John",
+"response": "What is i",
+"wager": "$2,800",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is Trad",
+"wager": "$2",
+"right": false
+}
+],
+"comment": "(Alex: The personal product you each use every day, I'm sure.) ... (Alex: [To Matt] No. The item, the personal item that you use is a [*], your computer, and [*], \"politically correct\", came in later.) ... (Alex: [Revealing Matt's wager] $2. Oh, sneaky.)",
+"note": "2015 Tournament of Champions quarterfinal game 3. WE ASKED: Actor Eric Stonestreet.",
+"game_id": 5095,
+"season": 32,
+"ep": 43
+},
+"5085": {
+"show": 7160,
+"aired": "2015-10-30",
+"category": "COLLEGES & UNIVERSITIES",
+"clue": "Founded in 1873, it was endowed by & named for the richest man in America",
+"answer": "Vanderbilt University",
+"players": [
+{
+"name": "Justin",
+"response": "What is Carnegie Mellon",
+"wager": "$1,698",
+"right": false
+},
+{
+"name": "Katie",
+"response": "What is Carnegie Univ",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Nikki",
+"response": "What is Carnegie-Mellon",
+"wager": "$5,801",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5085,
+"season": 32,
+"ep": 35
 }
 }
