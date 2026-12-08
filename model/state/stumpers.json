@@ -15206,5 +15206,133 @@
 "game_id": 5403,
 "season": 33,
 "ep": 2
+},
+"5382": {
+"show": 7353,
+"aired": "2016-07-27",
+"category": "20th CENTURY ENGLISH NOBILITY",
+"clue": "In Africa on Nov. 26, 1922, he anxiously asked Howard Carter, “Can you see anything?”",
+"answer": "Lord Carnarvon",
+"players": [
+{
+"name": "Zlatan",
+"response": "Who is George VI",
+"wager": "$4,799",
+"right": false
+},
+{
+"name": "Barbra",
+"response": "Who is Livingstone",
+"wager": "$2,401",
+"right": false
+},
+{
+"name": "Pranjal",
+"response": "Who is George V",
+"wager": "$8,401",
+"right": false
+}
+],
+"comment": "(Alex: Howard Carter is the man who uncovered King Tut's tomb. And the man who financed all of that expedition was [*].)",
+"note": "Pranjal Vachaspati game 7.",
+"game_id": 5382,
+"season": 32,
+"ep": 228
+},
+"5379": {
+"show": 7348,
+"aired": "2016-07-20",
+"category": "COMMUNICATION",
+"clue": "A 1978 presidential statement recognized October 4 as a day celebrating this communication system",
+"answer": "CB radio",
+"players": [
+{
+"name": "Sophie",
+"response": "What is the teepve telephone",
+"wager": "$799",
+"right": false
+},
+{
+"name": "Conor",
+"response": "What is the Postal Service",
+"wager": "$100",
+"right": false
+},
+{
+"name": "Pranjal",
+"response": "What is radio",
+"wager": "$321",
+"right": false
+}
+],
+"comment": "(Alex: [To Sophie] She wrote down initially \"What is the telephone?\" and was looking to write \"internet\" and then came up with--is that \"TV\"?) (Sophie: Back to the telephone.) ... (Alex: [To Pranjal] \"10-4, 10-4!\" I understand.)",
+"note": "Pranjal Vachaspati game 2.",
+"game_id": 5379,
+"season": 32,
+"ep": 223
+},
+"5377": {
+"show": 7344,
+"aired": "2016-07-14",
+"category": "CIVIL WAR HISTORY",
+"clue": "Of the 4 prewar states that permitted slavery but did not secede, it was the largest in area & latest to join the Union",
+"answer": "Missouri",
+"players": [
+{
+"name": "Sue",
+"response": "What is Texas",
+"wager": "$9,999",
+"right": false
+},
+{
+"name": "Ken",
+"response": "What is Kentucky",
+"wager": "$17,600",
+"right": false
+},
+{
+"name": "Ellen",
+"response": "What is Tennessee Texas",
+"wager": "$16,401",
+"right": false
+}
+],
+"comment": "(Alex: Sounds like an easy subject, but a difficult Final, I believe.) ... (Alex: The correct response--[*]. Kentucky was one of those four states, but it was not the largest.) [ADDENDUM: The other 2 states were Delaware & Maryland.]",
+"note": "",
+"game_id": 5377,
+"season": 32,
+"ep": 219
+},
+"5343": {
+"show": 7337,
+"aired": "2016-07-05",
+"category": "FAMOUS AMERICANS",
+"clue": "In 1902, 25 years after his death, a New York Times article about a family reunion listed his direct descendants at more than 1,000",
+"answer": "Brigham Young",
+"players": [
+{
+"name": "Julie",
+"response": "Who is Abraham Linc",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "Liz",
+"response": "Who was Andrew jackson",
+"wager": "$16,200",
+"right": false
+},
+{
+"name": "TJ",
+"response": "Who is R[illegible]",
+"wager": "$13,601",
+"right": false
+}
+],
+"comment": "(Alex: Who's going to have a lot of descendants? Perhaps someone with a lot of wives.) ... (Alex: [To TJ] The correct response is [*]. Had 26 wives, 47 children, a lot of descendants.)",
+"note": "",
+"game_id": 5343,
+"season": 32,
+"ep": 212
 }
 }
