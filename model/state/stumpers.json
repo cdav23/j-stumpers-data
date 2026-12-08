@@ -15106,5 +15106,105 @@
 "game_id": 5421,
 "season": 33,
 "ep": 15
+},
+"5412": {
+"show": 7365,
+"aired": "2016-09-23",
+"category": "AFRICAN GEOGRAPHY",
+"clue": "The Zambezi River reaches the ocean in this country that lends its name to the body of water where it happens",
+"answer": "Mozambique",
+"players": [
+{
+"name": "Charlie",
+"response": "(blank)",
+"wager": "$1,601",
+"right": false
+},
+{
+"name": "Elena",
+"response": "What is South Afri",
+"wager": "$3,101",
+"right": false
+},
+{
+"name": "Seth",
+"response": "What is Zambia",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: It helps if you know that the Zambezi River flows in an easterly direction.) ... (Alex: [To Seth] No, that's inland. [*] is the country. The [*] Strait right between [*] and Madagascar.)",
+"note": "Seth Wilson game 5.",
+"game_id": 5412,
+"season": 33,
+"ep": 10
+},
+"5407": {
+"show": 7360,
+"aired": "2016-09-16",
+"category": "FILM ADAPTATIONS",
+"clue": "In a 2011 slate.com survey of movie credits, of the top 25 most adapted writers, this novelist is the only one living",
+"answer": "Stephen King",
+"players": [
+{
+"name": "Siddharth",
+"response": "Who is Nicholas Sparks",
+"wager": "$66",
+"right": false
+},
+{
+"name": "Brandon",
+"response": "(blank)",
+"wager": "$15,400",
+"right": false
+},
+{
+"name": "Christine",
+"response": "Who is Grisham",
+"wager": "$14,001",
+"right": false,
+"fixed": [
+"Grisnam",
+"Grisham"
+]
+}
+],
+"comment": "(Alex: [To Christine] She wrote down \"Who is Grisnam?\" Were you thinking--) (Christine: Grisham. It did--) (Alex: John Grisham.) (Christine: It didn't pick up my \"H\".) (Alex: Yeah, John Grisham. A good choice, but incorrect.)",
+"note": "",
+"game_id": 5407,
+"season": 33,
+"ep": 5
+},
+"5403": {
+"show": 7357,
+"aired": "2016-09-13",
+"category": "19th CENTURY MILITARY MEN",
+"clue": "In 1895 he wrote to his family that with \"superhuman strength\" he would \"discover the truth... on the tragic affair\"",
+"answer": "Alfred Dreyfus",
+"players": [
+{
+"name": "André",
+"response": "Who is T. Roosevelt",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Elizabeth",
+"response": "Who is Teddy Roosevelt",
+"wager": "$5,301",
+"right": false
+},
+{
+"name": "Annie",
+"response": "Who is Bismark",
+"wager": "$8,701",
+"right": false
+}
+],
+"comment": "(Alex: [After revealing the correct response] The Dreyfus Affair in France.)",
+"note": "",
+"game_id": 5403,
+"season": 33,
+"ep": 2
 }
 }
