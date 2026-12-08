@@ -14882,5 +14882,133 @@
 "game_id": 5478,
 "season": 33,
 "ep": 56
+},
+"5460": {
+"show": 7404,
+"aired": "2016-11-17",
+"category": "FAMOUS BUILDINGS",
+"clue": "Completed in 1943, this \"city within a city\" has outer walls over 900 feet long",
+"answer": "the Pentagon",
+"players": [
+{
+"name": "Connor",
+"response": "What is Emperor's Palace",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is the Forbidden City",
+"wager": "$17,200",
+"right": false
+},
+{
+"name": "Alec",
+"response": "What Vatican City",
+"wager": "$15,201",
+"right": false
+}
+],
+"comment": "(Alex: In your visits around our nation's capital, you would've come close to this place.)",
+"note": "2016 Teen Tournament semifinal game 2. From DAR Constitution Hall in Washington, D.C.",
+"game_id": 5460,
+"season": 33,
+"ep": 49
+},
+"5455": {
+"show": 7399,
+"aired": "2016-11-10",
+"category": "NATURAL WONDERS",
+"clue": "Roughly half the size of Texas, it's the largest structure made by living creatures & can even be seen from space",
+"answer": "the Great Barrier Reef",
+"players": [
+{
+"name": "Sabrina",
+"response": "What are... THOSE",
+"wager": "$9,555",
+"right": false
+},
+{
+"name": "Jack",
+"response": "What is the Great Wall of China",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is the Great Wall of China",
+"wager": "$799",
+"right": false
+}
+],
+"comment": "",
+"note": "2016 Teen Tournament quarterfinal game 2. From DAR Constitution Hall in Washington, D.C.",
+"game_id": 5455,
+"season": 33,
+"ep": 44
+},
+"5449": {
+"show": 7397,
+"aired": "2016-11-08",
+"category": "COMMONWEALTH COUNTRIES",
+"clue": "The constitution of this country came into effect on Feb. 4, 1997 & by 2016, 13 parties were represented in its parliament",
+"answer": "South Africa",
+"players": [
+{
+"name": "Allon",
+"response": "What is Northern Ireland",
+"wager": "$3,202",
+"right": false
+},
+{
+"name": "Stephanie",
+"response": "What is Scotland",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Georjean",
+"response": "What",
+"wager": "$6,601",
+"right": false
+}
+],
+"comment": "(Alex: [After revealing Georjean's response] [*], after the fall of apartheid.)",
+"note": "",
+"game_id": 5449,
+"season": 33,
+"ep": 42
+},
+"5446": {
+"show": 7390,
+"aired": "2016-10-28",
+"category": "SHAKESPEARE",
+"clue": "These 2 title characters who have the same pair of initials both die by stabbing",
+"answer": "Juliet Capulet & Julius Caesar",
+"players": [
+{
+"name": "Meghan",
+"response": "Who are J Romeo+ Juliet",
+"wager": "$8,800",
+"right": false
+},
+{
+"name": "Ken",
+"response": "Who are Lady Mab& an",
+"wager": "$7,701",
+"right": false
+},
+{
+"name": "Julia",
+"response": "Who are Hamlet & Horatio",
+"wager": "$6,601",
+"right": false
+}
+],
+"comment": "(Alex: There is a male and a female. If you didn't get the male first, this was going to bring you a lot of grief.)",
+"note": "",
+"game_id": 5446,
+"season": 33,
+"ep": 35
 }
 }
