@@ -16454,5 +16454,133 @@
 "game_id": 5055,
 "season": 32,
 "ep": 13
+},
+"5049": {
+"show": 7134,
+"aired": "2015-09-24",
+"category": "FOREIGN PHRASES",
+"clue": "This French phrase refers to part of the Order of the Holy Ghost; its knights became known for serving superb dinners",
+"answer": "Cordon Bleu",
+"players": [
+{
+"name": "Kyle",
+"response": "What is Michelin",
+"wager": "$1,300",
+"right": false
+},
+{
+"name": "Dylan",
+"response": "What is espirit de corps",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Amanda",
+"response": "What is San Sprit",
+"wager": "$11,201",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5049,
+"season": 32,
+"ep": 9
+},
+"5046": {
+"show": 7132,
+"aired": "2015-09-22",
+"category": "PRESIDENTIAL ELECTIONS",
+"clue": "The only election year since 1952 in which neither major-party candidate had been president or vice president",
+"answer": "2008",
+"players": [
+{
+"name": "Mai",
+"response": "What 1980",
+"wager": "$3,001",
+"right": false
+},
+{
+"name": "Natalie",
+"response": "What is 1976",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Dylan",
+"response": "What is the election of 2000",
+"wager": "$6,301",
+"right": false
+}
+],
+"comment": "(Alex: [To Dylan] No, you were off by 8 years, when Barack Obama and John McCain dueled.)",
+"note": "",
+"game_id": 5046,
+"season": 32,
+"ep": 7
+},
+"5040": {
+"show": 7128,
+"aired": "2015-09-16",
+"category": "OSCAR-NOMINATED SONGS",
+"clue": "This song from a 1999 animated film about censorship had a word censored from its Oscar performance",
+"answer": "\"Blame Canada\" (from South Park: Bigger, Longer & Uncut)",
+"players": [
+{
+"name": "Talia",
+"response": "What is the love ballad of turd ferguson PS :)",
+"wager": "$600",
+"right": false
+},
+{
+"name": "Kevin",
+"response": "What is Persepolis",
+"wager": "$6,300",
+"right": false
+},
+{
+"name": "Audrey",
+"response": "What is Toy Story",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5040,
+"season": 32,
+"ep": 3
+},
+"5037": {
+"show": 7126,
+"aired": "2015-09-14",
+"category": "AMERICAN POEMS",
+"clue": "The title of this poem that begins the 1916 book \"Mountain Interval\" was inspired by long country walks",
+"answer": "\"The Road Not Taken\" (by Robert Frost)",
+"players": [
+{
+"name": "Rook",
+"response": "What is In a Yellow Wood",
+"wager": "$13,200",
+"right": false
+},
+{
+"name": "Ed",
+"response": "What is A Good Walk",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Tara",
+"response": "What is Song of Myself",
+"wager": "$12,500",
+"right": false
+}
+],
+"comment": "",
+"note": "First game of Season 32.",
+"game_id": 5037,
+"season": 32,
+"ep": 1
 }
 }
