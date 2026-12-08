@@ -14242,5 +14242,69 @@
 "game_id": 5609,
 "season": 33,
 "ep": 155
+},
+"5595": {
+"show": 7502,
+"aired": "2017-04-04",
+"category": "CONTEMPORARY ARTISTS",
+"clue": "Raised in industrial Yorkshire, he moved to L.A. in 1964 & thought, \"This is the place to be--in the land of swimming pools\"",
+"answer": "David Hockney",
+"players": [
+{
+"name": "Lena",
+"response": "Who is Hirst",
+"wager": "$1,998",
+"right": false
+},
+{
+"name": "Jace",
+"response": "Who is Warhol",
+"wager": "$1,799",
+"right": false
+},
+{
+"name": "Abigail",
+"response": "Who is Damien Hirst",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 5595,
+"season": 33,
+"ep": 147
+},
+"5575": {
+"show": 7491,
+"aired": "2017-03-20",
+"category": "PAPAL NAMES",
+"clue": "From the mid-20th century, it's the most recent papal name that's the same in Latin & in English",
+"answer": "Pius",
+"players": [
+{
+"name": "Eli",
+"response": "What is Paul",
+"wager": "$4,700",
+"right": false
+},
+{
+"name": "Christiane",
+"response": "What is John",
+"wager": "$5,998",
+"right": false
+},
+{
+"name": "Rebecca",
+"response": "What is Leo",
+"wager": "$3,700",
+"right": false
+}
+],
+"comment": "(Alex: [To Eli] Paulus is Latin, of course, and it's not the same in English.) ... (Alex: [To Christiane] No, Johannes, John, not the same.) ... (Alex: The last pope of this name was in the '40s--Pope [*] XII.)",
+"note": "",
+"game_id": 5575,
+"season": 33,
+"ep": 136
 }
 }
