@@ -16614,5 +16614,69 @@
 "game_id": 5005,
 "season": 31,
 "ep": 228
+},
+"4951": {
+"show": 7105,
+"aired": "2015-07-03",
+"category": "NORTH AMERICAN RIVERS",
+"clue": "At about 100 miles it's not one of Canada's 100 longest rivers, but in the 1890s it became perhaps the most famous",
+"answer": "the Klondike River",
+"players": [
+{
+"name": "Jon",
+"response": "What is the St. Lawrence",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Hilary",
+"response": "What is the Yukon River",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "Erik",
+"response": "What is the Yukon",
+"wager": "$16,100",
+"right": false
+}
+],
+"comment": "(Alex: [To Erik] No. It's a tributary of the Yukon. What happened in Canada in the 1890s? The Gold Rush.)",
+"note": "",
+"game_id": 4951,
+"season": 31,
+"ep": 210
+},
+"4923": {
+"show": 7090,
+"aired": "2015-06-12",
+"category": "SHIPS IN THE NEWS",
+"clue": "In 2012 Nature magazine ran an obituary for this ship, which \"died after a long struggle with bad publicity\"",
+"answer": "the Exxon Valdez",
+"players": [
+{
+"name": "Mike",
+"response": "What is S.S. Minnow",
+"wager": "$1,974",
+"right": false
+},
+{
+"name": "Daniel",
+"response": "What is the Concordia",
+"wager": "$1,400",
+"right": false
+},
+{
+"name": "Darren",
+"response": "What is the Google barge",
+"wager": "$2,400",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4923,
+"season": 31,
+"ep": 195
 }
 }
