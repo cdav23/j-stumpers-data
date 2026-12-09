@@ -17574,5 +17574,101 @@
 "game_id": 4732,
 "season": 31,
 "ep": 51
+},
+"4731": {
+"show": 6945,
+"aired": "2014-11-21",
+"category": "SHAKESPEAREAN GEOGRAPHY",
+"clue": "Of the 5 cities mentioned in Shakespeare play titles, it's the only one not found in Europe",
+"answer": "Tyre",
+"players": [
+{
+"name": "Ben",
+"response": "What is Windsor",
+"wager": "$4,201",
+"right": false
+},
+{
+"name": "Julia",
+"response": "(blank)",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Arthur",
+"response": "What is Thebes",
+"wager": "$10,400",
+"right": false
+}
+],
+"comment": "(Alex: This was a tough one.) ... (Alex: [To Ben] There's no Cairo in a Shakespeare title.) ... (Alex: [To Arthur] No, the play is Pericles of [*]. [*], not Thebes. It's going to cost Arthur something. $10,400, everything. Yesterday, he had $15,600. He's gonna wind up in second place, but Ben Ingram, come on! Way to go.) (Ben: [To himself] I don't know how that happened.) (Alex: Congratulations.) (Ben: Thank you.) (Alex: All right, a worthy champion. $100,000 for Arthur, $50,000 to Julia, and we thank you for tuning us in. So long, everybody.)",
+"note": "2014 Tournament of Champions final game 2.",
+"game_id": 4731,
+"season": 31,
+"ep": 50
+},
+"4723": {
+"show": 6934,
+"aired": "2014-11-06",
+"category": "HIGHWAYS & BYWAYS",
+"clue": "The Hiram Bingham Highway, opened in 1948, is the last leg linking Machu Picchu with this World Heritage site, a city about 50 miles off",
+"answer": "Cuzco",
+"players": [
+{
+"name": "ché",
+"response": "What is Lima",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Hillary",
+"response": "What is Arequipa",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Charles",
+"response": "What is Lima",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4723,
+"season": 31,
+"ep": 39
+},
+"4715": {
+"show": 6930,
+"aired": "2014-10-31",
+"category": "INVENTIONS",
+"clue": "This machine was invented in 1929; the government began buying them to help prevent any more in a series of Army Air Corps fatalities",
+"answer": "the flight simulator",
+"players": [
+{
+"name": "Allison",
+"response": "What are helicopters",
+"wager": "$1,800",
+"right": false
+},
+{
+"name": "Tyler",
+"response": "What is The Flak Jacket",
+"wager": "$500",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "What is ejector seat",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4715,
+"season": 31,
+"ep": 35
 }
 }
