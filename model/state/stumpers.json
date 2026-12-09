@@ -17926,5 +17926,69 @@
 "game_id": 4684,
 "season": 31,
 "ep": 12
+},
+"4668": {
+"show": 6903,
+"aired": "2014-09-24",
+"category": "ALLITERATION",
+"clue": "This metaphor used by Shakespeare & Coleridge to denote an ending is based on a legend that never really happens in nature",
+"answer": "swan song",
+"players": [
+{
+"name": "Laura",
+"response": "What is a happy h",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Irv",
+"response": "(blank)",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Catherine",
+"response": "(blank)",
+"wager": "$2,001",
+"right": false
+}
+],
+"comment": "",
+"note": "Catherine Hardee game 2.",
+"game_id": 4668,
+"season": 31,
+"ep": 8
+},
+"4648": {
+"show": 6896,
+"aired": "2014-09-15",
+"category": "AUTHORS",
+"clue": "In 1937 his sister said he had \"hats of every description\" which he would use as a \"foundation of his next book\"",
+"answer": "Dr. Seuss",
+"players": [
+{
+"name": "Steve",
+"response": "(blank)",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Winston",
+"response": "Who is I’m sorry, Claire",
+"wager": "$6,998",
+"right": false
+},
+{
+"name": "Elizabeth",
+"response": "Who is someone who's nev",
+"wager": "$600",
+"right": false
+}
+],
+"comment": "(Alex: Now, if you were able to remember that he wrote a book called The 500 Hats of Bartholomew Cubbins, it would have helped you immensely.) ... [Alex interprets Steve's response as \"Who is Z\".] ... (Alex: [To Winston] You let her down.) [Laughter] ... (Elizabeth: \"Who is someone who's never been in my kitchen?\" That's what I was going for.) (Alex: Good for humor, but not good for a correct response.)",
+"note": "First game of Season 31. New title graphics. Alex re-grows his mustache.",
+"game_id": 4648,
+"season": 31,
+"ep": 1
 }
 }
