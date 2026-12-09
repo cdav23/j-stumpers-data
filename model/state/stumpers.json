@@ -16934,5 +16934,69 @@
 "game_id": 4883,
 "season": 31,
 "ep": 163
+},
+"4859": {
+"show": 7035,
+"aired": "2015-03-27",
+"category": "TRANSPORTATION",
+"clue": "Incorporated in 1948, this company chose its name from the book of the Hebrew prophet Hosea",
+"answer": "El Al Airlines",
+"players": [
+{
+"name": "Jacqueline",
+"response": "(blank)",
+"wager": "$6,200",
+"right": false
+},
+{
+"name": "Eric",
+"response": "What is Amtrak",
+"wager": "$14,599",
+"right": false
+},
+{
+"name": "Michael",
+"response": "What is Greyhound",
+"wager": "$16,199",
+"right": false
+}
+],
+"comment": "(Alex: It helps if you're in the right area. If you're on the ground, you're in trouble.) ... (Alex: [To Eric] No, he's on the ground, on the rails. And he's on the rails in more ways than one. He loses $14,599. He has $6,201...) ... (Alex: No, think of air, think of Hebrew, [*]. And the year, very important, 1948.)",
+"note": "Michael Bilow game 1.",
+"game_id": 4859,
+"season": 31,
+"ep": 140
+},
+"4853": {
+"show": 7029,
+"aired": "2015-03-19",
+"category": "LITERARY ANAGRAMS",
+"clue": "Vivian Darkbloom, a minor character in a 1955 novel by this foreign-born author, is an anagram of his name",
+"answer": "Vladimir Nabokov",
+"players": [
+{
+"name": "Gina",
+"response": "(blank)",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Andrea",
+"response": "Who is __",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Brandon",
+"response": "Who [something illegible that looks like \"Burnnrad\"]",
+"wager": "$9,801",
+"right": false
+}
+],
+"comment": "(Alex: Ah, was this a killer or what?) ... (Alex: [To Brandon] I can't even read it. Vivian Darkbloom was a writer mentioned in Lolita by [*].)",
+"note": "",
+"game_id": 4853,
+"season": 31,
+"ep": 134
 }
 }
