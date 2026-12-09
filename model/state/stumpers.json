@@ -17158,5 +17158,165 @@
 "game_id": 4816,
 "season": 31,
 "ep": 111
+},
+"4813": {
+"show": 7005,
+"aired": "2015-02-13",
+"category": "HISTORIC NAMES ON THE MAP",
+"clue": "Nothing is known of his early life in England before 1600 or of the end of his life in North America after June 22, 1611",
+"answer": "Henry Hudson",
+"players": [
+{
+"name": "Cathy",
+"response": "Who was Rolf",
+"wager": "$9,600",
+"right": false
+},
+{
+"name": "Adam",
+"response": "Who was Roanoke",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "Who is Raleigh",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: No, I suspect all three of you were going too far south. It was on the man's third voyage to North America. He was set adrift by mutineers. [*]. No one knows where he died.)",
+"note": "2015 Teachers Tournament final game 2.",
+"game_id": 4813,
+"season": 31,
+"ep": 110
+},
+"4812": {
+"show": 7003,
+"aired": "2015-02-11",
+"category": "REFERENCE BOOK MAKERS",
+"clue": "In 1863 he used the epigraph \"I have gathered... other men's flowers, & nothing but the thread that binds them is mine own\"",
+"answer": "John Bartlett",
+"players": [
+{
+"name": "Colin",
+"response": "Who is Thoreau",
+"wager": "$2,300",
+"right": false
+},
+{
+"name": "Mary",
+"response": "Who is Audubon",
+"wager": "$8,600",
+"right": false
+},
+{
+"name": "Cathy",
+"response": "Who was Webster",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Cathy] Thinking of the dictionary. No, you should've been thinking of quotations. [*]; Bartlett's Quotations. What did it cost you? Not much, $1,000. You're gonna be a finalist. You're gonna play for $100,000. Come on over here, Cathy Farrell. You were very, very good in this game. Congratulations. And now, here are the two players you get to face, starting tomorrow:) (Adam: Adam Elkana-Hale, St. Louis.) (Jennifer: Jennifer Giles, Longmont, Colorado.)",
+"note": "2015 Teachers Tournament semifinal game 3.",
+"game_id": 4812,
+"season": 31,
+"ep": 108
+},
+"4801": {
+"show": 6997,
+"aired": "2015-02-03",
+"category": "MATH TERMS",
+"clue": "This word for a process that leads to the solution to a problem comes from the Arabic name of a 9th century mathematician",
+"answer": "algorithm",
+"players": [
+{
+"name": "Michael",
+"response": "What is equatio",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Cathy",
+"response": "What is algebra",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Lydia",
+"response": "What is a proof",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "",
+"note": "2015 Teachers Tournament quarterfinal game 2.",
+"game_id": 4801,
+"season": 31,
+"ep": 102
+},
+"4794": {
+"show": 6992,
+"aired": "2015-01-27",
+"category": "BEST ACTOR OSCARS",
+"clue": "1 of 2 performers to win 2 Best Actor Oscars for films that won Best Picture",
+"answer": "Marlon Brando or Dustin Hoffman",
+"players": [
+{
+"name": "Jennifer",
+"response": "Who is Tom Hanks",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Christine",
+"response": "Who is Daniel Day Lewis",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Brian",
+"response": "Who is DiCaprio",
+"wager": "$7,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Jennifer] Tom won two Oscars, but only one of them was for Best Picture.) ... (Alex: [To Christine] Daniel Day-Lewis won three Oscars, but none of them in a best film.)",
+"note": "",
+"game_id": 4794,
+"season": 31,
+"ep": 97
+},
+"4785": {
+"show": 6986,
+"aired": "2015-01-19",
+"category": "BRITISH BUSINESS NAMES",
+"clue": "Still around, these 2 rival companies began with a 1744 sale of \"scarce & valuable books\" & a 1766 sale of chamber pots",
+"answer": "Christie's & Sotheby's",
+"players": [
+{
+"name": "Tim",
+"response": "What are Harrods & Selfridges",
+"wager": "$11,300",
+"right": false
+},
+{
+"name": "Leah",
+"response": "What are Lloyds ofLondon & Sothebys",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "Nicholas",
+"response": "What Barnes + Noble Border",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Nicholas] No, no, no. You have to think of the auction houses of [*].)",
+"note": "",
+"game_id": 4785,
+"season": 31,
+"ep": 91
 }
 }
