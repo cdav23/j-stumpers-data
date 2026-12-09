@@ -16582,5 +16582,37 @@
 "game_id": 5037,
 "season": 32,
 "ep": 1
+},
+"5005": {
+"show": 7123,
+"aired": "2015-07-29",
+"category": "WOMEN AUTHORS",
+"clue": "This woman who passed away in 2015 wrote what is billed as Australia's \"Gone with the Wind\"",
+"answer": "Colleen McCullough",
+"players": [
+{
+"name": "Jennifer",
+"response": "Who is Falk",
+"wager": "$10,786",
+"right": false
+},
+{
+"name": "Colby",
+"response": "Who is Lessing",
+"wager": "$15,000",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "(blank)",
+"wager": "$18,100",
+"right": false
+}
+],
+"comment": "(Alex: [To Jonathan] ...and he's shaking his head because he was unable to come up with the author of The Thorn Birds, [*].) ... (Alex: Colby Potter, you win with the smallest total of this year, a Jeopardy! champ with $200.)",
+"note": "Some of Alex Trebek's audio was re-recorded when his voice recovered.",
+"game_id": 5005,
+"season": 31,
+"ep": 228
 }
 }
