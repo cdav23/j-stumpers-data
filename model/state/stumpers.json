@@ -16678,5 +16678,197 @@
 "game_id": 4923,
 "season": 31,
 "ep": 195
+},
+"4915": {
+"show": 7085,
+"aired": "2015-06-05",
+"category": "MOTTOES",
+"clue": "Though the 2 men were very different, this 4-word motto came to represent both Oscar Wilde & Louis B. Mayer",
+"answer": "\"Art for art's sake\"",
+"players": [
+{
+"name": "Jean",
+"response": "(blank)",
+"wager": "$2,501",
+"right": false
+},
+{
+"name": "Addison",
+"response": "(blank)",
+"wager": "$8,001",
+"right": false
+},
+{
+"name": "Chris",
+"response": "What is I'm an Oscar Ma",
+"wager": "$500",
+"right": false
+}
+],
+"comment": "(Alex: Louis B. Mayer was the longtime head of MGM films that was located on this lot for about half a century.) ... (Alex: [To Chris] No, the motto of Metro-Goldwyn-Mayer films, [*].)",
+"note": "",
+"game_id": 4915,
+"season": 31,
+"ep": 190
+},
+"4912": {
+"show": 7083,
+"aired": "2015-06-03",
+"category": "BRITISH CITIES",
+"clue": "The name of this Southern city famous in literature is from words meaning \"Kent people's stronghold\"",
+"answer": "Canterbury",
+"players": [
+{
+"name": "Jacob",
+"response": "What is Agincourt Cornall",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Pete",
+"response": "What is London",
+"wager": "$4,500",
+"right": false
+},
+{
+"name": "Jami",
+"response": "What is Liverpool",
+"wager": "$5,800",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4912,
+"season": 31,
+"ep": 188
+},
+"4901": {
+"show": 7076,
+"aired": "2015-05-25",
+"category": "HYMNS",
+"clue": "A Christian hymn & a Jewish holiday hymn are both titled this, also the name of a 2009 Tony-nominated musical",
+"answer": "Rock Of Ages",
+"players": [
+{
+"name": "Michael",
+"response": "(blank)",
+"wager": "$6,599",
+"right": false
+},
+{
+"name": "Amy",
+"response": "(blank)",
+"wager": "$6,599",
+"right": false
+},
+{
+"name": "Choyon",
+"response": "What is Kinky Boots",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "[Amy's response was revealed first.] (Alex: [To Choyon] Yes, indeed. Whenever people go to temple or go to church, they sing \"Kinky Boots\"!)",
+"note": "",
+"game_id": 4901,
+"season": 31,
+"ep": 181
+},
+"4895": {
+"show": 7070,
+"aired": "2015-05-15",
+"category": "CELEBRITY MEMOIRS",
+"clue": "Memoirs by Righteous Brothers singer Bill Medley & this late actor share the title \"The Time of My Life\"",
+"answer": "Patrick Swayze",
+"players": [
+{
+"name": "Cynthia",
+"response": "Who i",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Zachary",
+"response": "Who was jason Robards",
+"wager": "$11,400",
+"right": false
+},
+{
+"name": "Penn",
+"response": "Who is Leonard Nimoy",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Alex: This was a little tough, but if you remembered the film Dirty Dancing, it would have helped immensely.) ... (Penn: But I still win, so who cares?) ... (Penn: [To the audience, upon winning] You call that applause?! You call that applause?!)",
+"note": "2015 Celebrity Jeopardy! game 5.",
+"game_id": 4895,
+"season": 31,
+"ep": 175
+},
+"4894": {
+"show": 7069,
+"aired": "2015-05-14",
+"category": "BESTSELLING BOOKS",
+"clue": "In 2014 a collection of her columns became the 1st bestseller entirely by this woman who championed many other bestsellers",
+"answer": "Oprah Winfrey",
+"players": [
+{
+"name": "Josh",
+"response": "Who is at least this is for charity",
+"wager": "$3,800",
+"right": false
+},
+{
+"name": "Ginger",
+"response": "Who is Ann",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Bellamy",
+"response": "Who is Nora Ephron",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "",
+"note": "2015 Celebrity Jeopardy! game 4.",
+"game_id": 4894,
+"season": 31,
+"ep": 174
+},
+"4892": {
+"show": 7067,
+"aired": "2015-05-12",
+"category": "BUSINESS",
+"clue": "These 2 American businessmen are seen here in early 20th century photos",
+"answer": "Harley & Davidson",
+"players": [
+{
+"name": "Kevin",
+"response": "Who are the wright brothers",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Mark",
+"response": "Who are Ford + Pontiac",
+"wager": "$4,300",
+"right": false
+},
+{
+"name": "Aaron",
+"response": "Who are Ernst & Young",
+"wager": "$4,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Kevin] You lose everything. You drop to $0.) (Kevin: You're a bad man, Alex.) (Alex: I know. ... I used to be Mr. Wonderful.) ... (Alex: What piece of equipment do you see there? Motorcycles.)",
+"note": "2015 Celebrity Jeopardy! game 2.",
+"game_id": 4892,
+"season": 31,
+"ep": 172
 }
 }
