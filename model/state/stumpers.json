@@ -16998,5 +16998,165 @@
 "game_id": 4853,
 "season": 31,
 "ep": 134
+},
+"4844": {
+"show": 7018,
+"aired": "2015-03-04",
+"category": "PRESIDENTS & THE WHITE HOUSE",
+"clue": "When the current presidential occupant of the White House was born, this president was living there",
+"answer": "John Fitzgerald Kennedy",
+"players": [
+{
+"name": "Laura",
+"response": "Who is Lyndon Johnson",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Alvin",
+"response": "Who was Eisenhower",
+"wager": "$13,200",
+"right": false
+},
+{
+"name": "Dave",
+"response": "Who was Eisenhower",
+"wager": "$10,201",
+"right": false
+}
+],
+"comment": "(Alex: [To Dave] No--[*]. President Obama was born in 1961.)",
+"note": "",
+"game_id": 4844,
+"season": 31,
+"ep": 123
+},
+"4833": {
+"show": 7013,
+"aired": "2015-02-25",
+"category": "LANGUAGES",
+"clue": "They're the 2 states with the highest percentage of people who speak French at home",
+"answer": "Louisiana & Maine",
+"players": [
+{
+"name": "Michael",
+"response": "What are LA + WI",
+"wager": "$5,800",
+"right": false
+},
+{
+"name": "Dava-Leigh",
+"response": "What is Louisiana + Michigan",
+"wager": "$4,500",
+"right": false
+},
+{
+"name": "Laura",
+"response": "What are Louisiana + Florida",
+"wager": "$3,801",
+"right": false
+}
+],
+"comment": "(Alex: No, [*], right next door to the Canadian province of Quebec.)",
+"note": "",
+"game_id": 4833,
+"season": 31,
+"ep": 118
+},
+"4829": {
+"show": 7010,
+"aired": "2015-02-20",
+"category": "WORD ORIGINS",
+"clue": "Describing anything very showy, in architecture it refers to a style using curves like tongues of fire",
+"answer": "flamboyant",
+"players": [
+{
+"name": "Ashley",
+"response": "What is ornal",
+"wager": "$7,400",
+"right": false
+},
+{
+"name": "Dava-Leigh",
+"response": "What is ornate",
+"wager": "$9,500",
+"right": false
+},
+{
+"name": "Christina",
+"response": "What is ornate",
+"wager": "$13,900",
+"right": false
+}
+],
+"comment": "(Alex: It might've helped, I suppose, if we had told you that it comes from the French.) ... [Ashley was going for \"ornate\".] ... (Alex: Flambé, [*]. [*].)",
+"note": "",
+"game_id": 4829,
+"season": 31,
+"ep": 115
+},
+"4817": {
+"show": 7007,
+"aired": "2015-02-17",
+"category": "CALIFORNIA CITIES",
+"clue": "A park, elementary school & medical pavilion named for Herbert Hoover are found in this 2-word California city",
+"answer": "Palo Alto",
+"players": [
+{
+"name": "Andy",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Eamon",
+"response": "What is Yorba Linda",
+"wager": "$10,600",
+"right": false
+},
+{
+"name": "Stephanie",
+"response": "What is San Diego",
+"wager": "$1,001",
+"right": false
+}
+],
+"comment": "(Alex: Herbert Hoover graduated from Stanford, so the correct response was [*].)",
+"note": "",
+"game_id": 4817,
+"season": 31,
+"ep": 112
+},
+"4816": {
+"show": 7006,
+"aired": "2015-02-16",
+"category": "MYTHOLOGY",
+"clue": "The ancient Greeks derived the name of this evil sorceress from a verb meaning \"to plot\"",
+"answer": "Medea",
+"players": [
+{
+"name": "Susan",
+"response": "Who is Hecuba",
+"wager": "$4,800",
+"right": false
+},
+{
+"name": "Karen",
+"response": "WHO IS CIRCE",
+"wager": "$10,600",
+"right": false
+},
+{
+"name": "Andy",
+"response": "WHO IS HECATE",
+"wager": "$9,801",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4816,
+"season": 31,
+"ep": 111
 }
 }
