@@ -18054,5 +18054,197 @@
 "game_id": 4555,
 "season": 30,
 "ep": 211
+},
+"4549": {
+"show": 6873,
+"aired": "2014-07-02",
+"category": "U.S. GEOGRAPHY",
+"clue": "2 places called Point Udall, referred to as the USA's easternmost & westernmost points, are in these 2 territories",
+"answer": "Guam & the Virgin Islands",
+"players": [
+{
+"name": "Matthew",
+"response": "What are New Alaska & Maine",
+"wager": "$3,500",
+"right": false
+},
+{
+"name": "Howard",
+"response": "What are ^ Amer Samoa and Guam",
+"wager": "$6,100",
+"right": false
+},
+{
+"name": "Christi",
+"response": "What are Guam + American S Samoa",
+"wager": "$3,001",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4549,
+"season": 30,
+"ep": 208
+},
+"4546": {
+"show": 6869,
+"aired": "2014-06-26",
+"category": "SCIENCE & INDUSTRY",
+"clue": "In 1891 this European said, \"Perhaps my factories will put an end to war sooner than your congresses\"",
+"answer": "Alfred Nobel",
+"players": [
+{
+"name": "Patti",
+"response": "Who is Carnegie",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Ari",
+"response": "Who is This handsome gentleman",
+"wager": "$2,700",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "(blank)",
+"wager": "$700",
+"right": false
+}
+],
+"comment": "(Alex: And it's a European whose name has become synonymous with peace.)",
+"note": "",
+"game_id": 4546,
+"season": 30,
+"ep": 204
+},
+"4545": {
+"show": 6868,
+"aired": "2014-06-25",
+"category": "WORLD LEADERS",
+"clue": "Since 1953 5 consecutive siblings have been this country's head of state",
+"answer": "Saudi Arabia",
+"players": [
+{
+"name": "Jesse",
+"response": "What is Thailand",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Alana",
+"response": "What is Denmark",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "What is Sweden",
+"wager": "$3,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4545,
+"season": 30,
+"ep": 203
+},
+"4538": {
+"show": 6860,
+"aired": "2014-06-13",
+"category": "FOREIGN AFFAIRS",
+"clue": "William Sullivan retired from the Foreign Service in 1979; he was the last U.S. Ambassador to this country",
+"answer": "Iran",
+"players": [
+{
+"name": "Shelby",
+"response": "What is North Vietnam",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Katie",
+"response": "What is East Germany",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Whitney",
+"response": "What is Zaire",
+"wager": "$16,801",
+"right": false
+}
+],
+"comment": "(Alex: [To Katie] No, 1979, you're a little too early there.)",
+"note": "Mike Janela of Guinness World Records presents Alex Trebek with a framed certificate recognizing his hosting record: \"The most gameshow episodes hosted by the same presenter (same program) is 6,829 by Alex Trebek on 'Jeopardy!' in Culver City, California, USA as of 17 April 2014\".",
+"game_id": 4538,
+"season": 30,
+"ep": 195
+},
+"4536": {
+"show": 6858,
+"aired": "2014-06-11",
+"category": "CAPITAL CITY WORDPLAY",
+"clue": "Ending in the same 2 letters, these 2 are capitals of a nation that covers a continent & of a nation reaching onto 2 continents",
+"answer": "Canberra & Ankara",
+"players": [
+{
+"name": "Molly",
+"response": "What are Moscow +",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Sari",
+"response": "What are Istanbul &",
+"wager": "$7,001",
+"right": false
+},
+{
+"name": "Darren",
+"response": "What",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4536,
+"season": 30,
+"ep": 193
+},
+"4535": {
+"show": 6856,
+"aired": "2014-06-09",
+"category": "THE MEDITERRANEAN",
+"clue": "It's the only U.N. member country in the Mediterranean where English is an official national language",
+"answer": "Malta",
+"players": [
+{
+"name": "Jack",
+"response": "What is Vatican City",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Heather",
+"response": "What is Cyprus",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Molly",
+"response": "What is Morocco",
+"wager": "$2,300",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4535,
+"season": 30,
+"ep": 191
 }
 }
