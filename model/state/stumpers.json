@@ -17990,5 +17990,69 @@
 "game_id": 4648,
 "season": 31,
 "ep": 1
+},
+"4558": {
+"show": 6878,
+"aired": "2014-07-09",
+"category": "CONSTITUTIONAL MONARCHIES",
+"clue": "The constitution of this country allows the monarch to abdicate, which has happened in 1948, 1980 & 2013",
+"answer": "the Netherlands",
+"players": [
+{
+"name": "Sara Tess",
+"response": "What is Monacco",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Nick",
+"response": "What is Japan",
+"wager": "$11,600",
+"right": false
+},
+{
+"name": "Campbell",
+"response": "What is Bahrain",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4558,
+"season": 30,
+"ep": 213
+},
+"4555": {
+"show": 6876,
+"aired": "2014-07-07",
+"category": "GOVERNMENT",
+"clue": "\"Features\" at the website of this agency include \"Protection\", \"Investigations\" & \"Know Your Money\"",
+"answer": "the Secret Service",
+"players": [
+{
+"name": "Kay",
+"response": "What is the Consumer Protection Agency",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Robyn",
+"response": "What is the Dept. of the Treasury",
+"wager": "$7,300",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What is the Consumer Financial Protection Bureau",
+"wager": "$8,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4555,
+"season": 30,
+"ep": 211
 }
 }
