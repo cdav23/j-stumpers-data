@@ -17670,5 +17670,261 @@
 "game_id": 4715,
 "season": 31,
 "ep": 35
+},
+"4708": {
+"show": 6925,
+"aired": "2014-10-24",
+"category": "TONY NOMINATIONS",
+"clue": "Although she has appeared in only 2 Broadway musicals, she got Tony nominations for both, for 1962 & 1964",
+"answer": "Barbra Streisand",
+"players": [
+{
+"name": "Amy!",
+"response": "Who is Julie Andrews",
+"wager": "$3,100",
+"right": false
+},
+{
+"name": "Sam",
+"response": "Who is Midler",
+"wager": "$8,001",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "Who is Julie Andrews",
+"wager": "$600",
+"right": false
+}
+],
+"comment": "(Alex: I Can Get It For You Wholesale and Funny Girl.)",
+"note": "",
+"game_id": 4708,
+"season": 31,
+"ep": 30
+},
+"4707": {
+"show": 6924,
+"aired": "2014-10-23",
+"category": "FRENCH FOOD HISTORY",
+"clue": "A popular product was born when Jean Naigeon of this city substituted the juice of unripe grapes for vinegar",
+"answer": "Dijon",
+"players": [
+{
+"name": "Ali",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Angela",
+"response": "What is red wine v",
+"wager": "$8,300",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "What is Paris",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Alex: It made the product less acidic, hence more popular, and it's still popular today.) ... (Alex: [To Angela] You were going for red wine vinegar, it looks like.) ... (Alex: We're thinking of mustard, and [*] mustard. That's the city.)",
+"note": "",
+"game_id": 4707,
+"season": 31,
+"ep": 29
+},
+"4698": {
+"show": 6920,
+"aired": "2014-10-17",
+"category": "COATS OF ARMS",
+"clue": "This country's coat of arms features a palm tree & a 19th century American sailing ship",
+"answer": "Liberia",
+"players": [
+{
+"name": "John",
+"response": "What is the Bahamas",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Alexander",
+"response": "What is Marshall islands",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What is the Philippines",
+"wager": "$13,000",
+"right": false
+}
+],
+"comment": "(Alex: You had to think about a country with a connection to America, and that country is [*].)",
+"note": "",
+"game_id": 4698,
+"season": 31,
+"ep": 25
+},
+"4696": {
+"show": 6918,
+"aired": "2014-10-15",
+"category": "WORDPLAY",
+"clue": "Subtract a letter from the name of a keystroke found in computer commands & you get this violent reaction to social change",
+"answer": "backlash (from \"backslash\")",
+"players": [
+{
+"name": "Regina",
+"response": "What",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Shane",
+"response": "What is upheaval",
+"wager": "$12,200",
+"right": false
+},
+{
+"name": "John",
+"response": "What control",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4696,
+"season": 31,
+"ep": 23
+},
+"4694": {
+"show": 6916,
+"aired": "2014-10-13",
+"category": "SPORTS FIGURES",
+"clue": "He was featured on the September 22, 1947 cover of Time with the caption \"He and the boss took a chance\"",
+"answer": "Jackie Robinson",
+"players": [
+{
+"name": "Amanda",
+"response": "Who is Joe Joe Louis",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Shane",
+"response": "Who is Mickey Mantle",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Dan",
+"response": "Who is Babe Ruth",
+"wager": "$4,800",
+"right": false
+}
+],
+"comment": "(Alex: Interesting. For the second time this year, and it's a very short year so far, we have co-champions. Dan Tran goes home with $5,600. Shane Curtis has a two-day total of $24,001. And Amanda will go home with $2,000.)",
+"note": "Alex shaves his mustache again.",
+"game_id": 4694,
+"season": 31,
+"ep": 21
+},
+"4688": {
+"show": 6914,
+"aired": "2014-10-09",
+"category": "HISTORICAL FIGURES",
+"clue": "A 2012 poll by Britain's National Army Museum voted this man, born in 1732, as the nation's greatest military enemy",
+"answer": "George Washington",
+"players": [
+{
+"name": "Venkat",
+"response": "Who was Napoleon",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Emily",
+"response": "Who is Napoleon",
+"wager": "$4,601",
+"right": false
+},
+{
+"name": "Rena",
+"response": "Who is Napoleon",
+"wager": "$7,001",
+"right": false
+}
+],
+"comment": "(Alex: If you fell into a trap, you would have picked a man and made him much older than he really was. Venkat, we start with you. You were in third place, and you wrote down... the name I feared.) ... (Alex: [To Rena] No, you had to go for the father of our country--[*] was voted number one as Britain's enemy.)",
+"note": "",
+"game_id": 4688,
+"season": 31,
+"ep": 19
+},
+"4682": {
+"show": 6909,
+"aired": "2014-10-02",
+"category": "2014 NEWSMAKERS",
+"clue": "Both making news in June, these 2 Davids with similar last names are LeBron's new coach & Eric Cantor's conqueror",
+"answer": "David Blatt & David Brat",
+"players": [
+{
+"name": "Kate",
+"response": "Who are David Smith + David Jones",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Josh",
+"response": "Who are David Johnson McNeil & David MacNe",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "Shawn",
+"response": "(blank)",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Alex: I suppose the easier one would be the coach of the Cavaliers, LeBron's team.)",
+"note": "",
+"game_id": 4682,
+"season": 31,
+"ep": 14
+},
+"4684": {
+"show": 6907,
+"aired": "2014-09-30",
+"category": "WORLD LEADERS",
+"clue": "He came to power 34 days before FDR & left it 19 days after him",
+"answer": "Adolf Hitler",
+"players": [
+{
+"name": "Silvia",
+"response": "Who is Stalin",
+"wager": "$5,800",
+"right": false
+},
+{
+"name": "Elisa",
+"response": "Who was Harry Truman",
+"wager": "$500",
+"right": false
+},
+{
+"name": "Alex",
+"response": "Who is Winston Churchill",
+"wager": "$7,000",
+"right": false
+}
+],
+"comment": "(Alex Trebek: [To Alex Champlin] No, a very negative figure in world history, [*].)",
+"note": "",
+"game_id": 4684,
+"season": 31,
+"ep": 12
 }
 }
