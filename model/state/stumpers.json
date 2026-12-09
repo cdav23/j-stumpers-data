@@ -17382,5 +17382,197 @@
 "game_id": 4779,
 "season": 31,
 "ep": 86
+},
+"4752": {
+"show": 6963,
+"aired": "2014-12-17",
+"category": "THE AFI's 100 GREATEST FILMS",
+"clue": "One of the top 20, this 1946 film was based on a short story published as \"The Man Who Was Never Born\"",
+"answer": "It's a Wonderful Life",
+"players": [
+{
+"name": "Rooks",
+"response": "What is Citizen Kane",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Kurt",
+"response": "What is The Invisible Man",
+"wager": "$399",
+"right": false
+},
+{
+"name": "Anne",
+"response": "What is the Third Man",
+"wager": "$13,601",
+"right": false
+}
+],
+"comment": "(Alex: Rooks, we come to you first. This is a motion picture that's going to get a lot of airplay this holiday season.) (Rooks: Oh.) (Alex: Yeah.)",
+"note": "",
+"game_id": 4752,
+"season": 31,
+"ep": 68
+},
+"4747": {
+"show": 6959,
+"aired": "2014-12-11",
+"category": "THE BIBLE",
+"clue": "The first birthday celebration mentioned in the Bible takes place in Genesis 40 & is in honor of this ruler",
+"answer": "the Pharaoh in Egypt",
+"players": [
+{
+"name": "Peter",
+"response": "Who is Pharoah Ramses",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "Who is King David",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Ryan",
+"response": "Who was Joseph",
+"wager": "$7,001",
+"right": false
+}
+],
+"comment": "(Alex: It was not Pharaoh Ramses. And I assume you're thinking of Ramses the Great. But it was [*].)",
+"note": "",
+"game_id": 4747,
+"season": 31,
+"ep": 64
+},
+"4746": {
+"show": 6958,
+"aired": "2014-12-10",
+"category": "U.S. PRESIDENTS",
+"clue": "The first man in the 20th century to hold all 4 federally elected offices: congressman, senator, vice president & president",
+"answer": "Lyndon Baines Johnson (LBJ)",
+"players": [
+{
+"name": "Mindy",
+"response": "Who is Nixon",
+"wager": "$13,500",
+"right": false
+},
+{
+"name": "Travis",
+"response": "What was FDR",
+"wager": "$13,500",
+"right": false
+},
+{
+"name": "Peter",
+"response": "Who was Richard Nixon",
+"wager": "$11,801",
+"right": false
+}
+],
+"comment": "[Travis's response was revealed first.]",
+"note": "",
+"game_id": 4746,
+"season": 31,
+"ep": 63
+},
+"4744": {
+"show": 6956,
+"aired": "2014-12-08",
+"category": "MOVIE TITLE REFERENCES",
+"clue": "For this 1971 film the reference is to the 1948 film \"Red River\"",
+"answer": "The Last Picture Show",
+"players": [
+{
+"name": "Amanda",
+"response": "What is Red Dawn",
+"wager": "$3,300",
+"right": false
+},
+{
+"name": "Patrick =)",
+"response": "What is Rio Grande",
+"wager": "$5,601",
+"right": false
+},
+{
+"name": "Ann",
+"response": "What is the",
+"wager": "$5,600",
+"right": false
+}
+],
+"comment": "(Alex: Because Red River was the film that was showing onscreen at the Royal Theater.)",
+"note": "",
+"game_id": 4744,
+"season": 31,
+"ep": 61
+},
+"4738": {
+"show": 6951,
+"aired": "2014-12-01",
+"category": "TV CHARACTERS",
+"clue": "This 8'2\" character who made his debut in 1969 is still going strong",
+"answer": "Big Bird",
+"players": [
+{
+"name": "Victoria",
+"response": "Who is Hercules",
+"wager": "$11,000",
+"right": false
+},
+{
+"name": "Will",
+"response": "Who is Goofy",
+"wager": "$11,000",
+"right": false
+},
+{
+"name": "Cerulean",
+"response": "Who is Barney",
+"wager": "$42",
+"right": false
+}
+],
+"comment": "(Alex: Think of Sesame Street, and [*], yes.)",
+"note": "2014 Kids Week game 1.",
+"game_id": 4738,
+"season": 31,
+"ep": 56
+},
+"4732": {
+"show": 6946,
+"aired": "2014-11-24",
+"category": "BRITISH MUSICMAKERS OF THE '90s",
+"clue": "One critic called them \"a social phenomenon\", \"the most widely recognised group... since John, Paul, George & Ringo\"",
+"answer": "the Spice Girls",
+"players": [
+{
+"name": "Courtney",
+"response": "Who are Oaisis",
+"wager": "$7,700",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "Who is Duran Duran",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Doug",
+"response": "Who is Bunny",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: No, if I said Ginger, Posh, Baby, Sporty and Scary, you would have come up with...?) (Contestants: [*].)",
+"note": "First game with new tiebreaker rule in place for regular play games.",
+"game_id": 4732,
+"season": 31,
+"ep": 51
 }
 }
