@@ -17318,5 +17318,69 @@
 "game_id": 4785,
 "season": 31,
 "ep": 91
+},
+"4784": {
+"show": 6985,
+"aired": "2015-01-16",
+"category": "EPITAPHS",
+"clue": "His headstone in Rome reads in part: \"This grave contains all that was mortal, of a young English poet\"",
+"answer": "John Keats",
+"players": [
+{
+"name": "Amanda",
+"response": "Who is Rupert Brooke",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Mehmet",
+"response": "Who is Byron",
+"wager": "$2,399",
+"right": false
+},
+{
+"name": "Nicholas",
+"response": "Who is Lord Byron",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4784,
+"season": 31,
+"ep": 90
+},
+"4779": {
+"show": 6981,
+"aired": "2015-01-12",
+"category": "20th CENTURY BRITS",
+"clue": "Dr. Hugh Cairns, who tried but couldn't save the life of this man in May 1935, became a pioneer in the use of motorcycle helmets",
+"answer": "T.E. Lawrence (Lawrence of Arabia)",
+"players": [
+{
+"name": "Ricardo",
+"response": "Who was Evan Boker",
+"wager": "$6,750",
+"right": false
+},
+{
+"name": "Lauren",
+"response": "Who is Howard Carter",
+"wager": "$15,999",
+"right": false
+},
+{
+"name": "John",
+"response": "Who was Neville Chamberlain",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "",
+"note": "John Schultz game 3.",
+"game_id": 4779,
+"season": 31,
+"ep": 86
 }
 }
