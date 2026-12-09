@@ -16870,5 +16870,69 @@
 "game_id": 4892,
 "season": 31,
 "ep": 172
+},
+"4889": {
+"show": 7064,
+"aired": "2015-05-07",
+"category": "MASCOTS",
+"clue": "For the first time in almost 100 years, this pro team has an official mascot, a bear named Clark",
+"answer": "the Chicago Cubs",
+"players": [
+{
+"name": "Emily",
+"response": "Who are the Chicago Bears",
+"wager": "$4,900",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "Who are the Portland T",
+"wager": "$2,401",
+"right": false
+},
+{
+"name": "Scott",
+"response": "Who are the Bruins",
+"wager": "$8,801",
+"right": false
+}
+],
+"comment": "(Alex: That was a tough one. You had to consider, \"Wait a minute. Which team--pro team has been around for 100 years?\")",
+"note": "Andrew Haringer game 1.",
+"game_id": 4889,
+"season": 31,
+"ep": 169
+},
+"4883": {
+"show": 7058,
+"aired": "2015-04-29",
+"category": "CHAIN STORE NAMES IN THE NEWS",
+"clue": "The 1917 first use of what became its name said this 2-word small room \"called up the tube that the steamer... was torpedoed\"",
+"answer": "Radio Shack",
+"players": [
+{
+"name": "Sarah",
+"response": "What is Boile",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Brian",
+"response": "What is Hobby Lobby",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Greg",
+"response": "(blank)",
+"wager": "$3,400",
+"right": false
+}
+],
+"comment": "(Sarah: It's supposed to be Boiler Room.) ... (Alex: No, it's a company that's very much in the news these days because they announced they're going into bankruptcy.)",
+"note": "Greg Seroka game 5.",
+"game_id": 4883,
+"season": 31,
+"ep": 163
 }
 }
