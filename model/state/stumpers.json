@@ -20614,5 +20614,165 @@
 "game_id": 4062,
 "season": 29,
 "ep": 92
+},
+"4058": {
+"show": 6523,
+"aired": "2013-01-16",
+"category": "RECENT OSCAR WINNERS",
+"clue": "From 2008, it's the most recent film to win Best Picture & Best Song; the lyrics are in a foreign language",
+"answer": "Slumdog Millionaire",
+"players": [
+{
+"name": "James",
+"response": "What is The Last King of Scot",
+"wager": "$2,199",
+"right": false
+},
+{
+"name": "Kristin",
+"response": "What is The King's Speech",
+"wager": "$3,199",
+"right": false
+},
+{
+"name": "Joan",
+"response": "(blank)",
+"wager": "$600",
+"right": false
+}
+],
+"comment": "(Alex: Kristin, I misspoke at the beginning of the program. I said no matter what, you'd be coming back in the Tournament of Champions in two weeks. It's four weeks; two weeks from now, we have the Teen Tournament.)",
+"note": "Kristin Morgan game 6.",
+"game_id": 4058,
+"season": 29,
+"ep": 88
+},
+"4054": {
+"show": 6520,
+"aired": "2013-01-11",
+"category": "RIVERS",
+"clue": "It's the world's longest river whose outflow is into an entirely inland body of water",
+"answer": "the Volga River",
+"players": [
+{
+"name": "Frances",
+"response": "What is the Arne",
+"wager": "$5,200",
+"right": false
+},
+{
+"name": "Parker",
+"response": "What is the limpo l:",
+"wager": "$7,400",
+"right": false
+},
+{
+"name": "Kristin",
+"response": "What the Zambezi",
+"wager": "$5,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Parker] He was going for what looks like the Limpopo River, and he crossed it off, and he has no response.) ... (Alex: [To Kristin] No, the Zambezi em--empties into the ocean, but [*] empties into the Caspian Sea.)",
+"note": "Kristin Morgan game 3.",
+"game_id": 4054,
+"season": 29,
+"ep": 85
+},
+"4055": {
+"show": 6519,
+"aired": "2013-01-10",
+"category": "LEGAL TERMS",
+"clue": "This term for a type of decision is from Old French for \"to speak the truth\"",
+"answer": "verdict",
+"players": [
+{
+"name": "Natalie",
+"response": "What is voir dire",
+"wager": "$3,401",
+"right": false
+},
+{
+"name": "Kristin",
+"response": "What is roll call",
+"wager": "$6,201",
+"right": false
+},
+{
+"name": "Parker",
+"response": "What is nol gu",
+"wager": "$9,601",
+"right": false
+}
+],
+"comment": "(Alex: If you knew the French word for \"truth\" was vérité, it might have helped you.) ... (Alex: [Chuckles] Ooh. And that puts you in a tie with Kristin, and that means you two are co-champions and you will both return to play again to wrap up the week on Jeopardy! tomorrow.)",
+"note": "Kristin Morgan game 2.",
+"game_id": 4055,
+"season": 29,
+"ep": 84
+},
+"4053": {
+"show": 6518,
+"aired": "2013-01-09",
+"category": "CAPITAL CITIES",
+"clue": "These 2 world capitals are separated by only 250 miles of land & less than 1 degree of latitude, at 59º 17' & 59º 57' N.",
+"answer": "Stockholm & Oslo",
+"players": [
+{
+"name": "Ashok",
+"response": "What are Seoul and Pyongyang",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Kristin",
+"response": "What are Copenhagen",
+"wager": "$3,100",
+"right": false
+},
+{
+"name": "Brett",
+"response": "(blank)",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: 59 degrees puts them pretty far north.)",
+"note": "Ashok Poozhikunnel game 5. Kristin Morgan game 1.",
+"game_id": 4053,
+"season": 29,
+"ep": 83
+},
+"4052": {
+"show": 6517,
+"aired": "2013-01-08",
+"category": "PRESIDENTIAL DISTINCTIONS",
+"clue": "Record holder for the longest time lived after leaving office",
+"answer": "Jimmy Carter",
+"players": [
+{
+"name": "Lee Ann",
+"response": "Who is Ford",
+"wager": "$17,999",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who was Herbert Hoover",
+"wager": "$19,000",
+"right": false
+},
+{
+"name": "Ashok",
+"response": "Who is Teddy Roosevelt",
+"wager": "$18,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Ashok] No, the man who replaced Herbert Hoover this past September--[*]--31 years and counting.)",
+"note": "Ashok Poozhikunnel game 4.",
+"game_id": 4052,
+"season": 29,
+"ep": 82
 }
 }
