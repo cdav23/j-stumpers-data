@@ -19110,5 +19110,293 @@
 "game_id": 4389,
 "season": 30,
 "ep": 82
+},
+"4374": {
+"show": 6733,
+"aired": "2013-12-18",
+"category": "CHILDREN'S LITERATURE",
+"clue": "Joy, Nellie & Aranea are 3 of the many children of this title character",
+"answer": "Charlotte",
+"players": [
+{
+"name": "Varun",
+"response": "Who is ____",
+"wager": "$2,301",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "Who is Mother Goose",
+"wager": "$8,300",
+"right": false
+},
+{
+"name": "Curtis",
+"response": "(blank)",
+"wager": "$9,801",
+"right": false
+}
+],
+"comment": "(Alex: [To Curtis] No. We're talking about [*]'s Web. [*]'s Web. Aranea--an old word for \"spider\". Spider genus.)",
+"note": "",
+"game_id": 4374,
+"season": 30,
+"ep": 68
+},
+"4375": {
+"show": 6732,
+"aired": "2013-12-17",
+"category": "CLASSICAL MUSIC",
+"clue": "\"Royal March of the Lion\", \"The Aquarium\" & \"The Aviary\" are thematically related 1886 works from this man",
+"answer": "Camille Saint-Saens",
+"players": [
+{
+"name": "Matthew",
+"response": "Who is Handel",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Sandy",
+"response": "Who was Sousa",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Debbie",
+"response": "Who is Offenbach",
+"wager": "$6,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4375,
+"season": 30,
+"ep": 67
+},
+"4372": {
+"show": 6730,
+"aired": "2013-12-13",
+"category": "HEALTH & MEDICINE 2013",
+"clue": "There's news of the first lab test for this 10-letter condition the NIH calls the leading cause of disability for Americans 15 to 44",
+"answer": "depression",
+"players": [
+{
+"name": "Evan",
+"response": "What is scoliosis",
+"wager": "$4,799",
+"right": false
+},
+{
+"name": "Woody",
+"response": "What obesity",
+"wager": "$7,999",
+"right": false
+},
+{
+"name": "Tiffany",
+"response": "What is -",
+"wager": "$4,801",
+"right": false
+}
+],
+"comment": "[Alex reads \"the NIH\" as \"the NIH--the National Institutes of Health--\".]",
+"note": "",
+"game_id": 4372,
+"season": 30,
+"ep": 65
+},
+"4371": {
+"show": 6729,
+"aired": "2013-12-12",
+"category": "21st CENTURY NOVELS",
+"clue": "In a letter to the author, President Obama called this \"a lovely book--an elegant proof of God, and the power of storytelling\"",
+"answer": "Life of Pi (by Yann Martel)",
+"players": [
+{
+"name": "Meredith",
+"response": "What is Eat Pray Love",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Rachel",
+"response": "What is Olive Kitterige",
+"wager": "$8,200",
+"right": false
+},
+{
+"name": "Woody",
+"response": "What is a raisen in the Sun",
+"wager": "$4,201",
+"right": false
+}
+],
+"comment": "(Alex: They made a pretty exciting movie of this novel, also.)",
+"note": "",
+"game_id": 4371,
+"season": 30,
+"ep": 64
+},
+"4369": {
+"show": 6727,
+"aired": "2013-12-10",
+"category": "STATE CAPITALS",
+"clue": "It's the Southern city in which the building seen here is located; counting the panels may help",
+"answer": "Austin",
+"players": [
+{
+"name": "Phil",
+"response": "What is Richmond, VA",
+"wager": "$1,600",
+"right": false
+},
+{
+"name": "Craig",
+"response": "What is Tallahassee",
+"wager": "$11,400",
+"right": false
+},
+{
+"name": "Meredith",
+"response": "What is Texas",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Alex: If I look at it correctly, there were six panels there, and six is a number that we associate with one state in particular.) ... (Alex: [To Meredith] You got the state right, but we were looking for the city--the capital city of [*].)",
+"note": "",
+"game_id": 4369,
+"season": 30,
+"ep": 62
+},
+"4367": {
+"show": 6725,
+"aired": "2013-12-06",
+"category": "HISTORIC LETTERS",
+"clue": "In April 1865 she wrote to Mary Lincoln, \"I cannot remain silent... brokenhearted by the loss of my own beloved husband\"",
+"answer": "Queen Victoria",
+"players": [
+{
+"name": "Franke",
+"response": "(blank)",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Carlos",
+"response": "Who was no idea",
+"wager": "$8,599",
+"right": false
+},
+{
+"name": "Craig",
+"response": "Who is Mrs. Stonewall",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Alex: She was brokenhearted and remained in mourning for the rest of her life.) ... (Alex: [To Craig] She had lost Prince Albert just a few years before.)",
+"note": "",
+"game_id": 4367,
+"season": 30,
+"ep": 60
+},
+"4366": {
+"show": 6724,
+"aired": "2013-12-05",
+"category": "20th CENTURY ARTS",
+"clue": "Pretending to be a tree is an exercise in a key textbook of this system that spread from Russia to Broadway & then to Hollywood",
+"answer": "method acting (the Stanislavski system)",
+"players": [
+{
+"name": "Cecilia",
+"response": "What",
+"wager": "$100",
+"right": false
+},
+{
+"name": "Tahne",
+"response": "What is Strindberg",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Carlos",
+"response": "(blank)",
+"wager": "$27",
+"right": false
+}
+],
+"comment": "(Alex: [To Carlos] It's gonna cost our champion how much money? [Laughs] $27. Give me a break!)",
+"note": "Audience marriage proposal: John and Sahar.",
+"game_id": 4366,
+"season": 30,
+"ep": 59
+},
+"4363": {
+"show": 6721,
+"aired": "2013-12-02",
+"category": "POP GROUPS",
+"clue": "In 2012, 22 years after their first album, they released a new one that includes \"Good Vibrations\" & \"Monday Monday\"",
+"answer": "Wilson Phillips",
+"players": [
+{
+"name": "Scott",
+"response": "Who Who is Pearl Jam",
+"wager": "$3,901",
+"right": false
+},
+{
+"name": "Maura",
+"response": "Who are the New Kids on the Block",
+"wager": "$15,500",
+"right": false
+},
+{
+"name": "Steven",
+"response": "Who are New Kids on the Block",
+"wager": "$15,600",
+"right": false
+}
+],
+"comment": "(Alex: And they come by their musical talents honestly, from The Beach Boys and the Mamas & the Papas.)",
+"note": "",
+"game_id": 4363,
+"season": 30,
+"ep": 56
+},
+"4358": {
+"show": 6716,
+"aired": "2013-11-25",
+"category": "NOBEL LAUREATES",
+"clue": "The 1991 Nobel Peace Prize winner from this country was under arrest at the time of the award",
+"answer": "Myanmar",
+"players": [
+{
+"name": "James",
+"response": "What is South Africa",
+"wager": "$5,400",
+"right": false
+},
+{
+"name": "Johnna",
+"response": "What is South Africa",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Rani",
+"response": "What is China",
+"wager": "$2,611",
+"right": false
+}
+],
+"comment": "(Alex: [To Rani] The winner of the Nobel Peace Prize in 1991 was Aung San Suu Kyi from [*].)",
+"note": "Rani Peffer game 5.",
+"game_id": 4358,
+"season": 30,
+"ep": 51
 }
 }
