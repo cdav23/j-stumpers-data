@@ -20358,5 +20358,101 @@
 "game_id": 4133,
 "season": 29,
 "ep": 142
+},
+"4106": {
+"show": 6561,
+"aired": "2013-03-11",
+"category": "BRITISH NOVELS",
+"clue": "Fittingly, this Thomas Hardy character is introduced near the Pure Drop Inn",
+"answer": "Tess of the d'Urbervilles",
+"players": [
+{
+"name": "Ben",
+"response": "Who is Jude the Obscure",
+"wager": "$5,600",
+"right": false
+},
+{
+"name": "Lindsey",
+"response": "Who is Clearwater",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "Drew",
+"response": "(blank)",
+"wager": "$3,401",
+"right": false
+}
+],
+"comment": "(Alex: The Pure Drop Inn; the subtitle of this novel is The Story of a Pure Woman, Faithfully Presented.)",
+"note": "Drew Horwood game 5.",
+"game_id": 4106,
+"season": 29,
+"ep": 126
+},
+"4105": {
+"show": 6560,
+"aired": "2013-03-08",
+"category": "THE OSCARS",
+"clue": "Brother & sister who were both nominated for 1969 Oscars: he for a screenplay, she for Best Actress; they didn't win",
+"answer": "Jane Fonda & Peter Fonda",
+"players": [
+{
+"name": "Yellowlees",
+"response": "Who are Warren Beaty & Shirley",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who are the jiodine",
+"wager": "$8,601",
+"right": false
+},
+{
+"name": "Drew",
+"response": "Who are the Coppolas",
+"wager": "$8,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Drew] No. He was nominated for Easy Rider. She was nominated as an actress in They Shoot Horses, Don't They? We're talking about [*].)",
+"note": "Drew Horwood game 4.",
+"game_id": 4105,
+"season": 29,
+"ep": 125
+},
+"4098": {
+"show": 6556,
+"aired": "2013-03-04",
+"category": "COLLEGES & UNIVERSITIES",
+"clue": "One of its mascots is a restored 1930 Sport Coupe that's been in use at the school since 1961",
+"answer": "Georgia Tech",
+"players": [
+{
+"name": "Erin",
+"response": "What is MIT",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Dylan",
+"response": "What is U. Michigan",
+"wager": "$4,001",
+"right": false
+},
+{
+"name": "Sara",
+"response": "What is W. Michigan",
+"wager": "$9,201",
+"right": false
+}
+],
+"comment": "(Alex: Seems strange to consider a car as a mascot.) ... (Alex: [To Sara] \"I'm a Ramblin' Wreck from [*], and a heck of an engineer\".)",
+"note": "",
+"game_id": 4098,
+"season": 29,
+"ep": 121
 }
 }
