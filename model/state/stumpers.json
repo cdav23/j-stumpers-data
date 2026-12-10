@@ -19942,5 +19942,101 @@
 "game_id": 4262,
 "season": 29,
 "ep": 218
+},
+"4235": {
+"show": 6640,
+"aired": "2013-06-28",
+"category": "1950s FICTION",
+"clue": "John Updike wrote \"Rabbit, Run\" partly in reaction to this more carefree novel that was published 3 years earlier",
+"answer": "On the Road",
+"players": [
+{
+"name": "Sonrisa",
+"response": "What is on the",
+"wager": "$2,800",
+"right": false
+},
+{
+"name": "Nishant",
+"response": "What is Rabbit at Rest",
+"wager": "$14,399",
+"right": false
+},
+{
+"name": "Laura",
+"response": "What is Rabbit Run",
+"wager": "$11,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Sonrisa] Looks like you were going for something. On the Waterfront?) (Sonrisa: [*].) (Alex: [*]--well, you didn't complete it; that'll cost you, unfortunately.) ... (Alex: [To Nishant] No. That's an author--uh, another author's work.) ... (Alex: [To Laura] No, the correct response--Sonrisa was onto it--is Jack Kerouac's [*].)",
+"note": "",
+"game_id": 4235,
+"season": 29,
+"ep": 205
+},
+"4229": {
+"show": 6637,
+"aired": "2013-06-25",
+"category": "PLANTS",
+"clue": "Economically speaking, this plant family with about 10,000 species is by far the most important",
+"answer": "the grass family",
+"players": [
+{
+"name": "John",
+"response": "What is grain",
+"wager": "$5,199",
+"right": false
+},
+{
+"name": "Padraic",
+"response": "What is Rice",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is corn",
+"wager": "$16,401",
+"right": false
+}
+],
+"comment": "(Alex: [Before revealing the responses] It's economically the most important because this plant family includes things like wheat, rice and corn.) ... (Alex: But we'll see Andrew in our Tournament of Champions, won't we?)",
+"note": "Andrew Moore game 7.",
+"game_id": 4229,
+"season": 29,
+"ep": 202
+},
+"4228": {
+"show": 6636,
+"aired": "2013-06-24",
+"category": "WORLD GEOGRAPHY",
+"clue": "Names of the 2 geographical features on a 2012 postage stamp issued jointly by Nepal & Israel",
+"answer": "Mt. Everest & The Dead Sea",
+"players": [
+{
+"name": "Britta",
+"response": "(blank)",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Joel",
+"response": "What (scribble) are Mt Ararat and Mt Everest",
+"wager": "$6,200",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What are Mt Everest & Mt Sinai",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "",
+"note": "Andrew Moore game 6.",
+"game_id": 4228,
+"season": 29,
+"ep": 201
 }
 }
