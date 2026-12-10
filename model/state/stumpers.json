@@ -18374,5 +18374,229 @@
 "game_id": 4504,
 "season": 30,
 "ep": 173
+},
+"4500": {
+"show": 6835,
+"aired": "2014-05-09",
+"category": "FAMOUS BOOKS",
+"clue": "It was published March 26, 1830; a very popular work with the same name premiered March 24, 2011",
+"answer": "The Book of Mormon",
+"players": [
+{
+"name": "Mark",
+"response": "What is Moby Dici",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Colby",
+"response": "What is The Time Machine",
+"wager": "$800",
+"right": false
+},
+{
+"name": "Chuck",
+"response": "What",
+"wager": "$2,500",
+"right": false
+}
+],
+"comment": "(Alex: All right, let's see. The fellows are not looking happy. We come to Mark Dawson first. He was in third place with $10,600. He wrote down--he was going for Moby Dick and then changed it.) (Mark: Too late.) (Alex: Too late.) ... (Alex: [To Colby] Sorry, H.G. Wells is not going to work for you today.) ... (Alex: Now we come to Chuck Forrest...) [Chuck shakes his head and raises his arms.] (Alex: And he hasn't a clue; doesn't have a clue. [*] is the work.) [The audience groans.] (Alex: But what did it cost you? $2,500. That leaves you with $11,900, but Chuck Forrest, you are a semifinalist. Come on over here. And now, here are the other semifinalists. First, the winners of the games...) (Roger: Roger Craig, Brooklyn, New York.) (Russ: Russ Schumacher, Fort Collins, Colorado.) (Brad: Brad Rutter, Los Angeles, California.) (Ken: Ken Jennings, Seattle, Washington.) (Alex: And now, the highest scorers among non-winners...) (Tom: Tom Cubbage, Arlington, Virginia.) (Leszek: Leszek Pawlowicz, Flagstaff, Arizona.) (Pam: Pam Mueller, Princeton, New Jersey.) (Alex: And one more, and he happens to be standing on our stage. Colby Burnett! Come on over, Colby. You all have a good weekend, ladies and gentlemen. We're back on Monday to start the semifinals that will lead to a $1 million payday. So, see you then.)",
+"note": "Battle of the Decades quarterfinal game 5.",
+"game_id": 4500,
+"season": 30,
+"ep": 170
+},
+"4496": {
+"show": 6833,
+"aired": "2014-05-07",
+"category": "SUPREME COURT DECISIONS",
+"clue": "On December 20, 1956 the Court's ruling on Browder v. Gayle went into effect, bringing an end to this 381-day event",
+"answer": "the Montgomery bus boycott",
+"players": [
+{
+"name": "Mark",
+"response": "What is Auto Ford Plant Strike",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "Dan",
+"response": "What is strike",
+"wager": "$9,801",
+"right": false
+},
+{
+"name": "Brad",
+"response": "What is a strike",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: And the triggering event was a famous one including... a lady by the name of Rosa Parks.) ... (Mark: That would not be right.) (Alex: Your response would not be right?) ... (Alex: We go to Dan Pawson now. He was in second place with $10,200. He wrote down--) (Dan: I like Mark's answer.) [Laughter] (Alex: No, it wasn't a strike.) ... (Brad: He stumped us.) (Alex: We stumped all three of you.) [Mark chuckles.]",
+"note": "Battle of the Decades quarterfinal game 3.",
+"game_id": 4496,
+"season": 30,
+"ep": 168
+},
+"4484": {
+"show": 6827,
+"aired": "2014-04-29",
+"category": "U.S. HISTORY",
+"clue": "Messrs. Gusenberg, Gusenberg, May, Weinshank, Clark, Heyer & Schwimmer famously died on this day in 1929",
+"answer": "February 14 (Valentine's Day)",
+"players": [
+{
+"name": "Nick",
+"response": "What is July 4th",
+"wager": "$6,199",
+"right": false
+},
+{
+"name": "Mary",
+"response": "What is Black Friday",
+"wager": "$9,999",
+"right": false
+},
+{
+"name": "Julia",
+"response": "What is October 8",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Julia] What is October 8?) (Julia: [Shakes her head] I picked a date.) (Alex: You picked a date.) [Laughter] (Alex: Well, you should have picked [*], also known as [**], and the day of the famous [**] Massacre in Chicago.) [Mary was awarded $2,000; Nick, $1,000.]",
+"note": "Julia Collins game 7.",
+"game_id": 4484,
+"season": 30,
+"ep": 162
+},
+"4477": {
+"show": 6819,
+"aired": "2014-04-17",
+"category": "19th CENTURY PRESIDENTS",
+"clue": "Good looks weren't enough as he became the only full-term president rejected in a bid for his party's 2nd term nomination",
+"answer": "Franklin Pierce",
+"players": [
+{
+"name": "Frédérique",
+"response": "Who is Grover Cleveland",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Kristin",
+"response": "Who is Martin van Buren",
+"wager": "$13,199",
+"right": false
+},
+{
+"name": "Sandie",
+"response": "Who was Andrew Jackson",
+"wager": "$11,100",
+"right": false
+}
+],
+"comment": "(Alex: He was known by the nickname \"Handsome Frank\".)",
+"note": "Sandie Baker game 7.",
+"game_id": 4477,
+"season": 30,
+"ep": 154
+},
+"4474": {
+"show": 6818,
+"aired": "2014-04-16",
+"category": "TV MUSIC",
+"clue": "\"Crystal Blue Persuasion\" by Tommy James & the Shondells was heard in this drama's \"Gliding Over All\" episode",
+"answer": "Breaking Bad",
+"players": [
+{
+"name": "Matt",
+"response": "What is The Sopranos",
+"wager": "$4,600",
+"right": false
+},
+{
+"name": "Kathryn",
+"response": "What is Touched by an Angel",
+"wager": "$3,400",
+"right": false
+},
+{
+"name": "Sandie",
+"response": "(blank)",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Sandie] Unable to come up with the highly acclaimed series [*], in which they made crystal meth. The blue crystal meth.)",
+"note": "Sandie Baker game 6.",
+"game_id": 4474,
+"season": 30,
+"ep": 153
+},
+"4472": {
+"show": 6817,
+"aired": "2014-04-15",
+"category": "THE ANCIENT WONDERS",
+"clue": "Far apart alphabetically, they're the 2 deities in the names of the 7 ancient wonders",
+"answer": "Artemis & Zeus",
+"players": [
+{
+"name": "J.D.",
+"response": "Who are Zeus and Apollo",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "Jennie",
+"response": "Who are Appolo and Zeus",
+"wager": "$3,805",
+"right": false
+},
+{
+"name": "Sandie",
+"response": "Who are Apollo & [Zoroaster scribbled out thoroughly] Zeus",
+"wager": "$1,100",
+"right": false
+}
+],
+"comment": "",
+"note": "Sandie Baker game 5.",
+"game_id": 4472,
+"season": 30,
+"ep": 152
+},
+"4471": {
+"show": 6816,
+"aired": "2014-04-14",
+"category": "SIGNS & SYMBOLS",
+"clue": "Meant to evoke a person with arms outstretched & pointed downward, it was designed in 1958 by Gerald Holtom",
+"answer": "the peace symbol (or sign)",
+"players": [
+{
+"name": "Chrissy",
+"response": "(blank)",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Devin",
+"response": "(blank)",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Sandie",
+"response": "(blank)",
+"wager": "$200",
+"right": false
+}
+],
+"comment": "",
+"note": "Sandie Baker game 4.",
+"game_id": 4471,
+"season": 30,
+"ep": 151
 }
 }
