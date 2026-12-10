@@ -19398,5 +19398,165 @@
 "game_id": 4358,
 "season": 30,
 "ep": 51
+},
+"4353": {
+"show": 6711,
+"aired": "2013-11-18",
+"category": "BUILDINGS",
+"clue": "Charles Evans Hughes laid the cornerstone for this building on October 13, 1932 & got to work in it for about 6 years",
+"answer": "the U.S. Supreme Court Building",
+"players": [
+{
+"name": "Katie",
+"response": "What is the Flatiron Bldg",
+"wager": "$4,800",
+"right": false
+},
+{
+"name": "Timothy",
+"response": "What is the Empire State Building",
+"wager": "$8,400",
+"right": false
+},
+{
+"name": "John",
+"response": "What is the Empire State Building",
+"wager": "$8,200",
+"right": false
+}
+],
+"comment": "",
+"note": "2013 Teachers Tournament semifinal game 1.",
+"game_id": 4353,
+"season": 30,
+"ep": 46
+},
+"4346": {
+"show": 6704,
+"aired": "2013-11-07",
+"category": "LITERARY INFLUENCES",
+"clue": "The \"Gossip Girl\" series of books was inspired by this Pulitzer Prize-winning novel also set in New York City but 120 years earlier",
+"answer": "The Age of Innocence",
+"players": [
+{
+"name": "Adam",
+"response": "What is The Great Gatsby",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What is Bonfire",
+"wager": "$4,300",
+"right": false
+},
+{
+"name": "Rani",
+"response": "What is \"Dangerous Liaisons\"",
+"wager": "$1,777",
+"right": false
+}
+],
+"comment": "",
+"note": "Rani Peffer game 3.",
+"game_id": 4346,
+"season": 30,
+"ep": 39
+},
+"4342": {
+"show": 6700,
+"aired": "2013-11-01",
+"category": "NATIONS OF THE WORLD",
+"clue": "The only 2 countries in the Americas that border each other & begin with the same letter",
+"answer": "Brazil & Bolivia",
+"players": [
+{
+"name": "Rhea",
+"response": "What are Paraguay & Peru",
+"wager": "$7,800",
+"right": false
+},
+{
+"name": "Andrea",
+"response": "What is Guyana",
+"wager": "$6,201",
+"right": false
+},
+{
+"name": "Norah",
+"response": "What Columbia & Chile",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Rhea] Well, they start with the same letter, but they are not neighbors.) ... (Alex: [To Andrea] Was going for Guyana and, uh, Guatemala, but that's way, way away.) ... (Alex: [To Norah] They are not neighbors, but [*] are neighbors.)",
+"note": "",
+"game_id": 4342,
+"season": 30,
+"ep": 35
+},
+"4341": {
+"show": 6699,
+"aired": "2013-10-31",
+"category": "THE TUDORS",
+"clue": "\"Alone in prison strong / I wail my destiny\" & \"let pass my weary, guiltless ghost\" are lines from a poem attributed to her",
+"answer": "Anne Boleyn",
+"players": [
+{
+"name": "Jennifer",
+"response": "Who was Elizabeth I",
+"wager": "$5,500",
+"right": false
+},
+{
+"name": "Jermaine",
+"response": "Who is Mary Queen of Scots",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "Rhea",
+"response": "Who is Mary Mary Queen of Scots",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "(Alex: [*], who wrote the poem while she was in the tower.)",
+"note": "",
+"game_id": 4341,
+"season": 30,
+"ep": 34
+},
+"4338": {
+"show": 6696,
+"aired": "2013-10-28",
+"category": "LITERARY CHARACTERS",
+"clue": "This 19th century character talks about his own writings about tattoo marks & on the tracing of footsteps",
+"answer": "Sherlock Holmes",
+"players": [
+{
+"name": "Gus",
+"response": "Who is Fagin",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who is Fagen",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Molly",
+"response": "Who",
+"wager": "$5,100",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4338,
+"season": 30,
+"ep": 31
 }
 }
