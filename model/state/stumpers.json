@@ -20966,5 +20966,165 @@
 "game_id": 4021,
 "season": 29,
 "ep": 51
+},
+"4019": {
+"show": 6484,
+"aired": "2012-11-22",
+"category": "NUTRITION",
+"clue": "The word coined for these substances in 1912 was meant to suggest they were essential to life & contained nitrogen",
+"answer": "vitamins",
+"players": [
+{
+"name": "Mona",
+"response": "What are nitrous oxides",
+"wager": "$4,700",
+"right": false
+},
+{
+"name": "Paul",
+"response": "What are nutrients",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "Joshua",
+"response": "What are nitrates",
+"wager": "$8,501",
+"right": false
+}
+],
+"comment": "(Alex: Essential to life: vital, and amines for nitrogen compounds. [*]--[*] is the word we're going for.)",
+"note": "Paul Nelson game 5.",
+"game_id": 4019,
+"season": 29,
+"ep": 49
+},
+"4018": {
+"show": 6483,
+"aired": "2012-11-21",
+"category": "OPERA",
+"clue": "In 1900 the first La Scala performance of this opera was conducted by the man whose last name began with the opera's title",
+"answer": "Tosca",
+"players": [
+{
+"name": "Morgan",
+"response": "What is Cosi fan tutti",
+"wager": "$1,101",
+"right": false
+},
+{
+"name": "Paul",
+"response": "What is Don Giovanni",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Dan",
+"response": "What is Beggars",
+"wager": "$4,500",
+"right": false
+}
+],
+"comment": "(Alex: The correct response is [*]. The conductor was Arturo Toscanini.)",
+"note": "Paul Nelson game 4.",
+"game_id": 4018,
+"season": 29,
+"ep": 48
+},
+"4016": {
+"show": 6481,
+"aired": "2012-11-19",
+"category": "EUROPEAN AUTHORS",
+"clue": "Amazon said this author who died in 2004 was the first to sell a million Kindle e-books",
+"answer": "Stieg Larsson",
+"players": [
+{
+"name": "Kate",
+"response": "Who is I",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Colby",
+"response": "Who was Chrichton",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Michael",
+"response": "Who is J.K. Rowling",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Alex: This author wrote a very popular trilogy. One of them was made into a very exciting film.) ... (Alex: [To Michael] $13,000 going into the Final; what will he have in a moment?) (Michael: She's not the...) [Laughter] (Alex: Nope. No, J.K. is not right. [*], The Girl with the Dragon Tattoo.) (Kate: Oh.)",
+"note": "2012-B Teachers Tournament final game 1.",
+"game_id": 4016,
+"season": 29,
+"ep": 46
+},
+"4013": {
+"show": 6478,
+"aired": "2012-11-14",
+"category": "U.S. PRESIDENTS",
+"clue": "The only 2 presidents never to present a State of the Union address are William Henry Harrison & this man",
+"answer": "James Garfield",
+"players": [
+{
+"name": "Whitney",
+"response": "Who is Wili Ta",
+"wager": "$10,399",
+"right": false
+},
+{
+"name": "John",
+"response": "Who is Zachary Taylor",
+"wager": "$13,400",
+"right": false
+},
+{
+"name": "Michael",
+"response": "Who is George Washington",
+"wager": "$8,601",
+"right": false
+}
+],
+"comment": "(Alex: And what could possibly cause a president not to give a State of the Union address? Does the word death mean anything?) ... (Alex: [To Whitney] I believe you struggled with this, but what did you write down?... I--I don't know what you were going for, but it's incorrect.) ... (Alex: This would be wild if Whitney won this game with a buck.) [Whitney holds up her hands and laughs.] ... (Alex: [To Michael] No, he gave a State of the Union address, but [*] was assassinated before he could give one, did not give one.)",
+"note": "2012-B Teachers Tournament semifinal game 1.",
+"game_id": 4013,
+"season": 29,
+"ep": 43
+},
+"4010": {
+"show": 6474,
+"aired": "2012-11-08",
+"category": "U.S. CITIES",
+"clue": "The seal of this historic New England city has the phrase \"What a glorious morning for America\" & the date \"April 19\"",
+"answer": "Lexington",
+"players": [
+{
+"name": "Francesca",
+"response": "What is Boston",
+"wager": "$5,400",
+"right": false
+},
+{
+"name": "Terry",
+"response": "What is Boston",
+"wager": "$4,201",
+"right": false
+},
+{
+"name": "John",
+"response": "What is Plymouth",
+"wager": "$6,801",
+"right": false
+}
+],
+"comment": "(Alex: [To Terry] No, you had the right state, but the wrong city.)",
+"note": "2012-B Teachers Tournament quarterfinal game 2.",
+"game_id": 4010,
+"season": 29,
+"ep": 39
 }
 }
