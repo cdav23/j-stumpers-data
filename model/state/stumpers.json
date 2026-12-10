@@ -20294,5 +20294,69 @@
 "game_id": 4153,
 "season": 29,
 "ep": 155
+},
+"4143": {
+"show": 6583,
+"aired": "2013-04-10",
+"category": "19th CENTURY AUTHORS",
+"clue": "His works include \"Sylvie and Bruno\", \"Phantasmagoria and Other Poems\" & \"Algebraic Formulae and Rules\"",
+"answer": "Lewis Carroll",
+"players": [
+{
+"name": "Karla",
+"response": "Who is Verne",
+"wager": "$6,698",
+"right": false
+},
+{
+"name": "Greg",
+"response": "Who was Wilde",
+"wager": "$7,598",
+"right": false
+},
+{
+"name": "Adam",
+"response": "Who is Byron",
+"wager": "$3,001",
+"right": false
+}
+],
+"comment": "(Alex: The correct response is [*] who created Alice in Wonderland.)",
+"note": "",
+"game_id": 4143,
+"season": 29,
+"ep": 148
+},
+"4133": {
+"show": 6577,
+"aired": "2013-04-02",
+"category": "AUTHORS",
+"clue": "This author who passed away in 2012 quipped, \"For those who haven't read the books, I am known best for my hair preparations\"",
+"answer": "Gore Vidal",
+"players": [
+{
+"name": "Shawn",
+"response": "Who is Jackson",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "(blank)",
+"wager": "$15,001",
+"right": false
+},
+{
+"name": "Rebecca",
+"response": "Who was Sassoon",
+"wager": "$13,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Shawn] A plug for the Hermitage.) ... (Alex: [To Rebecca] Sassoon--you were thinking of Vidal Sassoon, and if you go from Vidal Sassoon [Rebecca groans] to an author, you will come up with [*].)",
+"note": "Rebecca Rider game 4.",
+"game_id": 4133,
+"season": 29,
+"ep": 142
 }
 }
