@@ -20454,5 +20454,165 @@
 "game_id": 4098,
 "season": 29,
 "ep": 121
+},
+"4074": {
+"show": 6539,
+"aired": "2013-02-07",
+"category": "CAPITAL CITIES",
+"clue": "It's criss-crossed by dozens of \"peace walls\" that separate its Catholic & Protestant neighborhoods",
+"answer": "Belfast",
+"players": [
+{
+"name": "Tori",
+"response": "What is Dublin",
+"wager": "$1,600",
+"right": false
+},
+{
+"name": "Joe",
+"response": "What is Dublin",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "Kelton",
+"response": "What is Dublin",
+"wager": "$16,400",
+"right": false
+}
+],
+"comment": "(Alex: No, the correct response is [*], Northern Ireland. And what did it cost Kelton? $16,400. That means he drops to $0, and that means three zeros there. And what that means is we have no winner today. And this is the first time it has ever occurred in one of our tournaments. According to the rules, though, the three spots in the finals will be occupied by winners and, if we don't have a winner, by the highest-scoring player among non-winners in any of the semifinal games. That means one player from yesterday is still eligible, and two from tomorrow's match will be eligible. We're gonna say goodbye. It's gonna be an exciting end of the week. We'll see you then. So long.)",
+"note": "2013 Teen Tournament semifinal game 2. First tournament semifinal with no winner.",
+"game_id": 4074,
+"season": 29,
+"ep": 104
+},
+"4070": {
+"show": 6535,
+"aired": "2013-02-01",
+"category": "THE PLANETS",
+"clue": "To the ancient Greeks & Romans, it was the slowest-moving planet seen from Earth",
+"answer": "Saturn",
+"players": [
+{
+"name": "Arjun",
+"response": "What is Neptune",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "William",
+"response": "What is Neptune",
+"wager": "$2,800",
+"right": false
+},
+{
+"name": "Olivia",
+"response": "What is Mars Jupiter",
+"wager": "$6,600",
+"right": false
+}
+],
+"comment": "(Alex: They didn't have telescopes, so they didn't know about all the planets.) ... (Alex: [To William] Nope, not visible to the naked eye at that time.) ... (Alex: [To Olivia] If you had gone one planet more to [*], you'd've had the correct response.)",
+"note": "2013 Teen Tournament quarterfinal game 3.",
+"game_id": 4070,
+"season": 29,
+"ep": 100
+},
+"4066": {
+"show": 6531,
+"aired": "2013-01-28",
+"category": "THE GRAMMYS",
+"clue": "Of the more than 75 competitive categories, this one does not cite the title of any album, song or other project",
+"answer": "Best New Artist",
+"players": [
+{
+"name": "Kristin",
+"response": "What is Artist of the Year",
+"wager": "$4,100",
+"right": false
+},
+{
+"name": "Heather",
+"response": "What is Spoken Word",
+"wager": "$2,001",
+"right": false
+},
+{
+"name": "Joshua",
+"response": "What is Spoken Word",
+"wager": "$1,994",
+"right": false
+}
+],
+"comment": "",
+"note": "Joshua Brakhage game 4.",
+"game_id": 4066,
+"season": 29,
+"ep": 96
+},
+"4065": {
+"show": 6530,
+"aired": "2013-01-25",
+"category": "MUSICAL THEATRE",
+"clue": "Before this show hit Broadway in 1964, one of its working titles was \"The Luckiest People\"",
+"answer": "Funny Girl",
+"players": [
+{
+"name": "Sean",
+"response": "What is Yentl",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Lauren",
+"response": "(blank)",
+"wager": "$9,799",
+"right": false
+},
+{
+"name": "Joshua",
+"response": "What is The Rose",
+"wager": "$5,001",
+"right": false
+}
+],
+"comment": "(Alex: Who are the luckiest people? What Broadway show?) ... (Alex: \"People, people who need people, are the luckiest people in the world.\" That's from [*].)",
+"note": "Joshua Brakhage game 3.",
+"game_id": 4065,
+"season": 29,
+"ep": 95
+},
+"4062": {
+"show": 6527,
+"aired": "2013-01-22",
+"category": "OFFICIAL COUNTRY NAMES",
+"clue": "It's the only nation in the world that officially describes itself as a confederation",
+"answer": "Swiss Confederation",
+"players": [
+{
+"name": "Barbara",
+"response": "What is Russia",
+"wager": "$5,598",
+"right": false
+},
+{
+"name": "Buddy",
+"response": "What is Australia",
+"wager": "$5,599",
+"right": false
+},
+{
+"name": "Michelle",
+"response": "What are the Maldives",
+"wager": "$5,201",
+"right": false
+}
+],
+"comment": "(Alex: The clue referred to the Swiss country--the [*], they call themselves.)",
+"note": "",
+"game_id": 4062,
+"season": 29,
+"ep": 92
 }
 }
