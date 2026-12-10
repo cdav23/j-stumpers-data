@@ -19014,5 +19014,101 @@
 "game_id": 4400,
 "season": 30,
 "ep": 91
+},
+"4396": {
+"show": 6753,
+"aired": "2014-01-15",
+"category": "16th CENTURY PEOPLE",
+"clue": "This non-Brit said in 1532, \"I advised (Henry VIII) that it would be better for him to take a concubine than to ruin his people\"",
+"answer": "Martin Luther",
+"players": [
+{
+"name": "Emily",
+"response": "Who is Pope Alexandep",
+"wager": "$6,912",
+"right": false
+},
+{
+"name": "Danny",
+"response": "Who is The Pope",
+"wager": "$11,000",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "Who is Pope Leo",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "[Emily did not complete the \"R\" at the end of her response.]",
+"note": "Sarah McNitt game 2.",
+"game_id": 4396,
+"season": 30,
+"ep": 88
+},
+"4394": {
+"show": 6751,
+"aired": "2014-01-13",
+"category": "ASIAN NATIONS",
+"clue": "Since 1991, it's the only former Communist nation to restore its monarchy, which it still has",
+"answer": "Cambodia",
+"players": [
+{
+"name": "Miriam",
+"response": "What is Vietnam",
+"wager": "$3,900",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "What is South Korea",
+"wager": "$3,601",
+"right": false
+},
+{
+"name": "Michelle",
+"response": "What is Lithuania",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4394,
+"season": 30,
+"ep": 86
+},
+"4389": {
+"show": 6747,
+"aired": "2014-01-07",
+"category": "THE TITANIC",
+"clue": "A member of Parliament said, \"Those who have been saved have been saved through one man\", this Italian",
+"answer": "Marconi",
+"players": [
+{
+"name": "Carolyn",
+"response": "Who is Galil",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "Who is Galileo",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Mary",
+"response": "Who is Fermi",
+"wager": "$12,400",
+"right": false
+}
+],
+"comment": "(Alex: [To Carolyn] You were going, it looks like for Galileo and that would've been wrong anyway.) ... (Alex: Who is [*]? Think of the wireless.)",
+"note": "",
+"game_id": 4389,
+"season": 30,
+"ep": 82
 }
 }
