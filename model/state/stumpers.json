@@ -18886,5 +18886,133 @@
 "game_id": 4433,
 "season": 30,
 "ep": 116
+},
+"4422": {
+"show": 6771,
+"aired": "2014-02-10",
+"category": "ISLANDS",
+"clue": "In a satellite photo, volcanic activity can be seen on this 10,000-square-mile island",
+"answer": "Sicily",
+"players": [
+{
+"name": "Sarah",
+"response": "What is Crete Sicily",
+"wager": "$4,800",
+"right": false
+},
+{
+"name": "James",
+"response": "What is Fiji",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Whitney",
+"response": "What is Crete",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: That shape should've been enough for you, but let's find out if it was.) ... (Alex: [To Sarah] Sarah, you wrote down a response quickly, and then it looked as if you crossed something out. You took--you had written down [*] and crossed it out and put down Crete instead. It's going to cost you--Crete is incorrect.) ... (Alex: [To James] Nope, wrong part of the world.) ... (Alex: No, the correct response is [*]. That was the island at the tip of the boot of Italy.)",
+"note": "2014 College Championship quarterfinal game 1.",
+"game_id": 4422,
+"season": 30,
+"ep": 106
+},
+"4420": {
+"show": 6769,
+"aired": "2014-02-06",
+"category": "COUNTRIES OF THE WORLD",
+"clue": "Once a poor British protectorate, in 2012 this peninsular country ranked as the world's richest per capita",
+"answer": "Qatar",
+"players": [
+{
+"name": "Mark",
+"response": "What is S Singapore",
+"wager": "$1,400",
+"right": false
+},
+{
+"name": "Frank",
+"response": "What is Bahrain",
+"wager": "$6,801",
+"right": false
+},
+{
+"name": "Phoebe",
+"response": "What is Singapore",
+"wager": "$15,000",
+"right": false
+}
+],
+"comment": "(Alex: Mark, we're gonna start with you, and you were...) (Mark: You can't--you can't read that at all, I can assure you. I was trying to write U.A.E.) (Alex: Ah. Let's take a look. You started with Singapore.) (Mark: I took that out and I started to write U.A.E., United Arab Emirates.) (Alex: Okay, let me see if I can make you feel better. Either one is incorrect.) (Mark: Good.) [Laughter]",
+"note": "Battle of the Decades: The 1980s game 4.",
+"game_id": 4420,
+"season": 30,
+"ep": 104
+},
+"4402": {
+"show": 6758,
+"aired": "2014-01-22",
+"category": "LITERARY TITLE CHARACTERS",
+"clue": "Lord Henry tells him, \"What an exquisite life you have had!... It has not marred you. You are still the same\"",
+"answer": "Dorian Gray",
+"players": [
+{
+"name": "Priscilla",
+"response": "Who is David Copper field",
+"wager": "$2,999",
+"right": false
+},
+{
+"name": "Zachary",
+"response": "Who is Nicholas Nickleby",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Karen",
+"response": "Who was Gulliver",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "(Alex: He was still the same, but a portrait of him was taking a beating.) ... (Alex: [To Zachary] No; both of you in love with Dickens, obviously.) [Zachary smiles.] ... (Alex: [To Karen] No--The Picture of [*]. Remember the story by Oscar Wilde.)",
+"note": "",
+"game_id": 4402,
+"season": 30,
+"ep": 93
+},
+"4400": {
+"show": 6756,
+"aired": "2014-01-20",
+"category": "GOVERNMENT SITES",
+"clue": "Begun as part of a 1930s project to reclaim Maryland mountain land, it's officially \"Naval Support Facility Thurmont\"",
+"answer": "Camp David",
+"players": [
+{
+"name": "Blake",
+"response": "What is the U.S. Naval Academy",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Jon",
+"response": "What is the Naval Observatory",
+"wager": "$1,620",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What is the US Naval Academy",
+"wager": "$2,001",
+"right": false
+}
+],
+"comment": "",
+"note": "Sarah McNitt game 5.",
+"game_id": 4400,
+"season": 30,
+"ep": 91
 }
 }
