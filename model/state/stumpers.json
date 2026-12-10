@@ -20774,5 +20774,197 @@
 "game_id": 4052,
 "season": 29,
 "ep": 82
+},
+"4037": {
+"show": 6499,
+"aired": "2012-12-13",
+"category": "OLYMPIC GOLD MEDALISTS",
+"clue": "Before Michael Phelps in 2008, he was the last American to win 5 individual golds in one Olympics; he did it at Lake Placid",
+"answer": "Eric Heiden",
+"players": [
+{
+"name": "Judy",
+"response": "Who is Eric Hansen",
+"wager": "$2,800",
+"right": false
+},
+{
+"name": "John",
+"response": "Who was Smith",
+"wager": "$9,001",
+"right": false
+},
+{
+"name": "Alistair",
+"response": "(blank)",
+"wager": "$3,001",
+"right": false
+}
+],
+"comment": "(Alex: In fact, he was the first athlete ever to win five Olympic gold medals.) ... (Alex: Who is--Judy was closest. She was on the right track. It's [*]. [*], the speed skater. I'm sure you were thinking of him. You didn't come up with the right name.)",
+"note": "",
+"game_id": 4037,
+"season": 29,
+"ep": 64
+},
+"4030": {
+"show": 6495,
+"aired": "2012-12-07",
+"category": "20th CENTURY PLAYS",
+"clue": "This 1962 play takes place beginning at 2 A.M. in the living room of a house on a New England college campus",
+"answer": "Who's Afraid of Virginia Woolf",
+"players": [
+{
+"name": "Rebecca",
+"response": "What is Death of a Salesman",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Noah",
+"response": "What is Death of a Salesman",
+"wager": "$4,993",
+"right": false
+},
+{
+"name": "Josh",
+"response": "(blank)",
+"wager": "$1,400",
+"right": false
+}
+],
+"comment": "(Alex: A movie was made of this play with a very famous couple in the lead roles.) ... (Alex: The couple playing the roles were Richard Burton and Elizabeth Taylor, and the movie and the play was [*].)",
+"note": "",
+"game_id": 4030,
+"season": 29,
+"ep": 60
+},
+"4027": {
+"show": 6492,
+"aired": "2012-12-04",
+"category": "AMERICAN ICONS",
+"clue": "He has a Medal of Freedom, a Pulitzer Citation & membership in the Rock & Roll & Minnesota Music Halls of Fame",
+"answer": "Bob Dylan",
+"players": [
+{
+"name": "Bryan",
+"response": "Who is Clapton",
+"wager": "$4,590",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "Who is Prince",
+"wager": "$3,800",
+"right": false
+},
+{
+"name": "Jason",
+"response": "Who is Prince",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "",
+"note": "Jason Shore game 5.",
+"game_id": 4027,
+"season": 29,
+"ep": 57
+},
+"4026": {
+"show": 6491,
+"aired": "2012-12-03",
+"category": "PHRASE ORIGINS",
+"clue": "This 2-word adjective for \"going against accepted speech or conduct\" first appeared in a 1933 translation from Izvestia",
+"answer": "politically incorrect",
+"players": [
+{
+"name": "Basia",
+"response": "What is counter cultu",
+"wager": "$4,699",
+"right": false
+},
+{
+"name": "Chris",
+"response": "What is going against the grain",
+"wager": "$6,999",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What is ----------",
+"wager": "$3,800",
+"right": false
+}
+],
+"comment": "",
+"note": "Jason Shore game 4.",
+"game_id": 4026,
+"season": 29,
+"ep": 56
+},
+"4023": {
+"show": 6488,
+"aired": "2012-11-28",
+"category": "COUNTRIES",
+"clue": "It was created in the early 1700s from 2 counties purchased by an Austrian prince; he named the nation for his family",
+"answer": "Liechtenstein",
+"players": [
+{
+"name": "Todd",
+"response": "What is Checkoslov[scribble]",
+"wager": "$1,400",
+"right": false
+},
+{
+"name": "Lucas",
+"response": "What is Switzerland",
+"wager": "$11,400",
+"right": false
+},
+{
+"name": "Jason",
+"response": "(blank)",
+"wager": "$22",
+"right": false
+}
+],
+"comment": "(Alex: And the country is still ruled by his descendants.) ... (Alex: It was united by Prince Johann Adam [*], and that's the country.)",
+"note": "Jason Shore game 1.",
+"game_id": 4023,
+"season": 29,
+"ep": 53
+},
+"4021": {
+"show": 6486,
+"aired": "2012-11-26",
+"category": "PLACE NAMES",
+"clue": "Built in 1911, this Wisconsin home was named for a Welsh bard associated with King Arthur",
+"answer": "Taliesin",
+"players": [
+{
+"name": "Lucas",
+"response": "What is Merlin's House",
+"wager": "$2,900",
+"right": false
+},
+{
+"name": "Beth",
+"response": "What is Llewellyn",
+"wager": "$17,400",
+"right": false
+},
+{
+"name": "Jake",
+"response": "What is Alan-a-dale",
+"wager": "$15,201",
+"right": false
+}
+],
+"comment": "(Alex: You would have been in great shape for this Final if you knew that one of America's most famous architects was of Welsh descent.) ... (Alex: No, the famous architect is Frank Lloyd Wright.)",
+"note": "",
+"game_id": 4021,
+"season": 29,
+"ep": 51
 }
 }
