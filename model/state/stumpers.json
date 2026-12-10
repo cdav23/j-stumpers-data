@@ -19558,5 +19558,101 @@
 "game_id": 4338,
 "season": 30,
 "ep": 31
+},
+"4336": {
+"show": 6694,
+"aired": "2013-10-24",
+"category": "ART IN THE U.S. CAPITOL",
+"clue": "Members of the Hungarian, Swedish & Israeli parliaments spoke when a bust of this foreign diplomat was unveiled",
+"answer": "Raoul Wallenberg",
+"players": [
+{
+"name": "Rebecca",
+"response": "Who is Weisel",
+"wager": "$3,300",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who is Kissinger",
+"wager": "$8,899",
+"right": false
+},
+{
+"name": "Bill",
+"response": "Who is Desrali",
+"wager": "$12,300",
+"right": false
+}
+],
+"comment": "(Alex: No, the correct response is [*], Swedish diplomat, helped save many Hungarian Jews in, uh, World War II.)",
+"note": "",
+"game_id": 4336,
+"season": 30,
+"ep": 29
+},
+"4331": {
+"show": 6690,
+"aired": "2013-10-18",
+"category": "CARS",
+"clue": "Introduced as a 2-seater & later celebrated in song, it was Motor Trend's Car of the Year for 1958, 1987, 1989 & 2002",
+"answer": "the T-Bird",
+"players": [
+{
+"name": "Stuart",
+"response": "What Is Impala",
+"wager": "$7,600",
+"right": false
+},
+{
+"name": "Nolan",
+"response": "What is Miata",
+"wager": "$5,600",
+"right": false
+},
+{
+"name": "Samantha",
+"response": "What is a Corvette",
+"wager": "$7,601",
+"right": false
+}
+],
+"comment": "(Alex: [To Stuart] The Chevy Impala is incorrect.) ... (Alex: She had fun, fun, fun 'til her daddy took [*] away.)",
+"note": "",
+"game_id": 4331,
+"season": 30,
+"ep": 25
+},
+"4325": {
+"show": 6683,
+"aired": "2013-10-09",
+"category": "LITERARY LOCALES",
+"clue": "The creator of this title place said its name came from the letters labeling the last drawer of his file cabinet",
+"answer": "Oz",
+"players": [
+{
+"name": "Theresa",
+"response": "What is Xanadu",
+"wager": "$1,801",
+"right": false
+},
+{
+"name": "Amanda",
+"response": "What is Xanadu",
+"wager": "$7,201",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What is Zanadu",
+"wager": "$4,801",
+"right": false
+}
+],
+"comment": "(Alex: [To Jason] No. \"A\" to \"G\"; \"H-N\"; \"O-Z\"--[*] is the title locale.)",
+"note": "",
+"game_id": 4325,
+"season": 30,
+"ep": 18
 }
 }
