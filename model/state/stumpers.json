@@ -19654,5 +19654,101 @@
 "game_id": 4325,
 "season": 30,
 "ep": 18
+},
+"4317": {
+"show": 6675,
+"aired": "2013-09-27",
+"category": "EUROPEAN CAPITALS",
+"clue": "Since a national split in 1993, it's the only world capital that borders 2 other countries--Austria & Hungary",
+"answer": "Bratislava",
+"players": [
+{
+"name": "Andrew",
+"response": "What is Sarajevo",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Neal",
+"response": "What is Prague",
+"wager": "$12,599",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What is Kiev",
+"wager": "$11,701",
+"right": false
+}
+],
+"comment": "(Alex: The correct response--the capital of Slovakia--[*].)",
+"note": "",
+"game_id": 4317,
+"season": 30,
+"ep": 10
+},
+"4316": {
+"show": 6674,
+"aired": "2013-09-26",
+"category": "THE INTERNET",
+"clue": "The animal for which this computer program is named is actually a red panda",
+"answer": "Firefox",
+"players": [
+{
+"name": "Heidi",
+"response": "What is su",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Fran",
+"response": "What is Raccoon",
+"wager": "$8,200",
+"right": false
+},
+{
+"name": "Neal",
+"response": "What is excel",
+"wager": "$1,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4316,
+"season": 30,
+"ep": 9
+},
+"4311": {
+"show": 6670,
+"aired": "2013-09-20",
+"category": "FRENCH GEOGRAPHY",
+"clue": "8 countries border mainland France; its smallest border, at 2.7 miles, is with this country",
+"answer": "Monaco",
+"players": [
+{
+"name": "Jared",
+"response": "What is Lichtenstein",
+"wager": "$2,200",
+"right": false
+},
+{
+"name": "Kellie",
+"response": "What is Andorra",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is Andorra",
+"wager": "$4,800",
+"right": false
+}
+],
+"comment": "(Alex: No, it's [*], the little principality of [*].)",
+"note": "Jared Hall game 7.",
+"game_id": 4311,
+"season": 30,
+"ep": 5
 }
 }
