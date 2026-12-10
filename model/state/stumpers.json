@@ -21126,5 +21126,133 @@
 "game_id": 4010,
 "season": 29,
 "ep": 39
+},
+"4000": {
+"show": 6465,
+"aired": "2012-10-26",
+"category": "21st CENTURY GAMES",
+"clue": "The villains in this game were inspired by the swine flu epidemic scare",
+"answer": "Angry Birds",
+"players": [
+{
+"name": "Tori",
+"response": "What is Halo",
+"wager": "$1",
+"right": false
+},
+{
+"name": "Meredith",
+"response": "What is Skyrim",
+"wager": "$9,400",
+"right": false
+},
+{
+"name": "Keith",
+"response": "What is Resident Evil",
+"wager": "$1,801",
+"right": false
+}
+],
+"comment": "(Alex: And this is definitely one Final I would not have gotten right.)",
+"note": "Keith Whitener game 3.",
+"game_id": 4000,
+"season": 29,
+"ep": 30
+},
+"3989": {
+"show": 6455,
+"aired": "2012-10-12",
+"category": "OSCAR NOMINEES",
+"clue": "One of his first Oscar nominations was for Best Actor; none of his 22 other Oscar nominations was for acting",
+"answer": "Woody Allen",
+"players": [
+{
+"name": "Jennifer",
+"response": "Who is Scorcese",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who was Robert Evans",
+"wager": "$8,199",
+"right": false
+},
+{
+"name": "Stephanie",
+"response": "Who is Disney",
+"wager": "$5,600",
+"right": false
+}
+],
+"comment": "",
+"note": "Stephanie Jass game 5.",
+"game_id": 3989,
+"season": 29,
+"ep": 20
+},
+"3993": {
+"show": 6454,
+"aired": "2012-10-11",
+"category": "NONFICTION",
+"clue": "In an 1854 work, this title body of water was compared with the proportions of Loch Fyne",
+"answer": "Walden Pond",
+"players": [
+{
+"name": "Tom",
+"response": "What is The Firth of Forth",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Hilary",
+"response": "What is Lake Victoria",
+"wager": "$12,201",
+"right": false
+},
+{
+"name": "Stephanie",
+"response": "What is Loch Lomand",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "",
+"note": "Stephanie Jass game 4.",
+"game_id": 3993,
+"season": 29,
+"ep": 19
+},
+"3985": {
+"show": 6450,
+"aired": "2012-10-05",
+"category": "POETRY",
+"clue": "Her most famous poem was written for a December 1883 art & literary auction to benefit the Pedestal Fund",
+"answer": "Emma Lazarus",
+"players": [
+{
+"name": "Jeff",
+"response": "Who is E. B. Browning",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Brendan",
+"response": "Who is Dickinson",
+"wager": "$1,337",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who is Ezra Pound",
+"wager": "$999",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3985,
+"season": 29,
+"ep": 15
 }
 }
