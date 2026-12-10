@@ -21254,5 +21254,133 @@
 "game_id": 3985,
 "season": 29,
 "ep": 15
+},
+"3978": {
+"show": 6443,
+"aired": "2012-09-26",
+"category": "TV ANIMATION",
+"clue": "This teen duo debuted in a 1992 animated short in which they played baseball with a frog",
+"answer": "Beavis & Butt-head",
+"players": [
+{
+"name": "David",
+"response": "Who are the Wonder Twins",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "Sheri",
+"response": "Who are Phineas & Ferb",
+"wager": "$15,000",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who are Ren and Stimpy",
+"wager": "$12,500",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3978,
+"season": 29,
+"ep": 8
+},
+"3977": {
+"show": 6442,
+"aired": "2012-09-25",
+"category": "THE BIBLE",
+"clue": "This term for a final resting place got its name because clay was dug up there for craftsmen",
+"answer": "potter's field",
+"players": [
+{
+"name": "Erin!",
+"response": "What is Gommorah",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "David",
+"response": "What is a tomb",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Sophie",
+"response": "What is a cemetary",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3977,
+"season": 29,
+"ep": 7
+},
+"3975": {
+"show": 6440,
+"aired": "2012-09-21",
+"category": "THE OSCARS",
+"clue": "The only remake of a U.S. film to win Best Picture; the original was made in the 1920s, the Oscar-winning remake in the 1950s",
+"answer": "Ben-Hur",
+"players": [
+{
+"name": "Natalie",
+"response": "What is Cleopatra",
+"wager": "$4,700",
+"right": false
+},
+{
+"name": "Peter",
+"response": "What is Cleopatra",
+"wager": "$8,001",
+"right": false
+},
+{
+"name": "Erin!",
+"response": "What is The Jazz S All Quiet on the Western Front",
+"wager": "$5,201",
+"right": false
+}
+],
+"comment": "(Alex: There are two films that should have come to mind, both of them Biblical epics.) ... (Alex: No, I said Biblical epics, and you had to think of [*]... Judah [*].)",
+"note": "",
+"game_id": 3975,
+"season": 29,
+"ep": 5
+},
+"3974": {
+"show": 6439,
+"aired": "2012-09-20",
+"category": "8-LETTER WORDS",
+"clue": "This word that means \"freedom from narrow restrictions\" can also refer to one of a range of imaginary lines",
+"answer": "latitude",
+"players": [
+{
+"name": "Jim",
+"response": "(blank)",
+"wager": "$3,500",
+"right": false
+},
+{
+"name": "Penny",
+"response": "What is liberate",
+"wager": "$9,800",
+"right": false
+},
+{
+"name": "Erin!",
+"response": "What out of the box",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Alex: If you could have thought geographically, instead of just linguistically, on this clue, you might have been helped considerably.)",
+"note": "",
+"game_id": 3974,
+"season": 29,
+"ep": 4
 }
 }
