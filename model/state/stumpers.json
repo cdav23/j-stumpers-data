@@ -19750,5 +19750,197 @@
 "game_id": 4311,
 "season": 30,
 "ep": 5
+},
+"4280": {
+"show": 6662,
+"aired": "2013-07-30",
+"category": "TOY BRANDS",
+"clue": "In 1966 this company produced 706 million elements of its product; in 2011, it produced 36 billion",
+"answer": "LEGO",
+"players": [
+{
+"name": "Aarin",
+"response": "What is Mattel",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Sallie",
+"response": "What is Hasbro",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "John!!!",
+"response": "What is Mattel inc",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "",
+"note": "2013 Kids Week game 2.",
+"game_id": 4280,
+"season": 29,
+"ep": 227
+},
+"4278": {
+"show": 6661,
+"aired": "2013-07-29",
+"category": "IN THE DICTIONARY",
+"clue": "The last entry in the Random House Webster's unabridged dictionary is used to represent this annoying sound",
+"answer": "snoring",
+"players": [
+{
+"name": "Erin",
+"response": "(blank)",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Zoë",
+"response": "What is zap zzz",
+"wager": "$3,400",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "What is zip",
+"wager": "$5,100",
+"right": false
+}
+],
+"comment": "",
+"note": "2013 Kids Week game 1.",
+"game_id": 4278,
+"season": 29,
+"ep": 226
+},
+"4274": {
+"show": 6658,
+"aired": "2013-07-24",
+"category": "3-NAMED PEOPLE",
+"clue": "Born in what's now Maine in 1807, he's honored with a bust in a special section of Westminster Abbey",
+"answer": "Henry Wadsworth Longfellow",
+"players": [
+{
+"name": "Katie",
+"response": "Who was John Philips Sousa",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "David",
+"response": "Who is Emerson",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Timothy",
+"response": "Who is John Singer Sarg",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: [To David] We didn't need all three names, but Ralph Waldo Emerson is wrong.) ... (Alex: It's a poet. Poets' Corner. [*].)",
+"note": "",
+"game_id": 4274,
+"season": 29,
+"ep": 223
+},
+"4270": {
+"show": 6657,
+"aired": "2013-07-23",
+"category": "OSCAR-WINNING ACTORS",
+"clue": "They're the only 2 Best Actor winners with the same last name; one was a winner for 1979 & 1988, the other for 2005",
+"answer": "Dustin Hoffman & Philip Seymour Hoffman",
+"players": [
+{
+"name": "Sarah",
+"response": "Who are the Fondas",
+"wager": "$2,900",
+"right": false
+},
+{
+"name": "Patrick",
+"response": "Who is Fonda",
+"wager": "$6,799",
+"right": false
+},
+{
+"name": "David",
+"response": "Who were Jerry & Daniel Day Lewis",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: [To Sarah] No; I thought somebody might think of that, but we said Oscar-winning actor.) ... (Alex: [To Patrick] He took a while, and wrote down something--he wrote down Fonda also, and then crossed that out, wisely, because he realized we're going for actors.) ... (Alex: Let's go to David Brown now. He made it to the Final, which is better than his mom.) [The audience laughs when David's response is revealed.] (Alex: I love your sense of humor, but if you had picked a different last name, for instance, Hoffman, you'd have come up with [*].)",
+"note": "",
+"game_id": 4270,
+"season": 29,
+"ep": 222
+},
+"4266": {
+"show": 6655,
+"aired": "2013-07-19",
+"category": "PULITZER PRIZE-WINNING NOVELS",
+"clue": "Its first line is \"A green hunting cap squeezed on the top of the fleshy balloon of a head\"",
+"answer": "A Confederacy of Dunces",
+"players": [
+{
+"name": "Cal",
+"response": "What is Deliverance",
+"wager": "$1,600",
+"right": false
+},
+{
+"name": "Berek",
+"response": "What is Fear and [scribbled] Loathing La",
+"wager": "$8,800",
+"right": false
+},
+{
+"name": "Alan",
+"response": "What is World [illegible scribbles, perhaps \"According to\"]",
+"wager": "$7,701",
+"right": false
+}
+],
+"comment": "(Alex: [To Berek] He wrote down Fear--it looks like Fear and Loving, is that it?) (Berek: It's supposed to be Fear and Loathing in Las Vegas, but I ran out of time.)",
+"note": "",
+"game_id": 4266,
+"season": 29,
+"ep": 220
+},
+"4262": {
+"show": 6653,
+"aired": "2013-07-17",
+"category": "INTERNATIONAL SPORTS",
+"clue": "2013 marks the 100th running of this event, first won by Maurice Garin with a time of 94 hours, 33 minutes, 14 seconds",
+"answer": "the Tour de France",
+"players": [
+{
+"name": "John",
+"response": "What the Ironman",
+"wager": "$3,201",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What is the Paris-to Dakar Rally",
+"wager": "$10,400",
+"right": false
+},
+{
+"name": "Kerri",
+"response": "What is the NYC Marathon",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Alex: Lot of controversy and scandal surrounding this event in recent years.) ... (Alex: [To Mark] Nope, it's not 100 years old.)",
+"note": "Mark Japinga game 5.",
+"game_id": 4262,
+"season": 29,
+"ep": 218
 }
 }
