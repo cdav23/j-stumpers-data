@@ -20198,5 +20198,101 @@
 "game_id": 4181,
 "season": 29,
 "ep": 172
+},
+"4176": {
+"show": 6603,
+"aired": "2013-05-08",
+"category": "FAMOUS ENGLISHMEN",
+"clue": "On the eve of his 200th birthday in 2009, the Church of England offered him \"an apology for misunderstanding you\"",
+"answer": "Charles Darwin",
+"players": [
+{
+"name": "Paige",
+"response": "Who is Newton",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Taylor",
+"response": "Who is Thomas More",
+"wager": "$5,999",
+"right": false
+},
+{
+"name": "Trevor",
+"response": "Who Wilde",
+"wager": "$1,799",
+"right": false
+}
+],
+"comment": "",
+"note": "2013 College Championship quarterfinal game 3.",
+"game_id": 4176,
+"season": 29,
+"ep": 168
+},
+"4170": {
+"show": 6599,
+"aired": "2013-05-02",
+"category": "ISLAND COUNTRIES",
+"clue": "No longer \"western\", this 1-word nation has moved to the west side of the Intl. Date Line to join Asia & Australia",
+"answer": "Samoa",
+"players": [
+{
+"name": "Arnold",
+"response": "What is Seychelles",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Amanda",
+"response": "What is Antilles",
+"wager": "$5,399",
+"right": false
+},
+{
+"name": "John",
+"response": "What Tonga",
+"wager": "$4,200",
+"right": false
+}
+],
+"comment": "(Alex: The \"western\" was an important word in the clue. Think of Western [*]. Now it's just called [*].)",
+"note": "",
+"game_id": 4170,
+"season": 29,
+"ep": 164
+},
+"4153": {
+"show": 6590,
+"aired": "2013-04-19",
+"category": "COUNTRIES' HIGHEST POINTS",
+"clue": "This country is home to the highest mountain outside Asia",
+"answer": "Argentina",
+"players": [
+{
+"name": "Phil",
+"response": "What is US",
+"wager": "$3,300",
+"right": false
+},
+{
+"name": "Judy",
+"response": "What is the United States",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Mary",
+"response": "What is the United States",
+"wager": "$6,900",
+"right": false
+}
+],
+"comment": "(Alex: Mt. Aconcagua in [*], close to 23,000 feet in elevation.)",
+"note": "",
+"game_id": 4153,
+"season": 29,
+"ep": 155
 }
 }
