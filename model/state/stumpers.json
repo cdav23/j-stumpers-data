@@ -18758,5 +18758,133 @@
 "game_id": 4453,
 "season": 30,
 "ep": 136
+},
+"4447": {
+"show": 6795,
+"aired": "2014-03-14",
+"category": "ACTORS & OSCARS",
+"clue": "He was nominated for Oscars in 5 consecutive decades; the last nod was for his 1978 role as a Nazi hunter",
+"answer": "Sir Laurence Olivier",
+"players": [
+{
+"name": "Cameron",
+"response": "Who is Gregory Peck",
+"wager": "$11,800",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who is Clark Gable",
+"wager": "$10,801",
+"right": false
+},
+{
+"name": "Thad",
+"response": "Who is John",
+"wager": "$12,000",
+"right": false
+}
+],
+"comment": "(Alex: He's going for John--who were you going for?) (Thad: Barrymore.) (Alex: John Barrymore? No, but it's another classical actor named [*].)",
+"note": "",
+"game_id": 4447,
+"season": 30,
+"ep": 130
+},
+"4438": {
+"show": 6786,
+"aired": "2014-03-03",
+"category": "PRESIDENTS",
+"clue": "He is the only 19th century president to serve 2 complete terms with the same vice president",
+"answer": "James Monroe",
+"players": [
+{
+"name": "Babu",
+"response": "Who was US Grant",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Rachael",
+"response": "Who is Cleveland",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "Eddie",
+"response": "WHO IS ANDREW JACKSON",
+"wager": "$6,700",
+"right": false
+}
+],
+"comment": "[Eddie used a keyboard to enter his all-caps response.]",
+"note": "Battle of the Decades: The 1990s game 1.",
+"game_id": 4438,
+"season": 30,
+"ep": 121
+},
+"4435": {
+"show": 6783,
+"aired": "2014-02-26",
+"category": "SINGERS",
+"clue": "The only solo artist to have 5 Billboard No. 1 albums before the age of 19",
+"answer": "Justin Bieber",
+"players": [
+{
+"name": "Stephen",
+"response": "Who i Shirley Temple",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Lindsey",
+"response": "Who is Britney Spears",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Arthur",
+"response": "Who is Britney Spears",
+"wager": "$600",
+"right": false
+}
+],
+"comment": "",
+"note": "Arthur Chu game 7.",
+"game_id": 4435,
+"season": 30,
+"ep": 118
+},
+"4433": {
+"show": 6781,
+"aired": "2014-02-24",
+"category": "19th CENTURY PEOPLE",
+"clue": "Frederick Douglass said this man's \"zeal in the cause of my race was far greater than mine\"",
+"answer": "John Brown",
+"players": [
+{
+"name": "Josh",
+"response": "Who is Abraham Lincoln",
+"wager": "$5,800",
+"right": false
+},
+{
+"name": "Sofi",
+"response": "Who is Lincoln",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Arthur",
+"response": "Who is William Lloyd Garrison",
+"wager": "$10,000",
+"right": false
+}
+],
+"comment": "(Alex: [After reveals] Frederick Douglass said of this man, \"I could live for the slave, but he could die for him.\" He was referring to [*].)",
+"note": "Arthur Chu game 5.",
+"game_id": 4433,
+"season": 30,
+"ep": 116
 }
 }
