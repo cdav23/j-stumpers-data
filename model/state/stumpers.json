@@ -20038,5 +20038,165 @@
 "game_id": 4228,
 "season": 29,
 "ep": 201
+},
+"4198": {
+"show": 6619,
+"aired": "2013-05-30",
+"category": "AMERICAN SCIENTISTS",
+"clue": "In 1920 The New York Times said he lacks the “knowledge ladled out daily in high schools”; on July 17, 1969, the paper apologized",
+"answer": "Robert Goddard",
+"players": [
+{
+"name": "Katrina",
+"response": "Who is Scopes",
+"wager": "$10,100",
+"right": false
+},
+{
+"name": "Sam",
+"response": "Who is Kennedy",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "Les",
+"response": "Who is Oppenheimer",
+"wager": "$17,601",
+"right": false
+}
+],
+"comment": "(Alex: In the '20s he said rockets could leave the Earth and go into space. They ridiculed him. Boo, hiss, bad people.) ... (Alex: [To Les] He picked Oppenheimer instead of [*] of rocketry fame.)",
+"note": "",
+"game_id": 4198,
+"season": 29,
+"ep": 184
+},
+"4195": {
+"show": 6617,
+"aired": "2013-05-28",
+"category": "AMERICAN ACTORS",
+"clue": "Reflecting a long friendship dating to a 1962 film they did together, Brock Peters gave the eulogy at this star's 2003 funeral",
+"answer": "Gregory Peck",
+"players": [
+{
+"name": "Jason",
+"response": "Who is Malden",
+"wager": "$7",
+"right": false
+},
+{
+"name": "Elizabeth",
+"response": "Who is Paul New",
+"wager": "$5,201",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who was Sammy Davis Jr",
+"wager": "$4,601",
+"right": false
+}
+],
+"comment": "(Alex: Brock Peters was on trial and was defended by this actor, who won an Oscar for his performance.) ... (Alex: [To Elizabeth] And it looks like you're going for Paul Newman, and that too is incorrect.) ... (Alex: [To Mike] Brock Peters was in To Kill a Mockingbird, and the star who defended him was [*].)",
+"note": "",
+"game_id": 4195,
+"season": 29,
+"ep": 182
+},
+"4187": {
+"show": 6611,
+"aired": "2013-05-20",
+"category": "20th CENTURY PEOPLE",
+"clue": "In a PS to an April 12, 1945 letter, he wrote, \"This was dictated before the world fell in on me... what a blow it was, but--I must meet it\"",
+"answer": "Harry Truman",
+"players": [
+{
+"name": "Robyn",
+"response": "Who was Hitler",
+"wager": "$2,021",
+"right": false
+},
+{
+"name": "John",
+"response": "Who is Hitler",
+"wager": "$14,398",
+"right": false
+},
+{
+"name": "Paul",
+"response": "Who is Hitler",
+"wager": "$4,897",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4187,
+"season": 29,
+"ep": 176
+},
+"4185": {
+"show": 6609,
+"aired": "2013-05-16",
+"category": "20th CENTURY PRESIDENTS",
+"clue": "These 2 men followed each other consecutively as vice president & later, in reverse order, as president",
+"answer": "Richard Nixon & LBJ",
+"players": [
+{
+"name": "Trevor",
+"response": "Who",
+"wager": "$800",
+"right": false
+},
+{
+"name": "Kristen",
+"response": "Who are Ford + someone",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Jim",
+"response": "Who are Roosevelt + Taft",
+"wager": "$8,600",
+"right": false
+}
+],
+"comment": "(Alex: [To Jim] You went way too far back. [*]. Okay? [*], Eisenhower's vice president; [**], JFK's vice president.)",
+"note": "2013 College Championship final game 1.",
+"game_id": 4185,
+"season": 29,
+"ep": 174
+},
+"4181": {
+"show": 6607,
+"aired": "2013-05-14",
+"category": "MODERN-DAY CHINA",
+"clue": "Because Internet censors block mentions of this 1989 date, Chinese bloggers write it as \"535\"",
+"answer": "June 4",
+"players": [
+{
+"name": "Jed",
+"response": "What is June [illegible symbol]",
+"wager": "$1,801",
+"right": false
+},
+{
+"name": "Cindy",
+"response": "What is May 5",
+"wager": "$8,599",
+"right": false
+},
+{
+"name": "Kristen",
+"response": "What is the date of Tiananmen Sq",
+"wager": "$1,799",
+"right": false
+}
+],
+"comment": "(Alex: We're talking about the calendar, so 535 would be, what, May 35th?) ... (Jed: It was gonna be a 5.)",
+"note": "2013 College Championship semifinal game 2.",
+"game_id": 4181,
+"season": 29,
+"ep": 172
 }
 }
