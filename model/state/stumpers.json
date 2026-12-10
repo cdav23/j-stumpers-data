@@ -18598,5 +18598,165 @@
 "game_id": 4471,
 "season": 30,
 "ep": 151
+},
+"4464": {
+"show": 6810,
+"aired": "2014-04-04",
+"category": "20th CENTURY NOVEL QUOTES",
+"clue": "\"It was one of those pictures... so contrived that the eyes follow you... beneath\" the picture was this 5-word quote",
+"answer": "Big Brother is watching you",
+"players": [
+{
+"name": "Keith",
+"response": "(blank)",
+"wager": "$4,199",
+"right": false
+},
+{
+"name": "Dan",
+"response": "What is Don't get undressed near here",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Maria",
+"response": "What the Picture of Do Portrait of a Lady",
+"wager": "$15,000",
+"right": false
+}
+],
+"comment": "[Laughter after Dan's reveal] (Alex: [To Dan] Good sense of humor, but not right.) ... (Alex: George Orwell's 1984, and the 5-word quote was [*].) (Maria: Oh.) [Dan wears a tiara during the credits chat with Alex.]",
+"note": "Battle of the Decades: The 2000s game 5.",
+"game_id": 4464,
+"season": 30,
+"ep": 145
+},
+"4465": {
+"show": 6809,
+"aired": "2014-04-03",
+"category": "19th CENTURY POLITICS",
+"clue": "In 1884 George Pillsbury became mayor of this city",
+"answer": "Minneapolis",
+"players": [
+{
+"name": "Vinita",
+"response": "What is Buffalo",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Michael",
+"response": "What is Philadelphia",
+"wager": "$2,400",
+"right": false
+},
+{
+"name": "Ken",
+"response": "What is Boston",
+"wager": "$3,200",
+"right": false
+}
+],
+"comment": "[Alex does an impression of the \"Pillsbury Doughboy\" laugh after reading the clue.] ... (Alex: The city is [*], the Pillsbury family, and I hope everybody appreciated my little \"Hoo, hoo, hoo!\" I don't do it very well.) [Laughter]",
+"note": "Battle of the Decades: The 2000s game 4.",
+"game_id": 4465,
+"season": 30,
+"ep": 144
+},
+"4463": {
+"show": 6808,
+"aired": "2014-04-02",
+"category": "MONARCHS",
+"clue": "In 2005 the Kul Sharif Mosque of Tatarstan was reopened 453 years after it was destroyed by this man",
+"answer": "Ivan the Terrible",
+"players": [
+{
+"name": "Tom",
+"response": "Who Ghengis Khan",
+"wager": "$5,600",
+"right": false
+},
+{
+"name": "Russ",
+"response": "Who is Constantine",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Larissa",
+"response": "Who is [something crossed out] Suleiman",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Alex: It was the largest mosque in Europe.) ... (Alex: [To Larissa] Suleiman the Magnificent. No, it was [*].)",
+"note": "Battle of the Decades: The 2000s game 3.",
+"game_id": 4463,
+"season": 30,
+"ep": 143
+},
+"4456": {
+"show": 6803,
+"aired": "2014-03-26",
+"category": "AGRICULTURE",
+"clue": "Prunus dulcis, this snack high in calcium & vitamin E, is native to the Mideast, but 80% of the world crop comes from California",
+"answer": "almonds",
+"players": [
+{
+"name": "Nancy",
+"response": "What are olives",
+"wager": "$3,800",
+"right": false
+},
+{
+"name": "Clay",
+"response": "What are plums",
+"wager": "$2,601",
+"right": false
+},
+{
+"name": "Deborah!",
+"response": "What are dates",
+"wager": "$8,601",
+"right": false
+}
+],
+"comment": "(Alex: [To Deborah] No, that, too, is incorrect. The correct response, with about $4.5 billion in sales, almost as much as grapes--[*]. [*].) (Deborah: My second guess.) (Alex: What did it cost you?) (Deborah: Too much.) (Alex: Ohh.) (Deborah: I know.)",
+"note": "",
+"game_id": 4456,
+"season": 30,
+"ep": 138
+},
+"4453": {
+"show": 6801,
+"aired": "2014-03-24",
+"category": "HISTORICAL NICKNAMES",
+"clue": "Nickname shared by George Armstrong Custer, Native American chief Crazy Horse & a member of a 1930s comedy act",
+"answer": "Curly",
+"players": [
+{
+"name": "Joe",
+"response": "(blank)",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Derek",
+"response": "What is Hardy",
+"wager": "$11,800",
+"right": false
+},
+{
+"name": "Nancy",
+"response": "What is Stonewall",
+"wager": "$10,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 4453,
+"season": 30,
+"ep": 136
 }
 }
