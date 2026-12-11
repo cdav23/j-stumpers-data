@@ -24038,5 +24038,69 @@
 "game_id": 3473,
 "season": 27,
 "ep": 16
+},
+"3463": {
+"show": 5981,
+"aired": "2010-09-20",
+"category": "THE WESTERN HEMISPHERE",
+"clue": "Made up of 1 large & many smaller islands, it's the most populous of Britain's remaining overseas territories",
+"answer": "Bermuda",
+"players": [
+{
+"name": "Marisa",
+"response": "What are the British Virgin Islands",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Mary",
+"response": "What are the Bahamas",
+"wager": "$18,000",
+"right": false
+},
+{
+"name": "Roger",
+"response": "What is Falklands",
+"wager": "$801",
+"right": false
+}
+],
+"comment": "(Alex: [Revealing Mary's response] Oh, picked the wrong one; the Bahamas are independent now.)",
+"note": "Roger Craig game 6.",
+"game_id": 3463,
+"season": 27,
+"ep": 6
+},
+"3461": {
+"show": 5979,
+"aired": "2010-09-16",
+"category": "WORD AND PHRASE ORIGINS",
+"clue": "Meaning \"rapidly\", this term began in England, referring to the speed with which the mail was delivered",
+"answer": "post haste",
+"players": [
+{
+"name": "Ruth Anne",
+"response": "What is ASAP",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "Les",
+"response": "(blank)",
+"wager": "$5,100",
+"right": false
+},
+{
+"name": "Roger",
+"response": "What is Express",
+"wager": "$1,800",
+"right": false
+}
+],
+"comment": "",
+"note": "Roger Craig game 4.",
+"game_id": 3461,
+"season": 27,
+"ep": 4
 }
 }
