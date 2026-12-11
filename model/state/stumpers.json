@@ -22982,5 +22982,69 @@
 "game_id": 3663,
 "season": 27,
 "ep": 194
+},
+"3655": {
+"show": 6161,
+"aired": "2011-05-30",
+"category": "SCIENCE TERMS",
+"clue": "This term for the lowest level of the ocean that the Sun's rays can reach shares its name with a classic 1960s TV show",
+"answer": "the twilight zone",
+"players": [
+{
+"name": "Monica",
+"response": "(blank)",
+"wager": "$5,202",
+"right": false
+},
+{
+"name": "Roberta",
+"response": "What is sunset",
+"wager": "$13,000",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is deep sea",
+"wager": "$10,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3655,
+"season": 27,
+"ep": 186
+},
+"3644": {
+"show": 6150,
+"aired": "2011-05-13",
+"category": "MONARCHS",
+"clue": "In March 2011 he gave his first televised speech in 22 years on the throne, saying he hoped things would get better",
+"answer": "Emperor Akihito of Japan",
+"players": [
+{
+"name": "Lori",
+"response": "Who is King Constantine of Greece",
+"wager": "$4,600",
+"right": false
+},
+{
+"name": "Larry",
+"response": "Who is the Fai emperor of Japan",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Charles",
+"response": "Who is Abdullah",
+"wager": "$125",
+"right": false
+}
+],
+"comment": "(Alex: [To Larry] We needed the name, following the tragedy in Japan.) (Larry: Don't know it.)",
+"note": "2011 Teachers Tournament final game 2.",
+"game_id": 3644,
+"season": 27,
+"ep": 175
 }
 }
