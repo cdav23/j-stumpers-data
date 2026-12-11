@@ -22854,5 +22854,37 @@
 "game_id": 3718,
 "season": 28,
 "ep": 4
+},
+"3695": {
+"show": 6191,
+"aired": "2011-07-11",
+"category": "18th CENTURY QUOTATIONS",
+"clue": "2 yrs. before his 1794 execution, he said, \"I am no courtier, nor moderator... nor defender of the people: I am myself the people\"",
+"answer": "Maximilien Robespierre",
+"players": [
+{
+"name": "Rachel",
+"response": "Who is is Louis the 16th",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Christopher",
+"response": "Who is Louis XVI",
+"wager": "$6,201",
+"right": false
+},
+{
+"name": "Damian",
+"response": "Who is Louis XVI",
+"wager": "$7,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3695,
+"season": 27,
+"ep": 216
 }
 }
