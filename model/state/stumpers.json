@@ -22374,5 +22374,165 @@
 "game_id": 3819,
 "season": 28,
 "ep": 98
+},
+"3811": {
+"show": 6295,
+"aired": "2012-01-20",
+"category": "ENGLISH LITERATURE",
+"clue": "This title character of an 18th century novel was the son of a man named Kreutznaer, but his name gets Anglicized",
+"answer": "Robinson Crusoe",
+"players": [
+{
+"name": "Lynn",
+"response": "Who is Crown",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Bob",
+"response": "(blank)",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Russell",
+"response": "Who is Crosi",
+"wager": "$11,201",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3811,
+"season": 28,
+"ep": 90
+},
+"3804": {
+"show": 6288,
+"aired": "2012-01-11",
+"category": "FOOD ETYMOLOGY",
+"clue": "Keith Downey developed rapeseed into this cooking product, now a huge cash crop for farmers in Saskatchewan",
+"answer": "canola",
+"players": [
+{
+"name": "Vinayak",
+"response": "What is grapeseed",
+"wager": "$2,601",
+"right": false
+},
+{
+"name": "Katy",
+"response": "What is vegetable oil",
+"wager": "$2,600",
+"right": false
+},
+{
+"name": "Dan",
+"response": "What is cooking oil",
+"wager": "$4,200",
+"right": false
+}
+],
+"comment": "(Alex: [To Katy] We can't accept that.) ... (Alex: [To Dan] No, that's too vague. The product is [*]--[*] oil, for \"Canada\" and \"oil, low acid\"...)",
+"note": "Dan McShane game 4.",
+"game_id": 3804,
+"season": 28,
+"ep": 83
+},
+"3799": {
+"show": 6283,
+"aired": "2012-01-04",
+"category": "1930s NOVELS",
+"clue": "An audio version of this anti-war novel by a once blacklisted author has introductions from Cindy Sheehan & Ron Kovic",
+"answer": "Johnny Got His Gun",
+"players": [
+{
+"name": "Nicholas",
+"response": "What is All Is Quiet on the Western Fron",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Jaldhar",
+"response": "What is All quiet on the Western front front",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Dave",
+"response": "What is All Quiet on the Western Front",
+"wager": "$1,930",
+"right": false
+}
+],
+"comment": "(Alex: The author was blacklisted by the House Un-American Activities Committee because he refused to testify against Communists--fellow Communists at that time.) ... (Alex: Dalton Trumbo's novel was called [*], and it was made into a motion picture also.)",
+"note": "Dave Leach game 5.",
+"game_id": 3799,
+"season": 28,
+"ep": 78
+},
+"3795": {
+"show": 6280,
+"aired": "2011-12-30",
+"category": "ROCK ICONS",
+"clue": "While he's had 12 Top 10 hits on Billboard, including 7 from a 1984 album, he's never had a No. 1 single",
+"answer": "Bruce Springsteen",
+"players": [
+{
+"name": "Tom",
+"response": "Who is Jackson",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Lisa",
+"response": "Who is Prince",
+"wager": "$10",
+"right": false
+},
+{
+"name": "Dave",
+"response": "Who is Prince",
+"wager": "$716",
+"right": false
+}
+],
+"comment": "(Alex: [Revealing Tom's response] No, Michael Jackson is incorrect if that's the one you were referring to.) ... (Alex: Born in the U.S.A. was the album.)",
+"note": "Dave Leach game 2.",
+"game_id": 3795,
+"season": 28,
+"ep": 75
+},
+"3796": {
+"show": 6279,
+"aired": "2011-12-29",
+"category": "CONTEMPORARY AMERICAN WRITERS",
+"clue": "Concluding a 4-book series, his 2004 novel \"Folly and Glory\" features Kit Carson, William Clark & Jim Bowie",
+"answer": "Larry McMurtry",
+"players": [
+{
+"name": "Jason",
+"response": "Who is Grisham",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "Who is McMurty",
+"wager": "$11,198",
+"right": false
+},
+{
+"name": "Dave",
+"response": "Who is Michener",
+"wager": "$3,401",
+"right": false
+}
+],
+"comment": "(Alex: [To Dave] You're going home with $15,599, and Jason Keller is going home with a lot of money, over $213,000. He's gonna be in our Tournament of Champions next time out.)",
+"note": "Jason Keller game 10. Dave Leach game 1.",
+"game_id": 3796,
+"season": 28,
+"ep": 74
 }
 }
