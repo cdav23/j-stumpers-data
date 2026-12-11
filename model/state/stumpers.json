@@ -23590,5 +23590,165 @@
 "game_id": 3553,
 "season": 27,
 "ep": 91
+},
+"3550": {
+"show": 6065,
+"aired": "2011-01-14",
+"category": "THE PRESIDENCY",
+"clue": "From the same state, they're the 2 presidents whose occupations are listed by World Book as \"planter\"",
+"answer": "George Washington & Thomas Jefferson",
+"players": [
+{
+"name": "Anthony",
+"response": "Who are Jefferson & Jackson",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "John",
+"response": "Who are Jefferson and Carter",
+"wager": "$2,501",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who are J. Adams + Jefferson",
+"wager": "$9,001",
+"right": false
+}
+],
+"comment": "(Alex: [Revealing Matt's response] Jefferson is correct, but the other one that probably threw you--most people would think \"surveyor\" for George Washington, but he is listed as farmer also--as planter.)",
+"note": "",
+"game_id": 3550,
+"season": 27,
+"ep": 90
+},
+"3551": {
+"show": 6064,
+"aired": "2011-01-13",
+"category": "LAW",
+"clue": "In 1790 the USA's 1st law governing this protection gave it a term of 14 years; today it can extend well over a century",
+"answer": "copyright",
+"players": [
+{
+"name": "Tom",
+"response": "What are patents",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What is witness protection",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Anthony",
+"response": "What is habeas corpus",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3551,
+"season": 27,
+"ep": 89
+},
+"3549": {
+"show": 6063,
+"aired": "2011-01-12",
+"category": "COMPUTER SCIENCE",
+"clue": "John Tukey coined this compound word in 1958 saying it was as important as \"tubes, transistors, wires, tapes...\"",
+"answer": "software",
+"players": [
+{
+"name": "Elisabeth",
+"response": "What wire fidelity wi-fi",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Tom",
+"response": "(blank)",
+"wager": "$7,400",
+"right": false
+},
+{
+"name": "Sally",
+"response": "What is the motherboard",
+"wager": "$13,601",
+"right": false
+}
+],
+"comment": "(Alex: No. If you're talking about \"tubes, transistors, wires & tapes\" you're talking about hardware, and he said [*] is just as important.)",
+"note": "",
+"game_id": 3549,
+"season": 27,
+"ep": 88
+},
+"3544": {
+"show": 6058,
+"aired": "2011-01-05",
+"category": "COUNTRIES",
+"clue": "By area, it's the world's largest country that's named for a river",
+"answer": "India",
+"players": [
+{
+"name": "Erik",
+"response": "What is Democratic Republic of Congo",
+"wager": "$2,800",
+"right": false
+},
+{
+"name": "Melissa",
+"response": "What is China",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Steve",
+"response": "What is Brazil",
+"wager": "$5,700",
+"right": false
+}
+],
+"comment": "(Alex: The correct response is [*]--the Indus River.)",
+"note": "",
+"game_id": 3544,
+"season": 27,
+"ep": 83
+},
+"3536": {
+"show": 6050,
+"aired": "2010-12-24",
+"category": "AMERICANA",
+"clue": "Finding the spot for this memorial caused its creator to say, \"America will march along that skyline\"",
+"answer": "Mount Rushmore",
+"players": [
+{
+"name": "Marissa",
+"response": "What is the lincoln memorial",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Tom",
+"response": "What is the Lincoln Memorial",
+"wager": "$11,799",
+"right": false
+},
+{
+"name": "Chris",
+"response": "What is the Lincoln Memorial",
+"wager": "$9,001",
+"right": false
+}
+],
+"comment": "",
+"note": "Tom Nissley game 9.",
+"game_id": 3536,
+"season": 27,
+"ep": 75
 }
 }
