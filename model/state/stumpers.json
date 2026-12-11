@@ -22822,5 +22822,37 @@
 "game_id": 3733,
 "season": 28,
 "ep": 16
+},
+"3718": {
+"show": 6209,
+"aired": "2011-09-22",
+"category": "PHILOSOPHY",
+"clue": "Nietzsche wrote, \"Once you said 'God' when you gazed upon distant seas; but now I have taught you to say\" this word",
+"answer": "superman",
+"players": [
+{
+"name": "Anne",
+"response": "What is man",
+"wager": "$6,599",
+"right": false
+},
+{
+"name": "Brian",
+"response": "What is science",
+"wager": "$14,998",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What is man",
+"wager": "$6,601",
+"right": false
+}
+],
+"comment": "",
+"note": "Justin Sausville game 6.",
+"game_id": 3718,
+"season": 28,
+"ep": 4
 }
 }
