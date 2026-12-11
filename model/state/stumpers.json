@@ -23910,5 +23910,133 @@
 "game_id": 3494,
 "season": 27,
 "ep": 37
+},
+"3478": {
+"show": 5996,
+"aired": "2010-10-11",
+"category": "PRISONS",
+"clue": "Nazi Rudolf Hess in 1941 & the notorious Kray twins in 1952 were among the last people briefly held here",
+"answer": "the Tower of London",
+"players": [
+{
+"name": "Dylan",
+"response": "What is Alcatraz",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "Carol",
+"response": "What is Nuremburg",
+"wager": "$5,401",
+"right": false
+},
+{
+"name": "Mike",
+"response": "What is Alcatraz",
+"wager": "$17,300",
+"right": false
+}
+],
+"comment": "(Alex: Hess, of course, took that wild and crazy flight to England at the beginning of World War II, so that should have narrowed it down for you--pick a famous prison in England.) [ERRATUM: Hess flew to Scotland, not England.] ... (Alex: All three of you forgot about maybe the most famous prison in England--[*]. All three of those people were incarcerated there for very short periods of time.)",
+"note": "",
+"game_id": 3478,
+"season": 27,
+"ep": 21
+},
+"3476": {
+"show": 5994,
+"aired": "2010-10-07",
+"category": "MAMMALS",
+"clue": "One type of this aquatic animal gives milk that's 65% fat; pups are weaned in 4 days, the least of any mammal",
+"answer": "the seal",
+"players": [
+{
+"name": "Mike",
+"response": "What are whales",
+"wager": "$700",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What is the manatee",
+"wager": "$10,400",
+"right": false
+},
+{
+"name": "Don",
+"response": "What is a manatee",
+"wager": "$9,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3476,
+"season": 27,
+"ep": 19
+},
+"3474": {
+"show": 5992,
+"aired": "2010-10-05",
+"category": "BROADWAY STARS",
+"clue": "In 1955 she became the first & so far only actress to win a Tony for playing a male role in a musical",
+"answer": "Mary Martin",
+"players": [
+{
+"name": "Kristen",
+"response": "Who is Julie Andrews",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "James",
+"response": "Who is Julie Andrews",
+"wager": "$7,500",
+"right": false
+},
+{
+"name": "Don",
+"response": "Who is Julie Andrews",
+"wager": "$1,001",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3474,
+"season": 27,
+"ep": 17
+},
+"3473": {
+"show": 5991,
+"aired": "2010-10-04",
+"category": "PRIMETIME TV",
+"clue": "Now in season 23, its producer says it's the only show with \"no script, no actors, no host & no re-enactments\"",
+"answer": "COPS",
+"players": [
+{
+"name": "Lois",
+"response": "What is Meet the Press",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is animal planet",
+"wager": "$9,001",
+"right": false
+},
+{
+"name": "Don",
+"response": "What is The House",
+"wager": "$5,501",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3473,
+"season": 27,
+"ep": 16
 }
 }
