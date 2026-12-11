@@ -22758,5 +22758,69 @@
 "game_id": 3758,
 "season": 28,
 "ep": 39
+},
+"3740": {
+"show": 6227,
+"aired": "2011-10-18",
+"category": "FOREIGN-BORN INVENTORS",
+"clue": "His 1922 New York Times obituary mentions that his patent No. 174,465 \"has been called the most valuable patent ever issued\"",
+"answer": "Alexander Graham Bell",
+"players": [
+{
+"name": "Ray",
+"response": "Who is Zales",
+"wager": "$5,998",
+"right": false
+},
+{
+"name": "Lanny",
+"response": "Who was S. Morse",
+"wager": "$5,201",
+"right": false
+},
+{
+"name": "Liz",
+"response": "Who was Edison",
+"wager": "$6,001",
+"right": false
+}
+],
+"comment": "(Ray: I thought maybe something with diamonds.) ... (Alex: Who was [*]? Born in Scotland.) [Johnny Gilbert's \"Prizes for our second- and third-place contestants provided by Aleve\", begun since show #6211, aired 2011-09-26, replaced with \"Second place prizing provided by Aleve\".]",
+"note": "",
+"game_id": 3740,
+"season": 28,
+"ep": 22
+},
+"3733": {
+"show": 6221,
+"aired": "2011-10-10",
+"category": "THE REVOLUTIONARY WAR",
+"clue": "He was executed in 1780 & buried in Tappan, New York; his remains were moved to Westminster Abbey in 1821",
+"answer": "Major John André",
+"players": [
+{
+"name": "Jared",
+"response": "Who is Benedict Arnold",
+"wager": "$1,100",
+"right": false
+},
+{
+"name": "Hannah",
+"response": "Who is Benedict Arnold",
+"wager": "$9,201",
+"right": false
+},
+{
+"name": "Joon",
+"response": "Who is Benedict Arnold",
+"wager": "$7,500",
+"right": false
+}
+],
+"comment": "(Alex: [Revealing Jared's response] Sorry. He negotiated with Benedict, but it was not him.)",
+"note": "Joon Pahk game 6.",
+"game_id": 3733,
+"season": 28,
+"ep": 16
 }
 }
