@@ -21862,5 +21862,165 @@
 "game_id": 3895,
 "season": 28,
 "ep": 171
+},
+"3889": {
+"show": 6370,
+"aired": "2012-05-04",
+"category": "THE AMERICAN REVOLUTION",
+"clue": "In 1777 an opponent wrote of him \"Money is this man's God, and to get enough of it he would sacrifice his country\"",
+"answer": "Benedict Arnold",
+"players": [
+{
+"name": "Rob",
+"response": "Who was Hamilton",
+"wager": "$11,000",
+"right": false
+},
+{
+"name": "Evan",
+"response": "Who is Alexander Hamilton",
+"wager": "$1,200",
+"right": false
+},
+{
+"name": "Gabriela",
+"response": "Who Alexander Hamilton",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: [To Gabriela] That leaves you with $12,600, and what that means is that, for the first time in many, many years, we have a tie in a tournament, and that means we're gonna have to go to a tiebreaker clue, but we are ready for that. The rule is very simple. You have to be the first one to ring in with a correct response. You cannot win by default. Pick up your signaling devices.)",
+"note": "2012 Teen Tournament quarterfinal game 5.",
+"game_id": 3889,
+"season": 28,
+"ep": 165
+},
+"3884": {
+"show": 6365,
+"aired": "2012-04-27",
+"category": "CONSTELLATIONS & MYTH",
+"clue": "In Greek myth he became the prey when he was killed by Scorpius; now they're both in the sky",
+"answer": "Orion",
+"players": [
+{
+"name": "Kevin",
+"response": "Who is Cancer",
+"wager": "$3,501",
+"right": false
+},
+{
+"name": "Marla",
+"response": "Who is Apollo",
+"wager": "$8,501",
+"right": false
+},
+{
+"name": "Jacob",
+"response": "Who is Who was cancer",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Alex: Although he was a great hunter, he became the prey. All right--who are we talking about?)",
+"note": "",
+"game_id": 3884,
+"season": 28,
+"ep": 160
+},
+"3883": {
+"show": 6364,
+"aired": "2012-04-26",
+"category": "INTERNATIONAL ROAD VEHICLE STICKERS",
+"clue": "It's the constitutional kingdom of more than 6 million whose road vehicle sticker is seen here HKJ",
+"answer": "the Hashemite Kingdom of Jordan",
+"players": [
+{
+"name": "Ben",
+"response": "What is Hong Kong",
+"wager": "$399",
+"right": false
+},
+{
+"name": "Lydia",
+"response": "What hong kong",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Jacob",
+"response": "What is Hong Kong",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "(Alex: I suppose there's a great temptation to start thinking about Hong Kong, but then what would you do with the \"J\"?)",
+"note": "",
+"game_id": 3883,
+"season": 28,
+"ep": 159
+},
+"3877": {
+"show": 6360,
+"aired": "2012-04-20",
+"category": "WORLD CURRENCIES",
+"clue": "One of the 4 small U.N. member nations that use the euro as their official currency even though not in the European Union",
+"answer": "(1 of) Andorra, Montenegro, Monaco, or San Marino",
+"players": [
+{
+"name": "Amy",
+"response": "What is the Vatican",
+"wager": "$600",
+"right": false
+},
+{
+"name": "Kerr",
+"response": "What is Lichtenstein",
+"wager": "$11,500",
+"right": false
+},
+{
+"name": "Dan",
+"response": "What is Malta",
+"wager": "$15,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3877,
+"season": 28,
+"ep": 155
+},
+"3874": {
+"show": 6357,
+"aired": "2012-04-17",
+"category": "MUSEUMS",
+"clue": "For 2010 & 2011, it's gotten more visitors than any other single museum in the U.S.",
+"answer": "the National Air & Space Museum",
+"players": [
+{
+"name": "Evan",
+"response": "What is Smithsonian Museum of American History",
+"wager": "$2,189",
+"right": false
+},
+{
+"name": "Mary",
+"response": "What is the Smithsonian",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "Michelle",
+"response": "What is the Metropolitan Museum of Art",
+"wager": "$5,500",
+"right": false
+}
+],
+"comment": "(Alex: About 15 million visitors in those 2 years.) ... (Alex: It's part of the Smithsonian, [*]. We're in the Space Age!)",
+"note": "",
+"game_id": 3874,
+"season": 28,
+"ep": 152
 }
 }
