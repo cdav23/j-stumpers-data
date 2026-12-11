@@ -23046,5 +23046,101 @@
 "game_id": 3644,
 "season": 27,
 "ep": 175
+},
+"3629": {
+"show": 6135,
+"aired": "2011-04-22",
+"category": "BIOGRAPHERS",
+"clue": "As many mourned, this minister wrote in a letter, \"Washington is gone! Millions are gasping to read... about him\"",
+"answer": "Parson Weems",
+"players": [
+{
+"name": "Brian",
+"response": "Who is Cotton Mather",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "Nick",
+"response": "Who is Benjamin Rush",
+"wager": "$8,100",
+"right": false
+},
+{
+"name": "KC",
+"response": "(blank)",
+"wager": "$7,601",
+"right": false
+}
+],
+"comment": "(Alex: A bit of American history to deal with here.) ... (Alex: The correct response is \"Who was [*]?\" Wrote one of the very first biographies of Washington.)",
+"note": "Brian Meacham game 2.",
+"game_id": 3629,
+"season": 27,
+"ep": 160
+},
+"3627": {
+"show": 6133,
+"aired": "2011-04-20",
+"category": "HISTORIC AMERICANS",
+"clue": "Sharing his first name with the man who took this 1850s photo, he's the diplomat & officer seen here",
+"answer": "Matthew Perry",
+"players": [
+{
+"name": "Kirsten",
+"response": "Who is McClellan",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Robin",
+"response": "Who is Matthew ____",
+"wager": "$3,500",
+"right": false
+},
+{
+"name": "Mary",
+"response": "(blank)",
+"wager": "$11,000",
+"right": false
+}
+],
+"comment": "(Alex: First thing you had to think about was who was the most famous photographer in the 1850s and that would help lead you to the correct response here.) ... (Alex: Matthew Brady was the photographer. The man you were looking at was [*].)",
+"note": "",
+"game_id": 3627,
+"season": 27,
+"ep": 158
+},
+"3621": {
+"show": 6128,
+"aired": "2011-04-13",
+"category": "NOBEL PEACE PRIZE WINNERS",
+"clue": "The 2 Middle East prime ministers of the same country who shared the 1994 Nobel Peace Prize with another leader",
+"answer": "Shimon Peres & Yitzhak Rabin",
+"players": [
+{
+"name": "Michelle",
+"response": "Who Netanyahu and",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Sara",
+"response": "Who are Rabin and Shamir",
+"wager": "$6,801",
+"right": false
+},
+{
+"name": "Tim",
+"response": "Who are Begin + Rabin",
+"wager": "$12,001",
+"right": false
+}
+],
+"comment": "(Alex: It's the only time three men have shared the Nobel Peace Prize. Yasir Arafat was one of the winners. The other two were prime ministers of Israel.) ... (Alex: [To Tim] No, Begin won in another year with Anwar Sadat.)",
+"note": "",
+"game_id": 3621,
+"season": 27,
+"ep": 153
 }
 }
