@@ -22534,5 +22534,69 @@
 "game_id": 3796,
 "season": 28,
 "ep": 74
+},
+"3786": {
+"show": 6271,
+"aired": "2011-12-19",
+"category": "FAMOUS BUILDINGS",
+"clue": "Recent evidence suggests that, despite its name, this 1599 building was a 20-sided icosagon",
+"answer": "the Globe Theatre",
+"players": [
+{
+"name": "Derek",
+"response": "What is the Duomo",
+"wager": "$8,200",
+"right": false
+},
+{
+"name": "Kathleen",
+"response": "What is the Parthenon",
+"wager": "$2,700",
+"right": false
+},
+{
+"name": "Jason",
+"response": "What is [one-letter scribble]",
+"wager": "$11,000",
+"right": false
+}
+],
+"comment": "",
+"note": "Jason Keller game 2.",
+"game_id": 3786,
+"season": 28,
+"ep": 66
+},
+"3778": {
+"show": 6264,
+"aired": "2011-12-08",
+"category": "DECLARATION OF INDEPENDENCE SIGNERS",
+"clue": "The only Roman Catholic signer represented this state",
+"answer": "Maryland",
+"players": [
+{
+"name": "Dan",
+"response": "What is Massachusetts",
+"wager": "$830",
+"right": false
+},
+{
+"name": "Tony",
+"response": "What is Pennsylvania",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "William",
+"response": "What is Delaware",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: And as a matter of fact, the state was founded by a Catholic family.) ... (Alex: No, the correct response--\"What is [*]?\" The Calvert family.)",
+"note": "",
+"game_id": 3778,
+"season": 28,
+"ep": 59
 }
 }
