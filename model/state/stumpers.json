@@ -23494,5 +23494,101 @@
 "game_id": 3583,
 "season": 27,
 "ep": 119
+},
+"3565": {
+"show": 6078,
+"aired": "2011-02-02",
+"category": "U.S. PRESIDENTS",
+"clue": "Of the 20 presidents elected to a second term, 2 of the 3 who failed to complete that term",
+"answer": "(2 of) Lincoln, Nixon & McKinley",
+"players": [
+{
+"name": "Mike",
+"response": "Who were Lincoln and Kennedy",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Fred",
+"response": "Who are Nixon +",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Molly",
+"response": "Who are Lincoln and FDR",
+"wager": "$16,000",
+"right": false
+}
+],
+"comment": "(Alex: Two were assassinated, and one was forced from office.) ... [Gasps at Molly's wager] (Alex: My gosh. And, Fred, congratulations. With $3,200, you are the new Jeopardy! champion. Oh, Molly took a big chance on that one, and it did not pay off, so Fred comes back to play again tomorrow.)",
+"note": "IBM Challenge mini-documentary: \"Practice Makes Perfect\"",
+"game_id": 3565,
+"season": 27,
+"ep": 103
+},
+"3554": {
+"show": 6067,
+"aired": "2011-01-18",
+"category": "STATE NAMES",
+"clue": "These are the 2 U.S. states with only one consonant in their names",
+"answer": "Iowa & Ohio",
+"players": [
+{
+"name": "Carrie",
+"response": "(blank)",
+"wager": "$400",
+"right": false
+},
+{
+"name": "Ali!",
+"response": "What are Iowa and",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Anthony",
+"response": "What are Hawaii & Alaska",
+"wager": "$6,101",
+"right": false
+}
+],
+"comment": "(Alex: [Revealing Anthony's response] That was just to be funny.) (Anthony: Unfortunately, not so.) ... (Alex: And you have yet to come up with a correct response for Final Jeopardy!)",
+"note": "",
+"game_id": 3554,
+"season": 27,
+"ep": 92
+},
+"3553": {
+"show": 6066,
+"aired": "2011-01-17",
+"category": "AUTHORS",
+"clue": "This author whose 1st name is also an English word meaning a saying or motto was the 1st president of the Soviet writers' union",
+"answer": "Maxim Gorky",
+"players": [
+{
+"name": "Claudia",
+"response": "Who is Tolsto",
+"wager": "$3,002",
+"right": false
+},
+{
+"name": "Gerard",
+"response": "Who was Pasternak",
+"wager": "$9,799",
+"right": false
+},
+{
+"name": "Anthony",
+"response": "Who is Solzhenetzi",
+"wager": "$3,001",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3553,
+"season": 27,
+"ep": 91
 }
 }
