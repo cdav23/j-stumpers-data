@@ -22118,5 +22118,165 @@
 "game_id": 3857,
 "season": 28,
 "ep": 136
+},
+"3848": {
+"show": 6331,
+"aired": "2012-03-12",
+"category": "PEOPLE OF EUROPE",
+"clue": "These people who ruled large parts of Spain before Celtic & Roman dominance left their name on the land",
+"answer": "the Iberians",
+"players": [
+{
+"name": "Jessamine",
+"response": "Who are the Basques",
+"wager": "$1,799",
+"right": false
+},
+{
+"name": "Reid",
+"response": "Who are the Hibernians",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Richard",
+"response": "Who were Basque",
+"wager": "$10,001",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3848,
+"season": 28,
+"ep": 126
+},
+"3846": {
+"show": 6330,
+"aired": "2012-03-09",
+"category": "MUSICAL INSTRUMENTS",
+"clue": "An entertainer born in 1888 whose original first name was Adolph was one of the best-known players of this instrument",
+"answer": "the harp",
+"players": [
+{
+"name": "Marion",
+"response": "What is the clarinet",
+"wager": "$9,799",
+"right": false
+},
+{
+"name": "Jessamine",
+"response": "What is the cello",
+"wager": "$799",
+"right": false
+},
+{
+"name": "Galen",
+"response": "What is the trumpet",
+"wager": "$6,201",
+"right": false
+}
+],
+"comment": "(Alex: Started as Adolph, went on to Arthur, and then the name under which you know him best and which is closely associated with the instrument he played and the one we're looking for.) ... (Alex: The performer who started off as Adolph wound up as Harpo Marx, so the instrument we're going for is [*].)",
+"note": "",
+"game_id": 3846,
+"season": 28,
+"ep": 125
+},
+"3845": {
+"show": 6328,
+"aired": "2012-03-07",
+"category": "CURRENT AMERICAN COMPANIES",
+"clue": "The name of a Kansas City-based consumer product company, it's also a term goldsmiths use to denote quality",
+"answer": "Hallmark",
+"players": [
+{
+"name": "Stephen",
+"response": "What is Purity",
+"wager": "$4,700",
+"right": false
+},
+{
+"name": "Annie",
+"response": "What is carat",
+"wager": "$5,399",
+"right": false
+},
+{
+"name": "David",
+"response": "What is Fineness",
+"wager": "$7,600",
+"right": false
+}
+],
+"comment": "",
+"note": "David Gard game 4.",
+"game_id": 3845,
+"season": 28,
+"ep": 123
+},
+"3837": {
+"show": 6321,
+"aired": "2012-02-27",
+"category": "U.S. MEMORIALS",
+"clue": "\"No day shall erase you from the memory of time\", from Virgil's \"Aeneid\", is inscribed on a wall at this memorial",
+"answer": "the 9/11 Memorial in New York City",
+"players": [
+{
+"name": "Brooks",
+"response": "What is Vietnam Veterans Memorial",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What is Vietnam Memorial",
+"wager": "$6,401",
+"right": false
+},
+{
+"name": "Patrick",
+"response": "What is the D-Day Memorial",
+"wager": "$6,011",
+"right": false
+}
+],
+"comment": "",
+"note": "2012-A Teachers Tournament final game 1.",
+"game_id": 3837,
+"season": 28,
+"ep": 116
+},
+"3836": {
+"show": 6320,
+"aired": "2012-02-24",
+"category": "LITERARY BIOGRAPHIES",
+"clue": "Quoting a famous line of his, a 2011 biography of this man was titled \"And So It Goes\"",
+"answer": "Kurt Vonnegut, Jr.",
+"players": [
+{
+"name": "Catherine",
+"response": "Who is Mark Twain",
+"wager": "$6,200",
+"right": false
+},
+{
+"name": "Patrick",
+"response": "Who is Wilde",
+"wager": "$6,011",
+"right": false
+},
+{
+"name": "Mary Ann",
+"response": "Who is Walter Cronkite",
+"wager": "$13,750",
+"right": false
+}
+],
+"comment": "(Alex: The correct response--that's one of the lines from Slaughterhouse-Five by [*].) ... (Alex: You're gonna play for $100,000 next week. Hard way to win, but you're the victor. Here are your two opponents. It's gonna be an all-guy affair.) (Justin: Justin Hofstetter, Alta Vista Charter Middle School, Kansas City, Missouri.) (Brooks: Brooks Humphreys, Mercy High School, Omaha, Nebraska.) (Alex: And we start on Monday. Join us then. So long, everybody.)",
+"note": "2012-A Teachers Tournament semifinal game 3.",
+"game_id": 3836,
+"season": 28,
+"ep": 115
 }
 }
