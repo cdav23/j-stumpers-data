@@ -21478,5 +21478,133 @@
 "game_id": 3948,
 "season": 28,
 "ep": 216
+},
+"3930": {
+"show": 6410,
+"aired": "2012-06-29",
+"category": "NOBEL PRIZE WINNERS",
+"clue": "Among the many books he wrote were \"The World Crisis\", \"The Second World War\" & \"Painting As A Pastime\"",
+"answer": "Winston Churchill",
+"players": [
+{
+"name": "Anna-Lise",
+"response": "(blank)",
+"wager": "$3,199",
+"right": false
+},
+{
+"name": "Jia-Rui",
+"response": "Who was Grass",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who is Kissinger",
+"wager": "$3,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3930,
+"season": 28,
+"ep": 205
+},
+"3929": {
+"show": 6409,
+"aired": "2012-06-28",
+"category": "NOVEL TITLES",
+"clue": "The title of this scandalous novel set in 1930s Paris symbolizes \"the disease of civilization\"",
+"answer": "Tropic of Cancer",
+"players": [
+{
+"name": "Anna-Lise",
+"response": "What is The English Patient",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "Lindsay",
+"response": "What is A Moveable Feast",
+"wager": "$3,500",
+"right": false
+},
+{
+"name": "Amy",
+"response": "What is Madame Bovary",
+"wager": "$6,801",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3929,
+"season": 28,
+"ep": 204
+},
+"3923": {
+"show": 6404,
+"aired": "2012-06-21",
+"category": "UNESCO WORLD HERITAGE SITES",
+"clue": "Listed in 1983, this complex finished c. 1650 features inlaid semiprecious stones & Arabic calligraphy",
+"answer": "the Taj Mahal",
+"players": [
+{
+"name": "Margaret",
+"response": "What is the Alhambr",
+"wager": "$2,001",
+"right": false
+},
+{
+"name": "David",
+"response": "What is the Kaaba",
+"wager": "$17,358",
+"right": false
+},
+{
+"name": "Lukas",
+"response": "What is the Haggia Sophia",
+"wager": "$18,000",
+"right": false
+}
+],
+"comment": "",
+"note": "David Menchaca game 6.",
+"game_id": 3923,
+"season": 28,
+"ep": 199
+},
+"3920": {
+"show": 6399,
+"aired": "2012-06-14",
+"category": "U.S. TOP-SELLING ALBUMS",
+"clue": "The bestselling album of all time by a female is a 20 million seller by this woman who started singing at age 8 in Ontario",
+"answer": "Shania Twain",
+"players": [
+{
+"name": "Stu",
+"response": "Who is Celine Dion",
+"wager": "$10,799",
+"right": false
+},
+{
+"name": "David",
+"response": "Who is Celine Dion",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Kathy",
+"response": "Who is Celine Dion",
+"wager": "$16,800",
+"right": false
+}
+],
+"comment": "",
+"note": "David Menchaca game 1.",
+"game_id": 3920,
+"season": 28,
+"ep": 194
 }
 }
