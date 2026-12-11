@@ -23846,5 +23846,69 @@
 "game_id": 3521,
 "season": 27,
 "ep": 60
+},
+"3507": {
+"show": 6023,
+"aired": "2010-11-17",
+"category": "PHRASES",
+"clue": "In ancient Rome it was a post where racers changed direction; since 1836 it's meant a moment change occurs",
+"answer": "turning point",
+"players": [
+{
+"name": "Sid",
+"response": "What is the end of the road",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Sam",
+"response": "What is fin de siecle",
+"wager": "$6,399",
+"right": false
+},
+{
+"name": "Lea",
+"response": "What is a pit stop",
+"wager": "$17,599",
+"right": false
+}
+],
+"comment": "(Alex: [To Lea] Did you risk and lose a lot? All but a dollar, and that makes Sam a finalist with $10,801. Come on over, Sam. Congratulations, young man.) (Sam: Thank you.) (Alex: Here's who you're going up against tomorrow and Friday.) (Erin: Erin McLean--Boston University.) (Hans: Hans von Walter--Southern Adventist University.) (Alex: Two sophomores in the finals. Join us tomorrow when the finals begin. So long, everybody.)",
+"note": "2010-B College Championship semifinal game 3.",
+"game_id": 3507,
+"season": 27,
+"ep": 48
+},
+"3494": {
+"show": 6012,
+"aired": "2010-11-02",
+"category": "CHARACTERS IN NOVELS",
+"clue": "Debuting in a 1960 novel, this character dies following a heart attack on a basketball court in a 1990 book",
+"answer": "Harry \"Rabbit\" Angstrom",
+"players": [
+{
+"name": "Jocelyn",
+"response": "(blank)",
+"wager": "$1,199",
+"right": false
+},
+{
+"name": "Silvio",
+"response": "(blank)",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "Dave",
+"response": "(blank)",
+"wager": "$100",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3494,
+"season": 27,
+"ep": 37
 }
 }
