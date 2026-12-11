@@ -23142,5 +23142,165 @@
 "game_id": 3621,
 "season": 27,
 "ep": 153
+},
+"3618": {
+"show": 6125,
+"aired": "2011-04-08",
+"category": "THE METROPOLITAN MUSEUM OF ART",
+"clue": "64 paintings from the Met's founding purchase are still in its collection; over 1/3 of them are from this current European nation",
+"answer": "the Netherlands",
+"players": [
+{
+"name": "Anselm",
+"response": "What is Italy",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Kimberly",
+"response": "What is Italy",
+"wager": "$10,999",
+"right": false
+},
+{
+"name": "Christopher",
+"response": "What is the answer",
+"wager": "$47",
+"right": false
+}
+],
+"comment": "(Alex: You had to figure out which European country was very important in the early development of New York City.)",
+"note": "Christopher Short game 6.",
+"game_id": 3618,
+"season": 27,
+"ep": 150
+},
+"3617": {
+"show": 6124,
+"aired": "2011-04-07",
+"category": "LITERARY QUOTATIONS",
+"clue": "Pulitzer Prize winner Robert Frost remarked that this is what gets \"lost in translation\"",
+"answer": "poetry",
+"players": [
+{
+"name": "Helen",
+"response": "What is meaning",
+"wager": "$7,798",
+"right": false
+},
+{
+"name": "Mickey",
+"response": "What is Love",
+"wager": "$10,202",
+"right": false
+},
+{
+"name": "Christopher",
+"response": "What is love",
+"wager": "$11,000",
+"right": false
+}
+],
+"comment": "",
+"note": "Christopher Short game 5.",
+"game_id": 3617,
+"season": 27,
+"ep": 149
+},
+"3615": {
+"show": 6122,
+"aired": "2011-04-05",
+"category": "BARTLETT'S FAMILIAR QUOTATIONS",
+"clue": "The latest \"Bartlett's\" lists quotes chronologically; the first quotes come from this country",
+"answer": "Egypt",
+"players": [
+{
+"name": "Cory",
+"response": "What is Afghanistan",
+"wager": "$5,001",
+"right": false
+},
+{
+"name": "Cindy",
+"response": "What is England",
+"wager": "$11,600",
+"right": false
+},
+{
+"name": "Christopher",
+"response": "What is Greece",
+"wager": "$8,401",
+"right": false
+}
+],
+"comment": "",
+"note": "Christopher Short game 3.",
+"game_id": 3615,
+"season": 27,
+"ep": 147
+},
+"3614": {
+"show": 6121,
+"aired": "2011-04-04",
+"category": "WORLD GEOGRAPHY",
+"clue": "These 3 nations each border the world's largest & smallest oceans",
+"answer": "Russia, the United States & Canada",
+"players": [
+{
+"name": "Ko",
+"response": "What are U.S. Canada Mexi India Sri Lanka",
+"wager": "$6,200",
+"right": false
+},
+{
+"name": "Christopher",
+"response": "What are Australia, Papua New Guinea, Borneo",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Tom",
+"response": "What are Australia, Indonesia, and Malaysia",
+"wager": "$10,601",
+"right": false
+}
+],
+"comment": "(Alex: The largest ocean is the Pacific, the smallest is the Arctic.)",
+"note": "Christopher Short game 2.",
+"game_id": 3614,
+"season": 27,
+"ep": 146
+},
+"3610": {
+"show": 6117,
+"aired": "2011-03-29",
+"category": "COASTAL STATES",
+"clue": "With 301 miles, it has the most coastline of current states that were part of the 13 original colonies",
+"answer": "North Carolina",
+"players": [
+{
+"name": "Denise",
+"response": "What is Maine",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "What is New York",
+"wager": "$8,100",
+"right": false
+},
+{
+"name": "Ted",
+"response": "What is New York",
+"wager": "$7,500",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3610,
+"season": 27,
+"ep": 142
 }
 }
