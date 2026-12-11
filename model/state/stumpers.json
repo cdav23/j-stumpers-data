@@ -21606,5 +21606,261 @@
 "game_id": 3920,
 "season": 28,
 "ep": 194
+},
+"3914": {
+"show": 6394,
+"aired": "2012-06-07",
+"category": "THE ARTS",
+"clue": "Formed in 1909, it performed to great acclaim in Paris, London, New York & Monte Carlo, but never in Moscow",
+"answer": "Ballet Russe (Ballet Russe de Monte Carlo)",
+"players": [
+{
+"name": "Chris",
+"response": "What is the Bolshoi Ballet",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Ernest",
+"response": "What is Reds",
+"wager": "$11,999",
+"right": false
+},
+{
+"name": "Sarah",
+"response": "What is the Bolshoi",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3914,
+"season": 28,
+"ep": 189
+},
+"3912": {
+"show": 6393,
+"aired": "2012-06-06",
+"category": "THE PRESIDENCY",
+"clue": "Between January 1, 1841 & December 31, 1850 the U.S. had this many presidents, the most in a 10-year period",
+"answer": "6",
+"players": [
+{
+"name": "Claudia",
+"response": "What is 5",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Regina",
+"response": "What is five",
+"wager": "$7,800",
+"right": false
+},
+{
+"name": "Ernest",
+"response": "What is three four",
+"wager": "$2,001",
+"right": false
+}
+],
+"comment": "(Alex: No, it started with Van Buren and it ended with Fillmore, and in between, you had Harrison, Tyler, Polk, and Zachary Taylor, for a total of [*].)",
+"note": "",
+"game_id": 3912,
+"season": 28,
+"ep": 188
+},
+"3909": {
+"show": 6390,
+"aired": "2012-06-01",
+"category": "WORD ORIGINS",
+"clue": "From the French for \"to set in the woods\", this word refers to a type of attack",
+"answer": "ambush",
+"players": [
+{
+"name": "Claudia",
+"response": "What is ___",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "John",
+"response": "(blank)",
+"wager": "$5,700",
+"right": false
+},
+{
+"name": "D.J.",
+"response": "What is a siege",
+"wager": "$13,201",
+"right": false
+}
+],
+"comment": "",
+"note": "Clip of this game shown in the eleventh Season 1 episode of House of Cards.",
+"game_id": 3909,
+"season": 28,
+"ep": 185
+},
+"3907": {
+"show": 6388,
+"aired": "2012-05-30",
+"category": "PRESIDENTIAL RESTING PLACES",
+"clue": "Only 3 sites have the remains of 2 presidents: 1 at Quincy, Massachusetts, 1 at Arlington & 1 in this state capital",
+"answer": "Richmond, Virginia",
+"players": [
+{
+"name": "Richard",
+"response": "What is Albany",
+"wager": "$2,400",
+"right": false
+},
+{
+"name": "Susan",
+"response": "What is Columbus, OH",
+"wager": "$10,300",
+"right": false
+},
+{
+"name": "Rene",
+"response": "What is Boston",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: No, the correct response is [*], where Monroe and Tyler are buried.)",
+"note": "",
+"game_id": 3907,
+"season": 28,
+"ep": 183
+},
+"3906": {
+"show": 6387,
+"aired": "2012-05-29",
+"category": "CLASSIC MYSTERY NOVELS",
+"clue": "A letter in this mystery says, \"We are going... to Luxor and Assuan by steamer, and perhaps on to Khartoum\"",
+"answer": "Death on the Nile",
+"players": [
+{
+"name": "Joel",
+"response": "What is Murder on the Orient Express",
+"wager": "$3,200",
+"right": false
+},
+{
+"name": "Daphne",
+"response": "What is Murder on the Orient Express",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Richard",
+"response": "What is Murder on the Orient Express",
+"wager": "$1,799",
+"right": false
+}
+],
+"comment": "(Alex: Those three names should take you to the proper locale.) ... (Alex: [After Joel's reveal] Right author, wrong work.) ... (Alex: [After Daphne's reveal] Is that the only one you guys know?) ... (Alex: [After Richard's reveal] No. Luxor, Assuan, and Khartoum are cities in Africa, on the Nile. We are talking about Agatha Christie's [*], Hercule Poirot story.)",
+"note": "Joel Pool game 7.",
+"game_id": 3906,
+"season": 28,
+"ep": 182
+},
+"3898": {
+"show": 6380,
+"aired": "2012-05-18",
+"category": "INVENTORS",
+"clue": "The National Inventors Hall of Fame said his work \"brought the South prosperity\", but he was out of business within 5 years",
+"answer": "Eli Whitney",
+"players": [
+{
+"name": "Kelly O",
+"response": "Who is Carver",
+"wager": "$500",
+"right": false
+},
+{
+"name": "Tom",
+"response": "Who",
+"wager": "$7,400",
+"right": false
+},
+{
+"name": "Anderson",
+"response": "Who invented cot",
+"wager": "$1,201",
+"right": false
+}
+],
+"comment": "(Alex: What was king in the South? That's what you had to figure out.) ... (Anderson: I was more writing, \"Who invented the cotton gin?\" But I--)",
+"note": "2012 Power Players Week game 5. From DAR Constitution Hall in Washington, D.C.",
+"game_id": 3898,
+"season": 28,
+"ep": 175
+},
+"3901": {
+"show": 6379,
+"aired": "2012-05-17",
+"category": "SPORTING EVENTS",
+"clue": "First held in May 1875, it is the oldest continuously held major sporting event in the United States",
+"answer": "the Kentucky Derby",
+"players": [
+{
+"name": "Lewis",
+"response": "What is the U.S. Open",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Clarence",
+"response": "What is baseball",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Chuck",
+"response": "What is the U.S. Open",
+"wager": "$300",
+"right": false
+}
+],
+"comment": "",
+"note": "2012 Power Players Week game 4. From DAR Constitution Hall in Washington, D.C.",
+"game_id": 3901,
+"season": 28,
+"ep": 174
+},
+"3895": {
+"show": 6376,
+"aired": "2012-05-14",
+"category": "AWARDS",
+"clue": "This performer is the only person to win an Emmy, the Mark Twain Prize & the Spingarn Medal",
+"answer": "Bill Cosby",
+"players": [
+{
+"name": "Chris",
+"response": "Who Mary Tyler Moore",
+"wager": "$2,300",
+"right": false
+},
+{
+"name": "Robert",
+"response": "(blank)",
+"wager": "$7,200",
+"right": false
+},
+{
+"name": "Lizzie",
+"response": "Who is Tina Fey",
+"wager": "$9,800",
+"right": false
+}
+],
+"comment": "(Alex: If you remembered that the Spingarn Medal is the NAACP's highest award, that would have helped you.)",
+"note": "2012 Power Players Week game 1. From DAR Constitution Hall in Washington, D.C.",
+"game_id": 3895,
+"season": 28,
+"ep": 171
 }
 }
