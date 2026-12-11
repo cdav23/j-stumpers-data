@@ -22022,5 +22022,101 @@
 "game_id": 3874,
 "season": 28,
 "ep": 152
+},
+"3867": {
+"show": 6351,
+"aired": "2012-04-09",
+"category": "THE HOLLYWOOD WALK OF FAME",
+"clue": "His widow Maria Elena & actor Gary Busey were on hand when his star was dedicated outside Capitol Records in 2011",
+"answer": "Buddy Holly",
+"players": [
+{
+"name": "Doug",
+"response": "Who is Valens",
+"wager": "$3,800",
+"right": false
+},
+{
+"name": "Anne",
+"response": "Who Ice T",
+"wager": "$16,201",
+"right": false
+},
+{
+"name": "Bing",
+"response": "Who was Sinatra",
+"wager": "$16,401",
+"right": false
+}
+],
+"comment": "(Alex: The star was dedicated on September 7th of last year, he would have been 75 years old, and he was portrayed on film by Gary Busey. That's why Gary was there.)",
+"note": "",
+"game_id": 3867,
+"season": 28,
+"ep": 146
+},
+"3863": {
+"show": 6347,
+"aired": "2012-04-03",
+"category": "SYMBOLIC SCULPTURE",
+"clue": "In 2005 a sculpture of an African elephant was installed outside this country's embassy in Washington, D.C.",
+"answer": "Côte d'Ivoire",
+"players": [
+{
+"name": "Joey",
+"response": "What is Kenya",
+"wager": "$2,401",
+"right": false
+},
+{
+"name": "Tamara",
+"response": "What is South Africa",
+"wager": "$6,001",
+"right": false
+},
+{
+"name": "Elisabeth",
+"response": "What is Kenya",
+"wager": "$7,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3863,
+"season": 28,
+"ep": 142
+},
+"3857": {
+"show": 6341,
+"aired": "2012-03-26",
+"category": "ISLANDS",
+"clue": "At 22 square miles, it's the world's smallest island with a population exceeding 1 million, a figure it reached by 1880",
+"answer": "Manhattan",
+"players": [
+{
+"name": "Mithun",
+"response": "What is Indonesia",
+"wager": "$3,999",
+"right": false
+},
+{
+"name": "Dennis",
+"response": "What is Singapore",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Margie",
+"response": "What is Hong Kong",
+"wager": "$6,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3857,
+"season": 28,
+"ep": 136
 }
 }
