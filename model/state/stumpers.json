@@ -21382,5 +21382,101 @@
 "game_id": 3974,
 "season": 29,
 "ep": 4
+},
+"3969": {
+"show": 6434,
+"aired": "2012-08-02",
+"category": "BOOK SERIES",
+"clue": "In the 8th book in a series by L. Frank Baum, this character begins to speak; he simply chose not to before",
+"answer": "Toto",
+"players": [
+{
+"name": "Katie",
+"response": "Who is Aslum Aslum",
+"wager": "$3,500",
+"right": false
+},
+{
+"name": "Larkin",
+"response": "(blank)",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Alex",
+"response": "Who is Sc",
+"wager": "$11,300",
+"right": false
+}
+],
+"comment": "",
+"note": "2012 Kids Week game 4.",
+"game_id": 3969,
+"season": 28,
+"ep": 229
+},
+"3968": {
+"show": 6429,
+"aired": "2012-07-26",
+"category": "OPERA",
+"clue": "The swan boats in Boston's Public Garden were inspired by this opera in which a swan pulls a boat on the Scheldt River",
+"answer": "Lohengrin",
+"players": [
+{
+"name": "Lori",
+"response": "What is Cinderella",
+"wager": "$2,100",
+"right": false
+},
+{
+"name": "Doug",
+"response": "What is The Magic Flute",
+"wager": "$15,000",
+"right": false
+},
+{
+"name": "Leo",
+"response": "What is The Flying Dutchman",
+"wager": "$12,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3968,
+"season": 28,
+"ep": 224
+},
+"3948": {
+"show": 6421,
+"aired": "2012-07-16",
+"category": "INVESTIGATIVE JOURNALISTS",
+"clue": "David Phillips, whose exposé reporting inspired this word made popular by Teddy Roosevelt, was later shot dead",
+"answer": "muckraking",
+"players": [
+{
+"name": "Liza",
+"response": "What is Bully",
+"wager": "$8,400",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is Bully",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Blythe",
+"response": "What is Bully",
+"wager": "$6,001",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3948,
+"season": 28,
+"ep": 216
 }
 }
