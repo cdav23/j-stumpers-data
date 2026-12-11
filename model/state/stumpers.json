@@ -22886,5 +22886,101 @@
 "game_id": 3695,
 "season": 27,
 "ep": 216
+},
+"3684": {
+"show": 6179,
+"aired": "2011-06-23",
+"category": "LITERARY SEQUELS",
+"clue": "The mirror motif in this 1871 sequel includes 2 characters who are enantiomorphs, or mirror-image twins",
+"answer": "Through the Looking-Glass",
+"players": [
+{
+"name": "Dobbs",
+"response": "(blank)",
+"wager": "$3,799",
+"right": false
+},
+{
+"name": "Pat",
+"response": "What is The Picture of Dorian Gray",
+"wager": "$2,001",
+"right": false
+},
+{
+"name": "Jay",
+"response": "What is the Man in the Iron Mask",
+"wager": "$4,400",
+"right": false
+}
+],
+"comment": "",
+"note": "Jay Rhee game 4.",
+"game_id": 3684,
+"season": 27,
+"ep": 204
+},
+"3664": {
+"show": 6170,
+"aired": "2011-06-10",
+"category": "FRANCE",
+"clue": "With about 340,000 people today, it's the most populous French city that came under Italian occupation in World War II",
+"answer": "Nice",
+"players": [
+{
+"name": "Mary Anna",
+"response": "What is Marseilles",
+"wager": "$5,600",
+"right": false
+},
+{
+"name": "Ben",
+"response": "What is Mars Marseille Nice",
+"wager": "$7,490",
+"right": false
+},
+{
+"name": "Amy",
+"response": "What is Marseilles",
+"wager": "$1,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3664,
+"season": 27,
+"ep": 195
+},
+"3663": {
+"show": 6169,
+"aired": "2011-06-09",
+"category": "THE PRESIDENCY",
+"clue": "From 1792 to 1886 this person, not the Speaker of the House, followed the vice president in the line of succession",
+"answer": "the President pro tem (of the Senate)",
+"players": [
+{
+"name": "Tim",
+"response": "Who is the Secretary of State",
+"wager": "$2,401",
+"right": false
+},
+{
+"name": "Makeen",
+"response": "Who is the Secretary of State",
+"wager": "$801",
+"right": false
+},
+{
+"name": "Mary Anna",
+"response": "Who is the Secretary of State",
+"wager": "$5,600",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3663,
+"season": 27,
+"ep": 194
 }
 }
