@@ -23750,5 +23750,101 @@
 "game_id": 3536,
 "season": 27,
 "ep": 75
+},
+"3527": {
+"show": 6041,
+"aired": "2010-12-13",
+"category": "COUNTRIES",
+"clue": "In only 2 cases can you add 2 letters to one country & get another country: Austria/Australia & this pair",
+"answer": "Niger/Nigeria",
+"players": [
+{
+"name": "Keri",
+"response": "(blank)",
+"wager": "$7,200",
+"right": false
+},
+{
+"name": "Sandra",
+"response": "What are Guinea & Gu",
+"wager": "$6,601",
+"right": false
+},
+{
+"name": "Jonathan",
+"response": "What is Bujumbura",
+"wager": "$7,000",
+"right": false
+}
+],
+"comment": "(Jonathan: [After Alex gives the correct response] Duh!) [Laughter] [ERRATUM: On 2010-12-16 Jeopardy! acknowledged this clue's flaw with the following posted to the official Jeopardy! Message Board: \"[I]t has since come to our attention that we failed to anticipate another response that would have been acceptable, namely 'What are Mali and Malawi?' Fortunately our error did not affect the outcome of the game.\"]",
+"note": "",
+"game_id": 3527,
+"season": 27,
+"ep": 66
+},
+"3526": {
+"show": 6040,
+"aired": "2010-12-10",
+"category": "MOVIES & LANGUAGE",
+"clue": "A 2010 article from Slate called this language created by Paul Frommer \"the new Klingon\"",
+"answer": "Na'vi",
+"players": [
+{
+"name": "Liz",
+"response": "What is the language from Avatar",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Eugene",
+"response": "What is Muggle",
+"wager": "$9,901",
+"right": false
+},
+{
+"name": "Sandra",
+"response": "What is Avatar",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Alex: You had to remember what was one of the biggest movies of the past year or so.) ... (Alex: [To Liz] You're right, but you're incorrect because we needed what the language was.) ... (Alex: The movie was called Avatar; the language was [*].)",
+"note": "",
+"game_id": 3526,
+"season": 27,
+"ep": 65
+},
+"3521": {
+"show": 6035,
+"aired": "2010-12-03",
+"category": "THE CABINET",
+"clue": "These 2 Cabinet departments both depict 19th century plows on their official seals",
+"answer": "Agriculture & Labor",
+"players": [
+{
+"name": "Ariel",
+"response": "What are Agriculture and Interi",
+"wager": "$7,550",
+"right": false
+},
+{
+"name": "Andy",
+"response": "What are Agriculture and Interior",
+"wager": "$7,699",
+"right": false
+},
+{
+"name": "Josh",
+"response": "What are Agriculture and the interior",
+"wager": "$6,700",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3521,
+"season": 27,
+"ep": 60
 }
 }
