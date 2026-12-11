@@ -23302,5 +23302,197 @@
 "game_id": 3610,
 "season": 27,
 "ep": 142
+},
+"3596": {
+"show": 6105,
+"aired": "2011-03-11",
+"category": "EUROPEAN CAPITALS",
+"clue": "Although capital of its country, it is not the capital of the province in which it's located, nor is it the seat of government",
+"answer": "Amsterdam",
+"players": [
+{
+"name": "Mary",
+"response": "What is Berlin",
+"wager": "$1,500",
+"right": false
+},
+{
+"name": "Katie",
+"response": "What",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Tim",
+"response": "What is The Hague",
+"wager": "$10,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Tim] No, The Hague is the seat of government in the Netherlands. We were going for the capital of [*].)",
+"note": "",
+"game_id": 3596,
+"season": 27,
+"ep": 130
+},
+"3593": {
+"show": 6103,
+"aired": "2011-03-09",
+"category": "BRITISH ROYALTY",
+"clue": "After the death in combat of the previous king, he became the last one to win the crown while on the battlefield",
+"answer": "Henry VII",
+"players": [
+{
+"name": "Harley",
+"response": "Who is Henry VI",
+"wager": "$2,201",
+"right": false
+},
+{
+"name": "Mike",
+"response": "Who was Henry V",
+"wager": "$5,601",
+"right": false
+},
+{
+"name": "Quinn",
+"response": "Who is Henry V",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Alex: The battle was at Bosworth Field.)",
+"note": "",
+"game_id": 3593,
+"season": 27,
+"ep": 128
+},
+"3591": {
+"show": 6102,
+"aired": "2011-03-08",
+"category": "AMERICAN LITERATURE",
+"clue": "\"The Scarlet Letter\" says, \"to forbid the culprit to hide his face... was the essence of\" this 7-letter punishment",
+"answer": "the pillory",
+"players": [
+{
+"name": "Joe",
+"response": "What is Shameness",
+"wager": "$5,199",
+"right": false
+},
+{
+"name": "Mike",
+"response": "What is adultery",
+"wager": "$2,801",
+"right": false
+},
+{
+"name": "Meg",
+"response": "What is shaming",
+"wager": "$6,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3591,
+"season": 27,
+"ep": 127
+},
+"3589": {
+"show": 6100,
+"aired": "2011-03-04",
+"category": "SCIENTIFIC DISCOVERIES",
+"clue": "In 1919, barely 20 years after its discovery, it was the world's most expensive substance at $3 million an ounce",
+"answer": "radium",
+"players": [
+{
+"name": "Carl",
+"response": "What is Platinum",
+"wager": "$2,100",
+"right": false
+},
+{
+"name": "Sara",
+"response": "What is gun powder dynamite",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What is plutonium",
+"wager": "$10,001",
+"right": false
+}
+],
+"comment": "(Alex: Discovered around the turn of the century and valued as an anticancer agent.)",
+"note": "",
+"game_id": 3589,
+"season": 27,
+"ep": 125
+},
+"3590": {
+"show": 6099,
+"aired": "2011-03-03",
+"category": "BIOGRAPHIES",
+"clue": "Michael Foldy examined \"The Trials of\" this author: \"Deviance, Morality, and Late-Victorian Society\"",
+"answer": "Oscar Wilde",
+"players": [
+{
+"name": "Cecilia",
+"response": "Who is Dickens",
+"wager": "$1,600",
+"right": false
+},
+{
+"name": "Kate",
+"response": "Who is Chatterly",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Carl",
+"response": "Who is Scopes",
+"wager": "$5,601",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3590,
+"season": 27,
+"ep": 124
+},
+"3583": {
+"show": 6094,
+"aired": "2011-02-24",
+"category": "THE 7 WONDERS OF THE ANCIENT WORLD",
+"clue": "The smallest Ancient Wonder, it was the only one ever moved, having been transported to Constantinople around 391 A.D.",
+"answer": "the Statue of Zeus at Olympia",
+"players": [
+{
+"name": "Idrees",
+"response": "What is the Colossus of Rhodes",
+"wager": "$6,600",
+"right": false
+},
+{
+"name": "Brandon",
+"response": "What is the Colossus of Rhodes",
+"wager": "$21,200",
+"right": false
+},
+{
+"name": "Raya",
+"response": "What is the Colossus of Rhodes",
+"wager": "$19,940",
+"right": false
+}
+],
+"comment": "",
+"note": "2011 Teen Tournament semifinal game 1.",
+"game_id": 3583,
+"season": 27,
+"ep": 119
 }
 }
