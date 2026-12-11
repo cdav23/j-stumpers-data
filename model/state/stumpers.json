@@ -22278,5 +22278,101 @@
 "game_id": 3836,
 "season": 28,
 "ep": 115
+},
+"3831": {
+"show": 6314,
+"aired": "2012-02-16",
+"category": "PEOPLE IN HISTORY",
+"clue": "The name of this assassin is Latin for heavy, dull, insensitive, oafish",
+"answer": "Brutus",
+"players": [
+{
+"name": "Jessica",
+"response": "Who is Pesado",
+"wager": "$1,977",
+"right": false
+},
+{
+"name": "Steven",
+"response": "Who is John Wilkes Booth",
+"wager": "$4,300",
+"right": false
+},
+{
+"name": "Brooks",
+"response": "Who is Oswalt",
+"wager": "$500",
+"right": false
+}
+],
+"comment": "",
+"note": "2012-A Teachers Tournament quarterfinal game 2.",
+"game_id": 3831,
+"season": 28,
+"ep": 109
+},
+"3826": {
+"show": 6310,
+"aired": "2012-02-10",
+"category": "ANCIENT QUOTATIONS",
+"clue": "When Byzantine Emperor Justinian completed Hagia Sophia, he declared, this king, \"I have surpassed thee\"",
+"answer": "King Solomon",
+"players": [
+{
+"name": "Connie",
+"response": "Who is Constantine",
+"wager": "$8,798",
+"right": false
+},
+{
+"name": "Zack",
+"response": "Who is Midas",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Matt",
+"response": "Who is Ozymandias",
+"wager": "$10,401",
+"right": false
+}
+],
+"comment": "[ZergCam]",
+"note": "2012 College Championship semifinal game 3.",
+"game_id": 3826,
+"season": 28,
+"ep": 105
+},
+"3819": {
+"show": 6303,
+"aired": "2012-02-01",
+"category": "WORD ORIGINS",
+"clue": "From the Arabic for \"storehouse\", in 1731 it was first used to refer to a monthly storehouse of information",
+"answer": "magazine",
+"players": [
+{
+"name": "Carrie",
+"response": "What is an almanac",
+"wager": "$4,799",
+"right": false
+},
+{
+"name": "Charlie",
+"response": "What is an almanac",
+"wager": "$10,799",
+"right": false
+},
+{
+"name": "Weston",
+"response": "What is a Library",
+"wager": "$600",
+"right": false
+}
+],
+"comment": "",
+"note": "2012 College Championship quarterfinal game 1.",
+"game_id": 3819,
+"season": 28,
+"ep": 98
 }
 }
