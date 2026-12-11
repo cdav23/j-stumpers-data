@@ -22598,5 +22598,165 @@
 "game_id": 3778,
 "season": 28,
 "ep": 59
+},
+"3765": {
+"show": 6252,
+"aired": "2011-11-22",
+"category": "U.S. MONEY MATH",
+"clue": "Adding up the denominations of circulating bills with U.S. presidents on the front gives you this total",
+"answer": "$78",
+"players": [
+{
+"name": "Peter",
+"response": "What is $76",
+"wager": "$14,000",
+"right": false
+},
+{
+"name": "Abby",
+"response": "What is 76 [on next line] 5+1+20=26+50=76",
+"wager": "$13,199",
+"right": false
+},
+{
+"name": "Francis",
+"response": "What is $76",
+"wager": "$8,401",
+"right": false
+}
+],
+"comment": "(Alex: All three of you forgot the all-important--and I love the bill--the Thomas Jefferson $2 bill. The correct response is [*].)",
+"note": "",
+"game_id": 3765,
+"season": 28,
+"ep": 47
+},
+"3761": {
+"show": 6248,
+"aired": "2011-11-16",
+"category": "INTERNATIONAL BUSINESS",
+"clue": "Still in existence, it began in 1688 in a British coffee shop popular with maritime folk; it soon got involved in their business",
+"answer": "Lloyd's of London",
+"players": [
+{
+"name": "Ellen",
+"response": "What is Tetley Tea",
+"wager": "$600",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is the Mermaid Tavern",
+"wager": "$13,199",
+"right": false
+},
+{
+"name": "Will",
+"response": "What is Twinings",
+"wager": "$9,201",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3761,
+"season": 28,
+"ep": 43
+},
+"3760": {
+"show": 6247,
+"aired": "2011-11-15",
+"category": "19th CENTURY POETRY",
+"clue": "He wrote, \"He looked upon the garish day With such a wistful eye; The man had killed the thing he loved, & so he had to die\"",
+"answer": "Oscar Wilde",
+"players": [
+{
+"name": "Buddy",
+"response": "Who is Shelley",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Tom",
+"response": "Who is Coleridge",
+"wager": "$14,600",
+"right": false
+},
+{
+"name": "Roger",
+"response": "Who is P. Shelley",
+"wager": "$14,400",
+"right": false
+}
+],
+"comment": "(Alex: \"Each man kills the thing he loves\".) ... (Alex: [To Roger] Let's go through the formalities. What did you write down as your response?... No, it was [*], The Ballad of Reading Gaol.) (Tom: Oh.) (Alex: So what did it cost you today? $14,400. That leaves you with $1,200 and a two-day total of $51,200, which is enough. That makes you a quarter-million dollar winner. Congratulations, Roger Craig!) [Roger pumps his fist in the air.] (Roger: Yes, thank you.) (Alex: Way to go.) (Roger: Thank you.) (Alex: You were just fantastic, fantastic. We've got to go. We'll see you with regular Jeopardy! tomorrow. So long, everybody.)",
+"note": "2011 Tournament of Champions final game 2.",
+"game_id": 3760,
+"season": 28,
+"ep": 42
+},
+"3757": {
+"show": 6245,
+"aired": "2011-11-11",
+"category": "BUSINESS",
+"clue": "A 2005 sale of 14,159,265 shares prompted the headline \"Google offers shares, seeks global piece of\" this",
+"answer": "pi",
+"players": [
+{
+"name": "Joon",
+"response": "What is Apple pie",
+"wager": "$138",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What is Toronto search",
+"wager": "$12,345",
+"right": false
+},
+{
+"name": "Roger",
+"response": "What is Yahoo",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: To succeed on this Final, you have to think back to your math classes in high school.) ... (Alex: I said you had to think back to math... [*] is 3.14159265, and that has to do with the number of shares.) ... (Alex: Enjoy the weekend, because you come back on Monday to play against these two guys...) (Tom: Tom Nissley, Seattle, Washington.) (Buddy: Buddy Wright, Fort Worth, Texas.) (Alex: It's gonna be a great final for one quarter of $1 million.)",
+"note": "2011 Tournament of Champions semifinal game 3.",
+"game_id": 3757,
+"season": 28,
+"ep": 40
+},
+"3758": {
+"show": 6244,
+"aired": "2011-11-10",
+"category": "HOLLYWOOD HISTORY",
+"clue": "They were the first 2 sisters ever nominated for the same acting Oscar in the same year",
+"answer": "Joan Fontaine & Olivia de Havilland",
+"players": [
+{
+"name": "Kara",
+"response": "Who are [scribble] Anna + Miriam Spak",
+"wager": "$5,188",
+"right": false
+},
+{
+"name": "Jay",
+"response": "Who are Vanessa and Lynn Redgrave",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Buddy",
+"response": "Who are Eva + Zsa Zsa",
+"wager": "$2,001",
+"right": false
+}
+],
+"comment": "(Alex: [To Kara] Your sisters?) (Kara: My nieces.) (Alex: Your nieces?) ... [Laughter after Buddy's reveal] (Alex: No, [*] and [**]. You had to go way back to 1942.)",
+"note": "2011 Tournament of Champions semifinal game 2.",
+"game_id": 3758,
+"season": 28,
+"ep": 39
 }
 }
