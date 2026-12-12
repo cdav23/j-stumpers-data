@@ -25542,5 +25542,69 @@
 "game_id": 3033,
 "season": 25,
 "ep": 192
+},
+"3028": {
+"show": 5704,
+"aired": "2009-05-28",
+"category": "WORD ORIGINS",
+"clue": "This word for a distinguishing mark of office or honor comes from the Latin for \"badge\"",
+"answer": "insignia",
+"players": [
+{
+"name": "Anna",
+"response": "What is emblem",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Theresa",
+"response": "(blank)",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What is laurel",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Alex: The Latin for badge is insignis.)",
+"note": "Justin Bernbach game 6.",
+"game_id": 3028,
+"season": 25,
+"ep": 189
+},
+"3021": {
+"show": 5702,
+"aired": "2009-05-26",
+"category": "BRITISH LEGENDARY POETRY",
+"clue": "The first edition of this collection of poems did not include \"The Last Tournament\"; it was added in the 1870s",
+"answer": "Idylls of the King",
+"players": [
+{
+"name": "Chris",
+"response": "What is Canterbury Tales",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Stacie",
+"response": "(blank)",
+"wager": "$8,201",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What are The Canterbury Tales",
+"wager": "$8,201",
+"right": false
+}
+],
+"comment": "(Alex: Alfred, Lord Tennyson's [*]. Why didn't you write that down, Justin? You had a choice. You picked--) (Justin: I needed your clue, Alex.) (Alex: It was what?) (Justin: I needed your clue afterwards.) (Alex: Oh, you needed my extra clue at the end.) (Justin: Yes.)",
+"note": "Justin Bernbach game 4.",
+"game_id": 3021,
+"season": 25,
+"ep": 187
 }
 }
