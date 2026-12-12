@@ -24230,5 +24230,133 @@
 "game_id": 3422,
 "season": 26,
 "ep": 205
+},
+"3405": {
+"show": 5934,
+"aired": "2010-06-03",
+"category": "FILM HISTORY",
+"clue": "Written by Thomas Dixon, 1916's film \"The Fall of a Nation\" is considered the first of these ever made",
+"answer": "a sequel",
+"players": [
+{
+"name": "Greg",
+"response": "What is a documentary",
+"wager": "$1,313",
+"right": false
+},
+{
+"name": "Susan",
+"response": "What is an epic",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Jeff",
+"response": "What Feature Film",
+"wager": "$3,500",
+"right": false
+}
+],
+"comment": "(Alex: No. it was the first [*]. The Clansman was made into The Birth of a Nation. This was The Fall of a Nation.)",
+"note": "",
+"game_id": 3405,
+"season": 26,
+"ep": 189
+},
+"3395": {
+"show": 5924,
+"aired": "2010-05-20",
+"category": "AFRICAN CAPITALS",
+"clue": "This West Central African capital grew out of a settlement that France established for freed slaves in 1849",
+"answer": "Libreville",
+"players": [
+{
+"name": "Jason",
+"response": "What is Dah Dahomey",
+"wager": "$9,200",
+"right": false
+},
+{
+"name": "Stefan",
+"response": "What is Monrovia",
+"wager": "$3,600",
+"right": false
+},
+{
+"name": "Vijay",
+"response": "What is Freetown",
+"wager": "$5,400",
+"right": false
+}
+],
+"comment": "(Alex: [*] is the capital of Gabon.)",
+"note": "2010 Tournament of Champions final game 1.",
+"game_id": 3395,
+"season": 26,
+"ep": 179
+},
+"3394": {
+"show": 5923,
+"aired": "2010-05-19",
+"category": "OPERA",
+"clue": "The aria \"Pour mon ame\" by Donizetti includes 9 of these; a few tenors have earned the nickname \"King of\" them",
+"answer": "high Cs",
+"players": [
+{
+"name": "Andy",
+"response": "What [is scribbled out] are solos",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Justin",
+"response": "What are trills [a poorly-made question mark scribbled out]",
+"wager": "$7,100",
+"right": false
+},
+{
+"name": "Vijay",
+"response": "What are falsettos",
+"wager": "$3,201",
+"right": false
+}
+],
+"comment": "(Alex: If you are an operatic tenor, you have to be able to hit this note.) ... (Alex: Perhaps the most famous tenor in recent years was Luciano Pavarotti.) ... (Alex: Well, now, Vijay Balse, you are a finalist. Come on over here. You're gonna get to play for a quarter-million dollars--) (Vijay: Thank you.) (Alex: --against these two.) (Stefan: Stefan Goodreau--Los Angeles, California.) (Jason: Jason Zollinger--South Dayton, New York.)",
+"note": "2010 Tournament of Champions semifinal game 3.",
+"game_id": 3394,
+"season": 26,
+"ep": 178
+},
+"3388": {
+"show": 5917,
+"aired": "2010-05-11",
+"category": "WORDS IN THE BIBLE",
+"clue": "In Genesis 2:24 these 2 words are what a man shall do to his parents & then to his wife; add a letter to 1 to get the other",
+"answer": "leave & cleave",
+"players": [
+{
+"name": "Stephen",
+"response": "What is love and lover",
+"wager": "$16,350",
+"right": false
+},
+{
+"name": "Nick",
+"response": "What are honor &",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Terry",
+"response": "What is be good",
+"wager": "$250",
+"right": false
+}
+],
+"comment": "[Nick's response was revealed first.]",
+"note": "2010 Tournament of Champions quarterfinal game 2.",
+"game_id": 3388,
+"season": 26,
+"ep": 172
 }
 }
