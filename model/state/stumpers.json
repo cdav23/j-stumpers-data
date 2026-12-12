@@ -26278,5 +26278,69 @@
 "game_id": 2689,
 "season": 25,
 "ep": 12
+},
+"2685": {
+"show": 5525,
+"aired": "2008-09-19",
+"category": "NBA LOGOS",
+"clue": "The logo of this NBA team has a rowel on it",
+"answer": "the San Antonio Spurs",
+"players": [
+{
+"name": "Robert",
+"response": "Who are the Hornets",
+"wager": "$796",
+"right": false
+},
+{
+"name": "Cassie",
+"response": "Who is the Knicks",
+"wager": "$4,101",
+"right": false
+},
+{
+"name": "David",
+"response": "Who are the Cavaliers",
+"wager": "$2,501",
+"right": false
+}
+],
+"comment": "(Alex: In the expansion of this country westward, rowels were very important, very necessary.) ... (Alex: Obviously, no one knew what a rowel is. A rowel is that little round plate with spikes on it, and you also know it as spurs. So [*] is the NBA team.)",
+"note": "2008 Kids Week Reunion game 5.",
+"game_id": 2685,
+"season": 25,
+"ep": 10
+},
+"2674": {
+"show": 5518,
+"aired": "2008-09-10",
+"category": "BRAND NAMES",
+"clue": "To feature its \"Strong enough to stand on\" product, in 1965 Shwayder Bros., Inc. changed its name to this",
+"answer": "Samsonite luggage",
+"players": [
+{
+"name": "Karen",
+"response": "What is Armstrong",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Greg",
+"response": "What is Arm + Hammer",
+"wager": "$11,200",
+"right": false
+},
+{
+"name": "Laura",
+"response": "What is Brawny",
+"wager": "$1,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 2674,
+"season": 25,
+"ep": 3
 }
 }
