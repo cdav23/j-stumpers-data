@@ -25670,5 +25670,37 @@
 "game_id": 2975,
 "season": 25,
 "ep": 151
+},
+"2961": {
+"show": 5653,
+"aired": "2009-03-18",
+"category": "ELVIS PRESLEY",
+"clue": "Though Elvis was known as the King of Rock & Roll, the only 3 Grammy Awards he ever won were in this Grammy genre",
+"answer": "gospel music",
+"players": [
+{
+"name": "Donna",
+"response": "What is country music",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is country",
+"wager": "$200",
+"right": false
+},
+{
+"name": "Dan",
+"response": "What is Country",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "",
+"note": "2009 Tournament of Champions semifinal game 1. From Las Vegas.",
+"game_id": 2961,
+"season": 25,
+"ep": 138
 }
 }
