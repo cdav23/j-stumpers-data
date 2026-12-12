@@ -24998,5 +24998,37 @@
 "game_id": 3227,
 "season": 26,
 "ep": 53
+},
+"3197": {
+"show": 5780,
+"aired": "2009-10-30",
+"category": "PRESIDENTIAL NAMES",
+"clue": "He's the only president whose first & last names contain the same pair of double letters",
+"answer": "Millard Fillmore",
+"players": [
+{
+"name": "Christine",
+"response": "(blank)",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Roopa",
+"response": "Who is Coolidge",
+"wager": "$8,008",
+"right": false
+},
+{
+"name": "Chris",
+"response": "Who was William H",
+"wager": "$8,001",
+"right": false
+}
+],
+"comment": "(Chris: I didn't get--I didn't finish it. It was gonna be William Henry Harrison.)",
+"note": "Christine Valada game 5.",
+"game_id": 3197,
+"season": 26,
+"ep": 35
 }
 }
