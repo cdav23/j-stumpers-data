@@ -24102,5 +24102,69 @@
 "game_id": 3461,
 "season": 27,
 "ep": 4
+},
+"3449": {
+"show": 5973,
+"aired": "2010-07-28",
+"category": "RELIGION",
+"clue": "An aid to the faithful since the 13th century, one standard version has parts arranged in groups of 1, 3 or 10",
+"answer": "the rosary",
+"players": [
+{
+"name": "Alyssa",
+"response": "(blank)",
+"wager": "$1,400",
+"right": false
+},
+{
+"name": "Jen",
+"response": "What is the Book of Common Prayer",
+"wager": "$4,700",
+"right": false
+},
+{
+"name": "Nora",
+"response": "What is a prayer book",
+"wager": "$13,001",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3449,
+"season": 26,
+"ep": 228
+},
+"3433": {
+"show": 5960,
+"aired": "2010-07-09",
+"category": "BOOKS FOR KIDS",
+"clue": "In Wonderland, Alice comes upon a mad tea-party attended by the Hatter, March Hare, & this creature, who's asleep",
+"answer": "the dormouse",
+"players": [
+{
+"name": "Vivian",
+"response": "(blank)",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Sita",
+"response": "What is the Wombat",
+"wager": "$18,999",
+"right": false
+},
+{
+"name": "Jack",
+"response": "What is the turtle",
+"wager": "$16,601",
+"right": false
+}
+],
+"comment": "(Alex: I suppose it would've helped if you had seen the movie starring Johnny Depp.) ... (Alex: [Revealing Sita's response] It looks like \"wombut\", like you were having fun.)",
+"note": "2010 Kids Week game 5.",
+"game_id": 3433,
+"season": 26,
+"ep": 215
 }
 }
