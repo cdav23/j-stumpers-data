@@ -25702,5 +25702,133 @@
 "game_id": 2961,
 "season": 25,
 "ep": 138
+},
+"2937": {
+"show": 5639,
+"aired": "2009-02-26",
+"category": "18th CENTURY SCIENTISTS",
+"clue": "This N. European said his gravestone should be inscribed Princeps botanicorum, \"prince of botanists\"",
+"answer": "Carolus Linnaeus",
+"players": [
+{
+"name": "Dawn",
+"response": "Who was Mendel",
+"wager": "$3,199",
+"right": false
+},
+{
+"name": "Bruce",
+"response": "Who is Mendel",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "Leland G.",
+"response": "Who is Mendel",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 2937,
+"season": 25,
+"ep": 124
+},
+"2932": {
+"show": 5635,
+"aired": "2009-02-20",
+"category": "ANCIENT WORKS",
+"clue": "Astronomers used clues in the text of this epic to figure out the date of its archery contest: April 16, 1178 B.C.",
+"answer": "The Odyssey",
+"players": [
+{
+"name": "Jessie",
+"response": "What is the Iliad",
+"wager": "$11,200",
+"right": false
+},
+{
+"name": "Gavin",
+"response": "What is the Epic of Gilgamesh",
+"wager": "$13,801",
+"right": false
+},
+{
+"name": "Jeanie",
+"response": "What is the Iliad",
+"wager": "$9,000",
+"right": false
+}
+],
+"comment": "(Alex: What important event occurred around 1100 B.C.?) ... (Alex: [Revealing Jeanie's response] You and Jessie were very close, but it was the archery contest featuring Odysseus, and that occurred later in [*] after he came home. Remember the archery contest to see who would get to wed Penelope, his wife?)",
+"note": "",
+"game_id": 2932,
+"season": 25,
+"ep": 120
+},
+"2916": {
+"show": 5629,
+"aired": "2009-02-12",
+"category": "INTERNATIONAL RELATIONS",
+"clue": "The Air Force's C-130 \"Hurricane Hunters\" are the only U.S. military aircraft allowed to enter this country's airspace",
+"answer": "Cuba",
+"players": [
+{
+"name": "Kelley",
+"response": "What is North Korea",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Deepak",
+"response": "What is China",
+"wager": "$1,000",
+"right": false
+},
+{
+"name": "Mark",
+"response": "What is Iran",
+"wager": "$6,201",
+"right": false
+}
+],
+"comment": "(Alex: Where do most hurricanes occur and which country doesn't have the best relations with the United States?) ... (Alex: [Revealing Mark's response] No, most of the hurricanes occur in the Caribbean and in the Atlantic, and [*] will allow our hurricane hunters to overfly their country.)",
+"note": "",
+"game_id": 2916,
+"season": 25,
+"ep": 114
+},
+"2908": {
+"show": 5626,
+"aired": "2009-02-09",
+"category": "HOLIDAYS",
+"clue": "Some believe a Roman celebration of the coming of spring, including fertility rites, led to the holiday we observe on this date",
+"answer": "February 14",
+"players": [
+{
+"name": "Ken",
+"response": "What is Valentine's Day",
+"wager": "$1,801",
+"right": false
+},
+{
+"name": "Devin",
+"response": "What is May 1",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Julia",
+"response": "What is May 1",
+"wager": "$4,901",
+"right": false
+}
+],
+"comment": "(Alex: [Revealing Ken's response] You got the right holiday, but we needed the date.)",
+"note": "",
+"game_id": 2908,
+"season": 25,
+"ep": 111
 }
 }
