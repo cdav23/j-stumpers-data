@@ -24358,5 +24358,165 @@
 "game_id": 3388,
 "season": 26,
 "ep": 172
+},
+"3375": {
+"show": 5906,
+"aired": "2010-04-26",
+"category": "U.S. PRESIDENTS",
+"clue": "He's the only president sworn in on a Catholic missal; it wasn't his",
+"answer": "Lyndon Baines Johnson",
+"players": [
+{
+"name": "Gabe",
+"response": "Who is J. F. Kennedy",
+"wager": "$7,400",
+"right": false
+},
+{
+"name": "Kathy",
+"response": "Who is JFK",
+"wager": "$6,801",
+"right": false
+},
+{
+"name": "Randall",
+"response": "Who John F. Kennedy",
+"wager": "$5,201",
+"right": false
+}
+],
+"comment": "(Alex: It was that famous scene onboard Air Force One after the assassination of President Kennedy, when [*] took the oath of office on a missal that they found on the plane. It was not his missal.)",
+"note": "",
+"game_id": 3375,
+"season": 26,
+"ep": 161
+},
+"3371": {
+"show": 5904,
+"aired": "2010-04-22",
+"category": "TELECOMMUNICATIONS TERMINOLOGY",
+"clue": "In 1992 New York got the first one: 917",
+"answer": "an overlay area code",
+"players": [
+{
+"name": "Chris",
+"response": "What is area code",
+"wager": "$9,999",
+"right": false
+},
+{
+"name": "Hilary",
+"response": "What is an area code",
+"wager": "$8,001",
+"right": false
+},
+{
+"name": "Phil",
+"response": "What is a fax code",
+"wager": "$3,999",
+"right": false
+}
+],
+"comment": "(Alex: Area codes go back a long, long way. But did you come up with the correct response here?)",
+"note": "",
+"game_id": 3371,
+"season": 26,
+"ep": 159
+},
+"3370": {
+"show": 5903,
+"aired": "2010-04-21",
+"category": "SAINTHOOD",
+"clue": "In 2009 this man who died on Molokai in 1889 became Hawaii's first saint",
+"answer": "Father Damien",
+"players": [
+{
+"name": "Patsy",
+"response": "Who is Father Serra",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Amy",
+"response": "(blank)",
+"wager": "$500",
+"right": false
+},
+{
+"name": "Phil",
+"response": "Who is St Benjamin",
+"wager": "$800",
+"right": false
+}
+],
+"comment": "(Alex: [*] and the lepers of Hawaii.)",
+"note": "",
+"game_id": 3370,
+"season": 26,
+"ep": 158
+},
+"3366": {
+"show": 5899,
+"aired": "2010-04-15",
+"category": "BEATLES SONGS",
+"clue": "The title of this Beatles song is a Yoruba phrase that means \"life goes on\"",
+"answer": "\"Ob-La-Di, Ob-La-Da\"",
+"players": [
+{
+"name": "Hill",
+"response": "What is Hey Jude",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Rebecca",
+"response": "What Se La Vi",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Neil",
+"response": "What is Let It Be",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "(Hill: Before you show this, Alex, I just want to say that The Beatles were before my time.)",
+"note": "2009-2010 Million Dollar Celebrity Invitational quarterfinal game 8.",
+"game_id": 3366,
+"season": 26,
+"ep": 154
+},
+"3365": {
+"show": 5898,
+"aired": "2010-04-14",
+"category": "POLITICALLY CORRECT POP CULTURE",
+"clue": "The violence goes on, but in 2006 Time Warner TV removed depictions of this activity from old \"Tom and Jerry\" cartoons",
+"answer": "smoking",
+"players": [
+{
+"name": "Charlotte",
+"response": "What is beheading",
+"wager": "$300",
+"right": false
+},
+{
+"name": "Arthur",
+"response": "What is shooting",
+"wager": "$992",
+"right": false
+},
+{
+"name": "Ian",
+"response": "What are explosions",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Alex: Time Warner TV did this in the UK but not here in the United States.)",
+"note": "",
+"game_id": 3365,
+"season": 26,
+"ep": 153
 }
 }
