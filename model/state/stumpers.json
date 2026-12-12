@@ -25606,5 +25606,69 @@
 "game_id": 3021,
 "season": 25,
 "ep": 187
+},
+"2993": {
+"show": 5684,
+"aired": "2009-04-30",
+"category": "EUROPEAN PLACE NAMES",
+"clue": "The ancient Greek name of this country means \"one house\", maybe reflecting that the area had only 1 temple",
+"answer": "Monaco",
+"players": [
+{
+"name": "Liz",
+"response": "What is Turkey",
+"wager": "$9,093",
+"right": false
+},
+{
+"name": "Larry",
+"response": "What is Macedonia",
+"wager": "$14,195",
+"right": false
+},
+{
+"name": "Jean",
+"response": "What Macedonia",
+"wager": "$13,901",
+"right": false
+}
+],
+"comment": "",
+"note": "Liz Murphy game 6.",
+"game_id": 2993,
+"season": 25,
+"ep": 169
+},
+"2975": {
+"show": 5666,
+"aired": "2009-04-06",
+"category": "SCIENCE HISTORY",
+"clue": "An experiment with mirrors on Mt. Wilson & Mt. San Antonio, Calif. determined what became an accepted figure for this",
+"answer": "the speed of light",
+"players": [
+{
+"name": "Kevin",
+"response": "What is sea level",
+"wager": "$599",
+"right": false
+},
+{
+"name": "Kelly",
+"response": "What is pi",
+"wager": "$3,300",
+"right": false
+},
+{
+"name": "Eric",
+"response": "What is sea level",
+"wager": "$38",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 2975,
+"season": 25,
+"ep": 151
 }
 }
