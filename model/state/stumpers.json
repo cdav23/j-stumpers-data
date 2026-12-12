@@ -24166,5 +24166,69 @@
 "game_id": 3433,
 "season": 26,
 "ep": 215
+},
+"3425": {
+"show": 5953,
+"aired": "2010-06-30",
+"category": "RUSSIAN COMPOSERS",
+"clue": "His first name means \"moderate\"; sadly, immoderate drinking helped kill him in 1881 at age 42, but not on Bald Mountain",
+"answer": "Modest Mussorgsky",
+"players": [
+{
+"name": "Jeff",
+"response": "Who is Stravinsky",
+"wager": "$10,100",
+"right": false
+},
+{
+"name": "Cara",
+"response": "Who is Tchaikovsky",
+"wager": "$12,000",
+"right": false
+},
+{
+"name": "Steven",
+"response": "Who is Prokofiev",
+"wager": "$11,201",
+"right": false
+}
+],
+"comment": "(Alex: One of his famous works--A Night on Bald Mountain, or as it is sometimes written up, A Night on Bare Mountain.)",
+"note": "",
+"game_id": 3425,
+"season": 26,
+"ep": 208
+},
+"3422": {
+"show": 5950,
+"aired": "2010-06-25",
+"category": "LITERATURE & MUSIC",
+"clue": "The band called \"They Might Be Giants\" ultimately gets its name from a phrase said by this title hero in a 1605 work",
+"answer": "Don Quixote",
+"players": [
+{
+"name": "Lisa",
+"response": "Who is Robinson Cur",
+"wager": "$3,800",
+"right": false
+},
+{
+"name": "Janet",
+"response": "Who is Pi",
+"wager": "$3,601",
+"right": false
+},
+{
+"name": "Matthew",
+"response": "Julius Caesar",
+"wager": "$12,005",
+"right": false
+}
+],
+"comment": "(Alex: \"They Might Be Giants\"--man's looking up at the windmills. [*]--1605.)",
+"note": "",
+"game_id": 3422,
+"season": 26,
+"ep": 205
 }
 }
