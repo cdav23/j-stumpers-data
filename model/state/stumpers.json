@@ -26086,5 +26086,197 @@
 "game_id": 2753,
 "season": 25,
 "ep": 37
+},
+"2736": {
+"show": 5545,
+"aired": "2008-10-17",
+"category": "ORGANIZATIONS",
+"clue": "The co-founder of this respected organization refused to appear on the cover of Time magazine, even with his back turned",
+"answer": "Alcoholics Anonymous",
+"players": [
+{
+"name": "Steffa",
+"response": "What is Amnesty International",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Meredith",
+"response": "What is PETA",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "David",
+"response": "What is Foundation for a Better Life",
+"wager": "$7,401",
+"right": false
+}
+],
+"comment": "(Alex: [*]--pride themselves on the anonymity of the members.) ... (Alex: And for the third consecutive day, Meredith Robbins wins the game without coming up with a correct response in Final, and she now has a 3-day total of $28,700.) (Meredith: [Laughing] Oh, my God.)",
+"note": "",
+"game_id": 2736,
+"season": 25,
+"ep": 30
+},
+"2734": {
+"show": 5544,
+"aired": "2008-10-16",
+"category": "PRESIDENTIAL ELECTION HISTORY",
+"clue": "Due to the large numbers of men away from home, it was the first year a majority of states counted absentee votes",
+"answer": "1864",
+"players": [
+{
+"name": "Steven",
+"response": "What is 1941",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Amanda",
+"response": "What is 1944",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Meredith",
+"response": "What is 1861",
+"wager": "$2,000",
+"right": false
+}
+],
+"comment": "(Alex: Pick a year when we were at war with someone.)",
+"note": "",
+"game_id": 2734,
+"season": 25,
+"ep": 29
+},
+"2733": {
+"show": 5543,
+"aired": "2008-10-15",
+"category": "MUSICALS",
+"clue": "Profession of the title character of \"Little Johnny Jones\", featuring the song \"The Yankee Doodle Boy\"",
+"answer": "jockey",
+"players": [
+{
+"name": "Kevin",
+"response": "What is drummer boy",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Meredith",
+"response": "What is drummer boy",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Todd",
+"response": "What is paper producer",
+"wager": "$14,601",
+"right": false
+}
+],
+"comment": "(Alex: And the Yankee Doodle Boy came to London just to do what?) ... (Alex: [To Todd] No. \"Yankee Doodle came to London just to ride the ponies\". He was a [*].)",
+"note": "",
+"game_id": 2733,
+"season": 25,
+"ep": 28
+},
+"2702": {
+"show": 5533,
+"aired": "2008-10-01",
+"category": "1960s OSCAR NOMINATIONS",
+"clue": "One of the 2 male actors nominated in the '60s for playing more than one character in the same film",
+"answer": "(1 of) Peter Sellers or Lee Marvin",
+"players": [
+{
+"name": "Erin",
+"response": "Who is Jimmy Stewart",
+"wager": "$2,400",
+"right": false
+},
+{
+"name": "Stuart",
+"response": "Who is Brando",
+"wager": "$9,800",
+"right": false
+},
+{
+"name": "Wes",
+"response": "Who is Peter O'toole",
+"wager": "$3,101",
+"right": false
+}
+],
+"comment": "(Alex: One of the actors played three characters, not just two.) ... (Alex: The one who played three characters was [*] in Dr. Strangelove. And the other one, who won the Oscar, was [**] in Cat Ballou, yes. He played Kid Shelleen and his brother Tim Strawn.)",
+"note": "",
+"game_id": 2702,
+"season": 25,
+"ep": 18
+},
+"2701": {
+"show": 5532,
+"aired": "2008-09-30",
+"category": "PENINSULAR NATIONS",
+"clue": "It's the largest country in the world without any permanent natural rivers or lakes",
+"answer": "Saudi Arabia",
+"players": [
+{
+"name": "Matt",
+"response": "(blank)",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Wes",
+"response": "What is Yemen",
+"wager": "$201",
+"right": false
+},
+{
+"name": "Tova",
+"response": "(blank)",
+"wager": "$19,601",
+"right": false
+}
+],
+"comment": "(Alex: No permanent natural rivers or lakes, so you guys should have been thinking about some desert countries.)",
+"note": "",
+"game_id": 2701,
+"season": 25,
+"ep": 17
+},
+"2689": {
+"show": 5527,
+"aired": "2008-09-23",
+"category": "TENNIS",
+"clue": "This Grand Slam stadium is named for a WWI pilot who pioneered the use of machine guns on fighter planes",
+"answer": "Roland-Garros Stadium",
+"players": [
+{
+"name": "Mike",
+"response": "What is Arthur Ashe",
+"wager": "$7,599",
+"right": false
+},
+{
+"name": "Tom",
+"response": "What is Rickenbacker",
+"wager": "$8,200",
+"right": false
+},
+{
+"name": "Elza",
+"response": "What is Messerschmidt",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: No, the four Grand Slam tennis events are the U.S. Open, the Australian Open, Wimbledon, and the French Open, which is played at [*]. He's the one we were looking for.)",
+"note": "",
+"game_id": 2689,
+"season": 25,
+"ep": 12
 }
 }
