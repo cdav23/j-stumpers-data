@@ -24870,5 +24870,133 @@
 "game_id": 3293,
 "season": 26,
 "ep": 97
+},
+"3254": {
+"show": 5812,
+"aired": "2009-12-15",
+"category": "NORTH AMERICAN BIRDS",
+"clue": "This bird is known for its size (5 feet tall), its call (carries 2 miles) & its rarity; in 1941 there were only 21 in the wild",
+"answer": "the whooping crane",
+"players": [
+{
+"name": "Saif",
+"response": "What is a Heron",
+"wager": "$2,900",
+"right": false
+},
+{
+"name": "Naomi",
+"response": "What is The California Condor",
+"wager": "$7,500",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "What is a California Condor",
+"wager": "$9,401",
+"right": false
+}
+],
+"comment": "(Alex: This is probably too many years ago for you guys to remember, but there was a big, big controversy about [*]. And they were down, very few in number. They migrate, of course, from Canada, south.)",
+"note": "",
+"game_id": 3254,
+"season": 26,
+"ep": 67
+},
+"3246": {
+"show": 5810,
+"aired": "2009-12-11",
+"category": "OPEC",
+"clue": "This African nation of 150 million is the only member of OPEC that's also a member of the British Commonwealth",
+"answer": "Nigeria",
+"players": [
+{
+"name": "Jason",
+"response": "What is Kenya",
+"wager": "$4,799",
+"right": false
+},
+{
+"name": "Leigh",
+"response": "What is Morocco",
+"wager": "$5,598",
+"right": false
+},
+{
+"name": "Siobhan",
+"response": "What is Botswana",
+"wager": "$9,001",
+"right": false
+}
+],
+"comment": "(Alex: Fair amount of turmoil in this African country in recent years.) ... (Alex: [Revealing Jason''s response] No, no great oil in Kenya.) ... (Alex: [Revealing Leigh's response] Nope, never a member of the British Commonwealth.)",
+"note": "",
+"game_id": 3246,
+"season": 26,
+"ep": 65
+},
+"3239": {
+"show": 5806,
+"aired": "2009-12-07",
+"category": "TOYS",
+"clue": "In 1963 sculptor Phil Kraczkowski was paid $600 to design this Hasbro toy's original head",
+"answer": "G.I. Joe",
+"players": [
+{
+"name": "Denise",
+"response": "What is Mr. Potato Head",
+"wager": "$18",
+"right": false
+},
+{
+"name": "Sidarth",
+"response": "What is Mr. Potato Head",
+"wager": "$2,999",
+"right": false
+},
+{
+"name": "Dave",
+"response": "What is Mr. Potato Head",
+"wager": "$1,800",
+"right": false
+}
+],
+"comment": "",
+"note": "Dave Belote game 4.",
+"game_id": 3239,
+"season": 26,
+"ep": 61
+},
+"3227": {
+"show": 5798,
+"aired": "2009-11-25",
+"category": "POSTAL ABBREVIATIONS",
+"clue": "A state since the 1700s but not in the original 13, it ends with its own 2-letter postal abbreviation",
+"answer": "Kentucky",
+"players": [
+{
+"name": "Mike",
+"response": "What is Tom Osbor",
+"wager": "$5,500",
+"right": false
+},
+{
+"name": "Cristy",
+"response": "What is Alabama",
+"wager": "$10,000",
+"right": false
+},
+{
+"name": "Robert",
+"response": "What is Ala",
+"wager": "$12,000",
+"right": false
+}
+],
+"comment": "(Alex: \"What is Tom Osborne\", you were going for?) (Mike: Yes.) (Alex: He--a tribute--) (Mike: Well, he bet it all one time in the national championship when he was going for 2 points, and he lost, but I appreciated the fact that he went for the win.) ... (Alex: Our 15th state came in in 1792 and its postal abbreviation is KY, which is the end of [*].)",
+"note": "",
+"game_id": 3227,
+"season": 26,
+"ep": 53
 }
 }
