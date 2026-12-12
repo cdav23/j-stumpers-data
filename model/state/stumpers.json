@@ -25030,5 +25030,101 @@
 "game_id": 3197,
 "season": 26,
 "ep": 35
+},
+"3173": {
+"show": 5767,
+"aired": "2009-10-13",
+"category": "AFRICAN GEOGRAPHY",
+"clue": "It's a landlocked nation in Western Africa & its name is \"locked\" within the name of a nation on Africa's east coast",
+"answer": "Mali (in Somalia)",
+"players": [
+{
+"name": "Abra",
+"response": "What Guinea",
+"wager": "$4,400",
+"right": false
+},
+{
+"name": "David",
+"response": "What is Gambia",
+"wager": "$7,500",
+"right": false
+},
+{
+"name": "Terry",
+"response": "What is Lesotho",
+"wager": "$4,199",
+"right": false
+}
+],
+"comment": "",
+"note": "Terry Linwood game 4.",
+"game_id": 3173,
+"season": 26,
+"ep": 22
+},
+"3159": {
+"show": 5760,
+"aired": "2009-10-02",
+"category": "EMMY WINNERS",
+"clue": "These 2 men with 16 total career Emmys appeared in series with Mary Tyler Moore, one playing a TV host, one a TV producer",
+"answer": "Ed Asner & Carl Reiner",
+"players": [
+{
+"name": "Josh",
+"response": "Who are Ed Asner and Dick Van Dyke",
+"wager": "$8,400",
+"right": false
+},
+{
+"name": "Lynn",
+"response": "Who are Ted Knight and Ed Asner",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Jenifer",
+"response": "Who are Asner and [Knight crossed off] Knight",
+"wager": "$7,500",
+"right": false
+}
+],
+"comment": "(Alex: One appeared on a show that was named for her, the other appeared on a series that was named for her co-star.)",
+"note": "",
+"game_id": 3159,
+"season": 26,
+"ep": 15
+},
+"3155": {
+"show": 5758,
+"aired": "2009-09-30",
+"category": "HISTORIC HEADLINES",
+"clue": "On Sept. 30, 2008 Daily Variety reprised this 5-word headline from Oct. 30, 1929",
+"answer": "Wall Street Lays An Egg",
+"players": [
+{
+"name": "Stan",
+"response": "What is Black Friday: Stock Market Crash",
+"wager": "$1,131",
+"right": false
+},
+{
+"name": "Jose",
+"response": "What was Stock Market Crashes",
+"wager": "$4,500",
+"right": false
+},
+{
+"name": "Andy",
+"response": "What is the stock market",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Alex: Daily Variety is the showbiz magazine, and they use a lot of showbiz expressions. And the headline was [*].)",
+"note": "Andy Srinivasan game 4.",
+"game_id": 3155,
+"season": 26,
+"ep": 13
 }
 }
