@@ -24806,5 +24806,69 @@
 "game_id": 3328,
 "season": 26,
 "ep": 119
+},
+"3295": {
+"show": 5843,
+"aired": "2010-01-27",
+"category": "THE 1960s",
+"clue": "In 1962 the people of Perth, Australia saluted this American by turning their lights on & off at the same time",
+"answer": "John Glenn",
+"players": [
+{
+"name": "Anna",
+"response": "Who is Edison",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Kelly",
+"response": "Who is JFK",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "James",
+"response": "Who is Morse",
+"wager": "$4,200",
+"right": false
+}
+],
+"comment": "(Alex: And they were doing it so they could be noticed by this American who was orbiting in space at the time.)",
+"note": "",
+"game_id": 3295,
+"season": 26,
+"ep": 98
+},
+"3293": {
+"show": 5842,
+"aired": "2010-01-26",
+"category": "19th CENTURY LITERATURE",
+"clue": "Chapter II of this novel says, \"My eyes were not to be deceived. I was indeed awake and among the Carpathians\"",
+"answer": "Dracula",
+"players": [
+{
+"name": "Anna",
+"response": "What is Wuthering Heights",
+"wager": "$5,800",
+"right": false
+},
+{
+"name": "Rajeev",
+"response": "What is Gulliver's Travels",
+"wager": "$8,801",
+"right": false
+},
+{
+"name": "Andrew",
+"response": "What is \"The Time Machine\"",
+"wager": "$9,401",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3293,
+"season": 26,
+"ep": 97
 }
 }
