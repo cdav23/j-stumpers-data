@@ -25190,5 +25190,357 @@
 "game_id": 3095,
 "season": 25,
 "ep": 221
+},
+"3077": {
+"show": 5724,
+"aired": "2009-06-25",
+"category": "SLANG TERM ORIGINS",
+"clue": "Now referring to a scapegoat, this term originated as someone designated as a \"proxy for correction\"",
+"answer": "a whipping boy",
+"players": [
+{
+"name": "Srikanth",
+"response": "(blank)",
+"wager": "$701",
+"right": false
+},
+{
+"name": "James",
+"response": "What is a stool pigeon",
+"wager": "$15,000",
+"right": false
+},
+{
+"name": "Emily",
+"response": "What is a pats",
+"wager": "$15,000",
+"right": false
+}
+],
+"comment": "(Emily: Couldn't finish it. Patsy?)",
+"note": "",
+"game_id": 3077,
+"season": 25,
+"ep": 209
+},
+"3072": {
+"show": 5723,
+"aired": "2009-06-24",
+"category": "EXPLORERS",
+"clue": "On March 29, 1912 he wrote, \"We are getting weaker, of course, and the end cannot be far... I do not think I can write more\"",
+"answer": "Robert Scott",
+"players": [
+{
+"name": "Cyn",
+"response": "Who is Amund",
+"wager": "$8,799",
+"right": false
+},
+{
+"name": "James",
+"response": "Who is Peary",
+"wager": "$1,401",
+"right": false
+},
+{
+"name": "Alex",
+"response": "Who is Sir Edmund Hillary",
+"wager": "$15,601",
+"right": false
+}
+],
+"comment": "(Alex Trebek: This famous--famous explorer got to where he wanted to go but he wasn't the first.) ... (Alex Trebek: [*] and his quest to be the first to reach the South Pole. He died.)",
+"note": "Ask Alex #22: Book.",
+"game_id": 3072,
+"season": 25,
+"ep": 208
+},
+"3071": {
+"show": 5722,
+"aired": "2009-06-23",
+"category": "LEADING MEN",
+"clue": "Up for producing, directing, acting & writing for 1978 & 1981, he's the only man to twice get 4 Oscar nominations for one film",
+"answer": "Warren Beatty",
+"players": [
+{
+"name": "Rae",
+"response": "Who is Woody Allen",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Ingrid",
+"response": "Who is Redford",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "James",
+"response": "Who is Stallone",
+"wager": "$4,501",
+"right": false
+}
+],
+"comment": "(Alex: And of those eight nominations, he picked up only one Oscar, for directing.) ... (Alex: Heaven Can Wait was one of the films. Reds was the other. He won the Oscar for directing Reds.)",
+"note": "",
+"game_id": 3071,
+"season": 25,
+"ep": 207
+},
+"3068": {
+"show": 5721,
+"aired": "2009-06-22",
+"category": "PRESIDENTS ON FILM",
+"clue": "Filmed signing a bill into law, in 1895 he became the first U.S. president to appear on moving film",
+"answer": "Grover Cleveland",
+"players": [
+{
+"name": "Mike",
+"response": "Who is Taft McKinley McKinley",
+"wager": "$3,550",
+"right": false
+},
+{
+"name": "Jennifer",
+"response": "Who is _____",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Ingrid",
+"response": "Who is Taft",
+"wager": "$1,599",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3068,
+"season": 25,
+"ep": 206
+},
+"3070": {
+"show": 5719,
+"aired": "2009-06-18",
+"category": "STATE SONGS",
+"clue": "It was originally dedicated to a Midwest football team; it's said that Sousa called it the best college song he'd ever heard",
+"answer": "\"On, Wisconsin!\"",
+"players": [
+{
+"name": "Damon",
+"response": "What is the Victors",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Marianne",
+"response": "(blank)",
+"wager": "$1,111",
+"right": false
+},
+{
+"name": "Naomi",
+"response": "(blank)",
+"wager": "$14,501",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3070,
+"season": 25,
+"ep": 204
+},
+"3059": {
+"show": 5718,
+"aired": "2009-06-17",
+"category": "THE DOW JONES INDUSTRIAL AVERAGE",
+"clue": "Of the 30 corporations that make up the Dow Jones index, it's the only one that began as an entertainment company",
+"answer": "Disney",
+"players": [
+{
+"name": "François",
+"response": "What is CBS",
+"wager": "$4,500",
+"right": false
+},
+{
+"name": "Anthony",
+"response": "What is AOL Time Warner",
+"wager": "$13,000",
+"right": false
+},
+{
+"name": "Marianne",
+"response": "What is Warner Brothers",
+"wager": "$8,101",
+"right": false
+}
+],
+"comment": "",
+"note": "Ask Alex #21: Animal.",
+"game_id": 3059,
+"season": 25,
+"ep": 203
+},
+"3054": {
+"show": 5716,
+"aired": "2009-06-15",
+"category": "ACADEMY AWARD WINNERS",
+"clue": "Her 48-year span between her first & last Oscars, 1933 & 1981, is the longest for a performer in Academy history",
+"answer": "Katharine Hepburn",
+"players": [
+{
+"name": "A.J.",
+"response": "(blank)",
+"wager": "$8",
+"right": false
+},
+{
+"name": "Jocelyn",
+"response": "Who is Shirley Temple",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "François",
+"response": "Who is Audrey Hepburn",
+"wager": "$200",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3054,
+"season": 25,
+"ep": 201
+},
+"3048": {
+"show": 5715,
+"aired": "2009-06-12",
+"category": "CLASSIC LITERATURE",
+"clue": "This novelist is credited as the first to call Route 66 the \"Mother Road\"",
+"answer": "John Steinbeck (in The Grapes of Wrath)",
+"players": [
+{
+"name": "Jason",
+"response": "Who is Kerouac",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "A.J.",
+"response": "Who is Kerowac",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Deb",
+"response": "Who is Jack Kerouac",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3048,
+"season": 25,
+"ep": 200
+},
+"3040": {
+"show": 5711,
+"aired": "2009-06-08",
+"category": "ACTING FAMILIES",
+"clue": "Last name of the father & son actors who have played 2 different real U.S. presidents, one on film & one on TV",
+"answer": "Brolin",
+"players": [
+{
+"name": "Andrew",
+"response": "What is Sheen",
+"wager": "$4,799",
+"right": false
+},
+{
+"name": "Cindy",
+"response": "What is Douglas",
+"wager": "$11,900",
+"right": false
+},
+{
+"name": "Baltazar",
+"response": "What is Bridges",
+"wager": "$13,000",
+"right": false
+}
+],
+"comment": "(Alex: The father played Ronald Reagan, and the son played a more recent president.) ... (Alex: James [*] played Ronald Reagan. Josh [*] played \"W.\", President Bush.)",
+"note": "Ask Alex #20: Car.",
+"game_id": 3040,
+"season": 25,
+"ep": 196
+},
+"3036": {
+"show": 5708,
+"aired": "2009-06-03",
+"category": "20th CENTURY AMERICANS",
+"clue": "Rhyming last names of the 2 men pictured here, who had two very different professions",
+"answer": "Barrow & Darrow",
+"players": [
+{
+"name": "Bryan",
+"response": "Who were [something crossed out]",
+"wager": "$4,200",
+"right": false
+},
+{
+"name": "Harris",
+"response": "Who are Ford and",
+"wager": "$1,400",
+"right": false
+},
+{
+"name": "Joanna",
+"response": "Who are Howard + Broward",
+"wager": "$5,000",
+"right": false
+}
+],
+"comment": "(Alex: The one on the right is the famous attorney Clarence [*]. So if you get Clarence [*], or if you had gotten the other one, Clyde [*]. Bonnie and Clyde.)",
+"note": "Ask Alex #19: Contestant.",
+"game_id": 3036,
+"season": 25,
+"ep": 193
+},
+"3033": {
+"show": 5707,
+"aired": "2009-06-02",
+"category": "GEOGRAPHICAL LITERATURE",
+"clue": "The first 2 sections of this Hemingway novel, published 9 years after his death, are titled \"Bimini\" & \"Cuba\"",
+"answer": "Islands in the Stream",
+"players": [
+{
+"name": "Sara",
+"response": "What is The Old Man and the Sea",
+"wager": "$2,500",
+"right": false
+},
+{
+"name": "Harris",
+"response": "What is Old Man and the Sea",
+"wager": "$300",
+"right": false
+},
+{
+"name": "Ana",
+"response": "What is The Old Man & the Sea",
+"wager": "$6,000",
+"right": false
+}
+],
+"comment": "(Alex: I think Dolly Parton and Kenny Rogers had a big hit song with the same title.)",
+"note": "",
+"game_id": 3033,
+"season": 25,
+"ep": 192
 }
 }
