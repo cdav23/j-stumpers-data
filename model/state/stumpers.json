@@ -25830,5 +25830,101 @@
 "game_id": 2908,
 "season": 25,
 "ep": 111
+},
+"2885": {
+"show": 5614,
+"aired": "2009-01-22",
+"category": "CELEBRITY MARRIAGES",
+"clue": "Her 3rd husband won a Best Actor Oscar in the '90s; her 2nd husband, like her dad, is a Rock & Roll Hall of Famer",
+"answer": "Lisa Marie Presley",
+"players": [
+{
+"name": "Matt",
+"response": "Who is Liv Tyler",
+"wager": "$799",
+"right": false
+},
+{
+"name": "Luis",
+"response": "Who is Liv Tyler",
+"wager": "$8,800",
+"right": false
+},
+{
+"name": "Chris",
+"response": "Who is Taylor",
+"wager": "$9,401",
+"right": false
+}
+],
+"comment": "(Alex: And it takes us to young, handsome, funny and very popular Chris Schleicher. What did you write down? \"Who is Taylor?\" No. The correct response--\"Who is [*]?\" Nicolas Cage was one of the husbands. Michael Jackson was husband number two. The choking maneuver.)",
+"note": "Matt Kohlstedt game 4.",
+"game_id": 2885,
+"season": 25,
+"ep": 99
+},
+"2882": {
+"show": 5612,
+"aired": "2009-01-20",
+"category": "GEOGRAPHIC PROCESS OF ELIMINATION",
+"clue": "This country borders the most \"stan\"s: Afghanistan, Kazakhstan, Kyrgyzstan, Tajikistan & Turkmenistan",
+"answer": "Uzbekistan",
+"players": [
+{
+"name": "Jerry",
+"response": "What is India China",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Matt",
+"response": "What is Pakistan",
+"wager": "$6,400",
+"right": false
+},
+{
+"name": "Rebecca",
+"response": "What is Russia",
+"wager": "$8,201",
+"right": false
+}
+],
+"comment": "(Alex: No, we put all those \"-stan\"s in alphabetical order, and the next one on the list was [*].)",
+"note": "Matt Kohlstedt game 2.",
+"game_id": 2882,
+"season": 25,
+"ep": 97
+},
+"2873": {
+"show": 5610,
+"aired": "2009-01-16",
+"category": "CULINARY HISTORY",
+"clue": "This fruit dessert was created to celebrate Queen Victoria's decades on the British throne",
+"answer": "cherries jubilee",
+"players": [
+{
+"name": "Meagan",
+"response": "(blank)",
+"wager": "$10,400",
+"right": false
+},
+{
+"name": "Fayaz",
+"response": "What is berries jubilee",
+"wager": "$6,401",
+"right": false
+},
+{
+"name": "Priscilla",
+"response": "What is trifle",
+"wager": "$6,201",
+"right": false
+}
+],
+"comment": "(Alex: And I'll bet that none of you has had this dessert in quite some time, if ever.)",
+"note": "",
+"game_id": 2873,
+"season": 25,
+"ep": 95
 }
 }
