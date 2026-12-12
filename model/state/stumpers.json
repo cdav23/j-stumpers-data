@@ -25990,5 +25990,101 @@
 "game_id": 2812,
 "season": 25,
 "ep": 59
+},
+"2771": {
+"show": 5561,
+"aired": "2008-11-10",
+"category": "19th CENTURY INVENTIONS",
+"clue": "When this was explained to Chief Sho-kup, he gave it a Shoshone name that means \"wire rope express\"",
+"answer": "the telegraph",
+"players": [
+{
+"name": "Christopher",
+"response": "What is barbed wire",
+"wager": "$7,199",
+"right": false
+},
+{
+"name": "Katie",
+"response": "What is Morse",
+"wager": "$7,500",
+"right": false
+},
+{
+"name": "Anurag",
+"response": "What is the telephone",
+"wager": "$3,400",
+"right": false
+}
+],
+"comment": "",
+"note": "2008-B Teen Tournament quarterfinal game 1. Ask Alex #1: Will Ferrell.",
+"game_id": 2771,
+"season": 25,
+"ep": 46
+},
+"2755": {
+"show": 5554,
+"aired": "2008-10-30",
+"category": "INVENTORS",
+"clue": "A key to Alexander Graham Bell's experiments was one of these, procured by a doctor friend, Clarence Blake",
+"answer": "an ear",
+"players": [
+{
+"name": "Phil",
+"response": "What is a stethoscope",
+"wager": "$6,500",
+"right": false
+},
+{
+"name": "Jen",
+"response": "What is a stethyscope",
+"wager": "$10,800",
+"right": false
+},
+{
+"name": "Carl",
+"response": "What is a stethoscope",
+"wager": "$5,201",
+"right": false
+}
+],
+"comment": "(Alex: Now I hope you all remember that before he invented the telephone, he was working on helping the deaf.) ... (Alex: No, and this will probably amaze you. The doctor provided him with [*], [*] so he could examine the interior and find out how the tympanic membranes worked.)",
+"note": "Carl Brandt game 3.",
+"game_id": 2755,
+"season": 25,
+"ep": 39
+},
+"2753": {
+"show": 5552,
+"aired": "2008-10-28",
+"category": "ASIAN NATIONS",
+"clue": "Of the world's 11 countries whose English names start with \"A\", the only 2 whose names don't end with \"A\"",
+"answer": "Afghanistan & Azerbaijan",
+"players": [
+{
+"name": "Mathew",
+"response": "What are Azerbaijan +",
+"wager": "$9,000",
+"right": false
+},
+{
+"name": "Becka",
+"response": "(blank)",
+"wager": "$8,400",
+"right": false
+},
+{
+"name": "Carl",
+"response": "What are Maza lov [Illegible]",
+"wager": "$7,401",
+"right": false
+}
+],
+"comment": "(Alex: As we go to Carl Brandt. $11,800, and he came up with \"What are...\" You misunderstood the clue. You should have written down [*].)",
+"note": "Carl Brandt game 1.",
+"game_id": 2753,
+"season": 25,
+"ep": 37
 }
 }
