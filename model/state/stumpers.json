@@ -24518,5 +24518,165 @@
 "game_id": 3365,
 "season": 26,
 "ep": 153
+},
+"3359": {
+"show": 5892,
+"aired": "2010-04-06",
+"category": "THE ANIMAL KINGDOM",
+"clue": "The coelacanth & the ivory-billed woodpecker are sometimes referred to as this biblical man \"species\"",
+"answer": "Lazarus",
+"players": [
+{
+"name": "David",
+"response": "Who is Noah",
+"wager": "$7,400",
+"right": false
+},
+{
+"name": "Brandon",
+"response": "Who is Noah",
+"wager": "$6,000",
+"right": false
+},
+{
+"name": "Emily",
+"response": "Who is Methuselah",
+"wager": "$10,201",
+"right": false
+}
+],
+"comment": "(Alex: Ah, we think they're extinct, but maybe they're not.)",
+"note": "",
+"game_id": 3359,
+"season": 26,
+"ep": 147
+},
+"3354": {
+"show": 5887,
+"aired": "2010-03-30",
+"category": "NAVAL HEROES",
+"clue": "When he was killed in battle in 1805, he was wearing a uniform coat with sewn-on replicas of his 4 orders of chivalry",
+"answer": "Admiral Nelson",
+"players": [
+{
+"name": "Emily",
+"response": "Who is John Paul Jones",
+"wager": "$350",
+"right": false
+},
+{
+"name": "Manny",
+"response": "Who is Horatio Hornblower",
+"wager": "$199",
+"right": false
+},
+{
+"name": "Stacy",
+"response": "Who is Farragut",
+"wager": "$16",
+"right": false
+}
+],
+"comment": "",
+"note": "",
+"game_id": 3354,
+"season": 26,
+"ep": 142
+},
+"3352": {
+"show": 5885,
+"aired": "2010-03-26",
+"category": "PHRASE ORIGINS",
+"clue": "In 1945 George Orwell coined this 2-word phrase for \"an epoch as horribly stable as the slave empires of antiquity\"",
+"answer": "cold war",
+"players": [
+{
+"name": "Huat",
+"response": "What is police state",
+"wager": "$5,300",
+"right": false
+},
+{
+"name": "Kerry",
+"response": "What is big brother",
+"wager": "$2,000",
+"right": false
+},
+{
+"name": "Regina",
+"response": "What is Neoclassical",
+"wager": "$6,201",
+"right": false
+}
+],
+"comment": "(Alex: The phrase came up in his essay, \"You and the Atomic Bomb\".) ... (Alex: [To Kerry] No, Big Brother's not watching you today.)",
+"note": "Regina Robbins game 4.",
+"game_id": 3352,
+"season": 26,
+"ep": 140
+},
+"3347": {
+"show": 5880,
+"aired": "2010-03-19",
+"category": "1940s MUSIC HISTORY",
+"clue": "While writing for Billboard, legendary producer Jerry Wexler coined this phrase to replace \"race music\"",
+"answer": "rhythm & blues",
+"players": [
+{
+"name": "Sarah",
+"response": "What is hip hop",
+"wager": "$0",
+"right": false
+},
+{
+"name": "Jim",
+"response": "What is Rock And Roll",
+"wager": "$10,799",
+"right": false
+},
+{
+"name": "Kristian",
+"response": "What is Jazz",
+"wager": "$0",
+"right": false
+}
+],
+"comment": "(Alex: [To Sarah] No, not in the '40s.) ... (Alex: [To Jim] No, too early for rock & roll.)",
+"note": "",
+"game_id": 3347,
+"season": 26,
+"ep": 135
+},
+"3346": {
+"show": 5879,
+"aired": "2010-03-18",
+"category": "AUTHORS",
+"clue": "In 1890 he witnessed a mild cyclone in Aberdeen, South Dakota, fodder for his most famous novel",
+"answer": "L. Frank Baum",
+"players": [
+{
+"name": "Anderson",
+"response": "Who",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Aisha",
+"response": "Who is Faulkner",
+"wager": "$8,000",
+"right": false
+},
+{
+"name": "Cheech",
+"response": "Who is Stephen King",
+"wager": "$4,000",
+"right": false
+}
+],
+"comment": "(Alex: And his most famous novel was made into a motion picture right here on this movie lot.) [Anderson's response was revealed first.] ... (Cheech: I misread the date... I meant--it looked like 1990.) (Alex: The book was called The Wizard of Oz. And [*] was the author that we were going for.)",
+"note": "2009-2010 Million Dollar Celebrity Invitational quarterfinal game 7.",
+"game_id": 3346,
+"season": 26,
+"ep": 134
 }
 }
