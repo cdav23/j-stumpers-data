@@ -25958,5 +25958,37 @@
 "game_id": 2836,
 "season": 25,
 "ep": 79
+},
+"2812": {
+"show": 5574,
+"aired": "2008-11-27",
+"category": "HOLIDAYS & OBSERVANCES",
+"clue": "The only public state holiday in the U.S. honoring a monarch is one honoring this ruler",
+"answer": "King Kamehameha",
+"players": [
+{
+"name": "Danielle",
+"response": "(blank)",
+"wager": "$10,795",
+"right": false
+},
+{
+"name": "Nathaniel",
+"response": "(blank)",
+"wager": "$7,500",
+"right": false
+},
+{
+"name": "Peter",
+"response": "Who is Queen Kaile",
+"wager": "$8,000",
+"right": false
+}
+],
+"comment": "(Peter: I couldn't remember the name of the Hawaiian queen.) (Alex: You were thinking of Queen Lili'uokalani, but, no, it's [*] of Hawaii. You were on the right state.)",
+"note": "",
+"game_id": 2812,
+"season": 25,
+"ep": 59
 }
 }
