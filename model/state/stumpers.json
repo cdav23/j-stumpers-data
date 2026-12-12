@@ -25126,5 +25126,69 @@
 "game_id": 3155,
 "season": 26,
 "ep": 13
+},
+"3109": {
+"show": 5744,
+"aired": "2009-07-23",
+"category": "FOOD",
+"clue": "This cheese was created in 1892 by Emil Frey & named for a New York singing society whose members loved the cheese",
+"answer": "Liederkranz",
+"players": [
+{
+"name": "Zach",
+"response": "What is: Munster",
+"wager": "$107",
+"right": false
+},
+{
+"name": "Rosanne",
+"response": "What is Eminthaler",
+"wager": "$50",
+"right": false
+},
+{
+"name": "Stefan",
+"response": "What is Whiffenpoof cheese",
+"wager": "$20,065",
+"right": false
+}
+],
+"comment": "(Alex: I'm--I hope the name Emil Frey sounded German to you. Then you have to make the transition to German songs, singing. What are \"songs\" in German?) [Zach's response was revealed first.] ... (Alex: [Revealing Stefan's response] Come on, Stefan! You're good with humor. No, the German for \"songs\" is \"Lieder\". [*] cheese. [*]. What was your wager?) [Audience groans] (Alex: $20--am I seeing that right? $20,065? My gosh. You went berserk today.) [Stefan laughs]",
+"note": "Stefan Goodreau game 4.",
+"game_id": 3109,
+"season": 25,
+"ep": 229
+},
+"3095": {
+"show": 5736,
+"aired": "2009-07-13",
+"category": "AMERICAN HISTORY",
+"clue": "The area that's now the State of Indiana was acquired in this war",
+"answer": "the Revolutionary War",
+"players": [
+{
+"name": "Scotty",
+"response": "What is the war of 1812",
+"wager": "$5,000",
+"right": false
+},
+{
+"name": "Savannah",
+"response": "What is the French and Indian War",
+"wager": "$3,000",
+"right": false
+},
+{
+"name": "Jimmy",
+"response": "What is the Spanish-American War",
+"wager": "$12,601",
+"right": false
+}
+],
+"comment": "",
+"note": "2009 Kids Week game 1.",
+"game_id": 3095,
+"season": 25,
+"ep": 221
 }
 }
