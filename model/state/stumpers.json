@@ -25926,5 +25926,37 @@
 "game_id": 2873,
 "season": 25,
 "ep": 95
+},
+"2836": {
+"show": 5594,
+"aired": "2008-12-25",
+"category": "THE GRAMMYS",
+"clue": "In 1959 the first Grammy for Album of the Year went to the soundtrack composed by Henry Mancini for this TV show",
+"answer": "Peter Gunn",
+"players": [
+{
+"name": "Lee",
+"response": "What is Bonanza",
+"wager": "$7,000",
+"right": false
+},
+{
+"name": "Deb",
+"response": "What is The Pink Panther",
+"wager": "$4,000",
+"right": false
+},
+{
+"name": "Jim",
+"response": "What is Bonanza",
+"wager": "$3,201",
+"right": false
+}
+],
+"comment": "(Alex: The TV show had a marvelous theme. It starred Craig Stevens and the beautiful Lola Albright, and we--whoops. I just upset Lee.)",
+"note": "Jim Stevens game 4.",
+"game_id": 2836,
+"season": 25,
+"ep": 79
 }
 }
